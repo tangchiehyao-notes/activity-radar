@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#146956"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="活動雷達">
+<title>活動雷達</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./vendor/leaflet.css"><link rel="stylesheet" href="./style.css">
+<script defer src="./vendor/leaflet.js"></script><script defer type="module" src="./app.mjs"></script>
+</head>
+<body>
+<div id="app">
+<header>
+<div class="mast"><h1><span class="brand-dot" aria-hidden="true"></span>活動雷達 <small id="versionBadge"></small></h1><button id="about" type="button">資料與安裝</button></div>
+<form id="search" role="search"><input id="keyword" type="search" aria-label="搜尋活動" placeholder="搜尋市集、歌手或地點"><button class="primary">搜尋</button></form>
+<div class="filters">
+<label><span>縣市</span><select id="city"><option value="">全台</option></select></label>
+<label><span>日期</span><select id="period"><option value="today">今天</option><option value="tomorrow">明天</option><option value="week" selected>本週</option><option value="next">下週</option><option value="month">本月</option><option value="custom">自訂日期</option></select></label>
+<output id="dates"></output></div>
+<div class="filters" id="custom" hidden><label><span>開始</span><input id="from" type="date"></label><label><span>結束</span><input id="to" type="date"></label></div>
+<nav id="chips" aria-label="類型篩選，可左右滑動"></nav>
+<div class="filter-hint"><small>左右滑動查看分類</small><button id="reset" type="button">清除篩選</button></div>
+</header>
+<main>
+<div id="map" aria-label="活動地圖"></div>
+<div id="mapNotice" role="status"></div>
+<section id="listPanel" aria-label="活動清單" hidden><div id="list"></div></section>
+<div id="drawer" role="region" aria-label="活動資訊" hidden><button class="close" id="close" type="button" aria-label="關閉活動資訊">×</button><div id="detail"></div></div>
+</main>
+<footer><div><div id="summary" role="status"></div><small id="dataStatus"></small><small id="resultHint"></small><button id="retry" hidden>重試</button></div><button class="primary" id="view" type="button">顯示清單</button></footer>
+</div>
+<dialog id="sources"><button class="close" id="closeAbout" aria-label="關閉">×</button><h2>資料與安裝</h2><p>iPhone 請用 Safari 開啟網站，由分享選單選「加入主畫面」。</p><p>活動資料由更新程式預先整理。個別活動的時間與異動請以來源為準。</p><p id="version"></p><p id="syncInfo"></p><p id="pendingInfo"></p><p>地圖標記使用已確認的座標或已辨識的場館約略位置。沒有座標的活動可以從清單查看。</p><p>活動海報會在授權可用時顯示，其他請查看公告。</p></dialog>
+</body>
+</html>

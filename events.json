@@ -1,0 +1,1770 @@
+{
+  "version": 3,
+  "generatedAt": "2026-12-10T12:48:46.448073+08:00",
+  "events": [
+    {
+      "id": "market-banqiao-flowers-20261212",
+      "title": "板橋花市聖誕歡樂市集",
+      "city": "新北市",
+      "venue": "板橋花市",
+      "address": "新北市板橋區文化路與民生路交叉口",
+      "categories": [
+        "市集",
+        "地方節慶"
+      ],
+      "source": "https://www.pinglin.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=bd4414e121475d3add637e3f686766d9&id=af495e8d465faf30",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "sessions": [
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "10:30–17:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "verifiedAt": "2026-12-09T18:32:45.164156+08:00",
+      "categoryVerified": true,
+      "time": "10:30–17:00",
+      "description": "官方公告有市集、表演、手作體驗及花藝講座。",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "sale-lifecode-20261211",
+      "title": "LIFECODE 年度廠拍會",
+      "city": "彰化縣",
+      "venue": "LIFECODE 生活密碼",
+      "address": "彰化縣員林市崙雅巷7-8號",
+      "categories": [
+        "特賣會"
+      ],
+      "source": "https://www.lifecode.com.tw/blog/18834",
+      "start": "2026-12-11",
+      "end": "2026-12-19",
+      "sessions": [
+        {
+          "start": "2026-12-11",
+          "end": "2026-12-11",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-14",
+          "end": "2026-12-14",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-15",
+          "end": "2026-12-15",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-16",
+          "end": "2026-12-16",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-17",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "09:00–17:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "verifiedAt": "2026-12-09T18:32:45.164156+08:00",
+      "categoryVerified": true,
+      "time": "每日 09:00–17:00",
+      "organizer": "LIFECODE 生活密碼",
+      "description": "品牌公告載明連續九天的實體開倉活動。",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "market-songshan-christmas-20261219",
+      "title": "好日市集：聖誕的形狀",
+      "city": "台北市",
+      "venue": "松山文創園區文創大街",
+      "address": "台北市信義區光復南路133號",
+      "categories": [
+        "市集"
+      ],
+      "source": "https://www.accupass.com/event/2605040223261816872864",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "13:00–19:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "13:00–19:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "verifiedAt": "2026-12-09T18:32:45.164156+08:00",
+      "categoryVerified": true,
+      "time": "每日 13:00–19:00",
+      "organizer": "好日市集",
+      "lat": 25.043848,
+      "lng": 121.56063,
+      "locationPrecision": "approximate",
+      "coordinateSource": "https://www.tad.gov.tw/m1.aspx?id=A12-00223&sNo=0001016",
+      "poster": null
+    },
+    {
+      "id": "music-subaru-billboard-20261219",
+      "title": "渋谷すばる 30 週年亞洲巡演台北站",
+      "city": "台北市",
+      "venue": "Billboard Live TAIPEI",
+      "address": "台北市信義區松壽路12號 ATT 4 FUN 7F",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://billboardlivetaipeitw.kktix.cc/events/44fc50e6",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "17:00–18:15"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "20:00–21:15"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "17:00–18:15"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "20:00–21:15"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "ticket",
+      "priority": 0,
+      "verifiedAt": "2026-12-09T18:32:45.164156+08:00",
+      "categoryVerified": true,
+      "time": "每日 17:00、20:00 各一場",
+      "organizer": "Billboard Live TAIPEI",
+      "lineup": "渋谷すばる",
+      "performers": [
+        "渋谷すばる"
+      ],
+      "price": "NT$1,700–3,800；雙人席 NT$7,600（依售票頁）",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "fireworks-eda-newyear-20261231",
+      "title": "義大世界 2027 跨年煙火與無人機",
+      "city": "高雄市",
+      "venue": "義大世界",
+      "address": "高雄市大樹區義大世界",
+      "categories": [
+        "煙火",
+        "地方節慶"
+      ],
+      "source": "https://kcginfo.kcg.gov.tw/News_Content.aspx?n=C527413F7300192A&s=15388506A60ACB81",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "time": "23:52–隔日 00:17",
+          "endsAt": "2027-01-01T00:17:00+08:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "verifiedAt": "2026-12-09T18:32:45.164156+08:00",
+      "categoryVerified": true,
+      "time": "12/31 23:52–1/1 00:17",
+      "fireworksTime": "跨年倒數活動安排煙火；全程時間為 23:52–00:17。",
+      "organizer": "義联集團（經營管理委員會）",
+      "lat": 22.730787,
+      "lng": 120.40898,
+      "locationPrecision": "approximate",
+      "coordinateSource": "https://www.taiwan.net.tw/m1.aspx?id=A12-00088&sNo=0001016",
+      "description": "高雄市新聞局活動公告列有無人機及煙火。公告推薦義守大學校園為觀賞點。",
+      "poster": null
+    },
+    {
+      "id": "curated-0",
+      "title": "台北德國聖誕市集",
+      "city": "台北市",
+      "categories": [
+        "市集",
+        "美食"
+      ],
+      "venue": "圓山花博公園長廊廣場",
+      "address": "台北市中山區玉門街1號",
+      "lat": 25.071,
+      "lng": 121.521,
+      "locationPrecision": "approximate",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "time": "12/11、12/12 11:00–21:00；12/13 11:00–20:00",
+      "source": "https://taiwan.ahk.de/tw/event-2026/2026-german-christmas-market-new-taipei-taipei-taoyuan",
+      "official": true,
+      "organizer": "德國經濟辦事處",
+      "price": "免費入場",
+      "priority": 0,
+      "fireworksTime": null,
+      "status": "scheduled",
+      "description": "德式美食、工藝商品及舞台活動。",
+      "sessions": [
+        {
+          "start": "2026-12-11",
+          "end": "2026-12-11",
+          "time": "11:00–21:00"
+        },
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "11:00–21:00"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "11:00–20:00"
+        }
+      ],
+      "verifiedAt": "2026-12-09T10:13:18.947979+00:00",
+      "categoryVerified": true,
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "curated-5",
+      "title": "萌幻巨星耶誕演唱會",
+      "city": "新北市",
+      "categories": [
+        "歌手演出"
+      ],
+      "venue": "新北市市民廣場",
+      "address": "新北市板橋區中山路一段161號",
+      "lat": 25.012,
+      "lng": 121.465,
+      "locationPrecision": "approximate",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "12/12・12/13 18:00–22:00",
+      "source": "https://christmasland.ntpc.gov.tw/news-detail.php?i=251",
+      "official": true,
+      "organizer": "新北歡樂耶誕城",
+      "price": "免費入場",
+      "lineup": "12/12 GENBLUE幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、X-TONE、曾沛慈、盧廣仲。12/13 小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹。",
+      "priority": 0,
+      "fireworksTime": null,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-09T10:13:18.947979+00:00",
+      "categoryVerified": true,
+      "performers": [
+        "GENBLUE 幻藍小熊",
+        "李東軒",
+        "FEniX",
+        "X-TONE",
+        "魏嘉瑩",
+        "黃偉晉",
+        "ARKis",
+        "婁峻碩",
+        "曾沛慈",
+        "盧廣仲",
+        "小男孩樂團",
+        "李杰明",
+        "陳華",
+        "周予天",
+        "陳忻玥",
+        "陳勢安",
+        "Ozone",
+        "品冠",
+        "玖壹壹"
+      ],
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "curated-22",
+      "title": "2026德國聖誕市集・桃園場",
+      "city": "桃園市",
+      "categories": [
+        "市集"
+      ],
+      "venue": "桃園藝文廣場",
+      "address": "桃園市桃園區中正路1188號",
+      "lat": 25.017,
+      "lng": 121.3,
+      "locationPrecision": "approximate",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "time": "12/18、12/19 11:00–20:00；12/20 11:00–19:00",
+      "source": "https://taiwan.ahk.de/tw/event-2026/2026-german-christmas-market-new-taipei-taipei-taoyuan",
+      "official": true,
+      "organizer": "德國經濟辦事處",
+      "price": null,
+      "priority": 0,
+      "fireworksTime": null,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-09T10:13:18.947979+00:00",
+      "categoryVerified": true,
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "11:00–20:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "11:00–20:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "11:00–19:00"
+        }
+      ],
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "verified-3",
+      "title": "美秀集團《等無》巡迴 台中場",
+      "city": "台中市",
+      "venue": "Legacy Taichung",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "19:00 入場，20:00 開演（散場時間未公告）",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://kpmc.com.tw/program/2026-lwh-1205/",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "lineup": "美秀集團",
+      "price": "預售 NT$1,500｜現場 NT$1,800｜身心票 NT$750；以售票頁為準",
+      "verifiedAt": "2026-12-09T10:13:18.947979+00:00",
+      "categoryVerified": true,
+      "sessions": [
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "20:00"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "20:00"
+        }
+      ],
+      "performers": [
+        "美秀集團"
+      ],
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "verified-4",
+      "title": "美秀集團《等無》巡迴 台北場",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "19:00 入場，20:00 開演（散場時間未公告）",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://kpmc.com.tw/program/2026-lwh-1205/",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "lineup": "美秀集團",
+      "price": "預售 NT$1,500｜現場 NT$1,800｜身心票 NT$750；以售票頁為準",
+      "verifiedAt": "2026-12-09T10:13:18.947979+00:00",
+      "categoryVerified": true,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "20:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "20:00"
+        }
+      ],
+      "performers": [
+        "美秀集團"
+      ],
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081725",
+      "title": "2026日月潭花火音樂嘉年華",
+      "city": "南投縣",
+      "venue": "水社碼頭",
+      "address": "南投縣魚池鄉水社碼頭",
+      "lat": 23.8645,
+      "lng": 120.9119,
+      "start": "2026-09-12",
+      "end": "2026-11-14",
+      "source": "https://www.sunmoonlake.gov.tw/Events/Activitys?a=24&id=7",
+      "price": "",
+      "participant": "",
+      "endsAt": "2026-11-14T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "煙火",
+        "地方節慶"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 2,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6ae25e8726b3245efc753740-6fc86eb797",
+      "title": "AKINO GENESIS 台北個人演唱會 “新時代開啟.”",
+      "city": "台北市",
+      "venue": "CLAPPER STUDIO 展演廳(三創生活)",
+      "address": "臺北市中正區正守里市民大道三段2號5樓",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HK62YI",
+      "price": "3200、2600",
+      "performingUnit": "",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "18:00–23:59",
+          "endsAt": "2026-12-12T23:59:00+08:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 2,
+      "sourceKind": "ticket",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6aece9f126b3245efc753797-4da7abc038",
+      "title": "寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會",
+      "city": "台北市",
+      "venue": "台北國際會議中心大會堂",
+      "address": "台北市信義區信義路五段一號",
+      "lat": 25.0336111,
+      "lng": 121.5608333,
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I1K8F9",
+      "price": "4200、3800、3400、3000、2600、2200、1800",
+      "performingUnit": "",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:00–23:59",
+          "endsAt": "2026-12-19T23:59:00+08:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "19:00–23:59",
+          "endsAt": "2026-12-20T23:59:00+08:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 2,
+      "sourceKind": "ticket",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6a10c26926b3243414cccad3-84eeb8a5ad",
+      "title": "2026蔡義德【聲聲不息】演唱會",
+      "city": "台中市",
+      "venue": "台中中興大學惠蓀堂",
+      "address": "台中市南區興大路145號",
+      "lat": 24.1234884,
+      "lng": 120.6769368,
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
+      "price": "12000、10000、6000、5000、3800、3000、2800、2200",
+      "performingUnit": "",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "18:00–20:00",
+          "endsAt": "2026-12-26T20:00:00+08:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "14:30–16:30",
+          "endsAt": "2026-12-27T16:30:00+08:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 2,
+      "sourceKind": "ticket",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6ad658f626b3245efc7536b8-84eeb8a5ad",
+      "title": "陽帆《堅持再堅持》演唱會",
+      "city": "台中市",
+      "venue": "台中中興大學惠蓀堂",
+      "address": "台中市南區興大路145號",
+      "lat": 24.1234884,
+      "lng": 120.6769368,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GUY38Z",
+      "price": "4200、3600、3000、2400、1800、1200、800",
+      "performingUnit": "",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:00–23:00",
+          "endsAt": "2027-01-09T23:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 2,
+      "sourceKind": "ticket",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "681fa5d226b3242b74a3ba7f-0da147e7f5",
+      "title": "「2026年國際沈文程日-小琉球情歌演唱會」 ",
+      "city": "台東縣",
+      "venue": "臺東縣立體育館",
+      "address": "臺東縣臺東市桂林北路52巷124號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
+      "price": "3000、2800、2400、2000、1600、1200",
+      "performingUnit": "",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-20",
+          "time": "15:00–23:00",
+          "endsAt": "2027-03-20T23:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 2,
+      "sourceKind": "ticket",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081642",
+      "title": "2026日月潭Come! Bikeday自行車嘉年華",
+      "city": "南投縣",
+      "venue": "中山路599號",
+      "address": "南投縣魚池鄉中山路599號",
+      "lat": 23.85476,
+      "lng": 120.9053,
+      "start": "2026-11-21",
+      "end": "2026-11-21",
+      "source": "https://theme.sunmoonlake.gov.tw/ComeBikeDay/Index.aspx?l=1",
+      "price": "",
+      "participant": "",
+      "endsAt": "2026-11-21T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "地方節慶"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081670",
+      "title": "2026水流東紅酒音樂祭",
+      "city": "台中市",
+      "venue": "月眉西路800巷99號",
+      "address": "臺中市外埔區月眉西路800巷99號",
+      "lat": 24.32031,
+      "lng": 120.6834,
+      "start": "2026-10-17",
+      "end": "2026-10-17",
+      "source": "https://www.facebook.com/waipu.sldata",
+      "price": "",
+      "participant": "",
+      "endsAt": "2026-10-17T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "休閒"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081694",
+      "title": "2026 Art Taipei 台北國際藝術博覽會",
+      "city": "台北市",
+      "venue": "台北世界貿易中心展覽一館",
+      "address": "臺北市信義區台北世界貿易中心展覽一館",
+      "lat": 25.03316,
+      "lng": 121.5623,
+      "start": "2026-10-30",
+      "end": "2026-11-02",
+      "source": "https://2026.art-taipei.com/taipei/tw/",
+      "price": "",
+      "participant": "",
+      "endsAt": "2026-11-02T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081716",
+      "title": "2026南投世界茶業博覽會",
+      "city": "南投縣",
+      "venue": "中興新村 中興會堂",
+      "address": "南投縣南投市中興新村 中興會堂",
+      "lat": 23.94929,
+      "lng": 120.6962,
+      "start": "2026-10-03",
+      "end": "2026-10-11",
+      "source": "https://www.facebook.com/teaexpo/?locale=zh_TW",
+      "price": "",
+      "participant": "",
+      "endsAt": "2026-10-11T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081802",
+      "title": "2027臺北最HIGH新年城-跨年晚會",
+      "city": "台北市",
+      "venue": "臺北市市民廣場",
+      "address": "臺北市信義區臺北市市民廣場",
+      "lat": 25.03792,
+      "lng": 121.5631,
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "source": "https://www.travel.taipei/zh-tw/event-calendar/details/66403",
+      "price": "",
+      "participant": "",
+      "endsAt": "2027-01-01T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "地方節慶"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081917",
+      "title": "2026基隆海洋老鷹嘉年華",
+      "city": "基隆市",
+      "venue": "港西街國門廣場",
+      "address": "基隆市仁愛區港西街國門廣場",
+      "lat": 25.1322,
+      "lng": 121.7401,
+      "start": "2026-10-03",
+      "end": "2026-10-03",
+      "source": "https://klctb.klcg.gov.tw/News3.aspx?n=7656&sms=12510",
+      "price": "",
+      "participant": "",
+      "endsAt": "2026-10-03T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "地方節慶"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081955",
+      "title": "2026 ITF台灣國際旅展 國家形象館",
+      "city": "台北市",
+      "venue": "南港展覽館1館",
+      "address": "臺北市南港區南港展覽館1館",
+      "lat": 25.05684,
+      "lng": 121.6181,
+      "start": "2026-11-06",
+      "end": "2026-11-09",
+      "source": "https://www.taiwan.net.tw/m1.aspx?sNo=0044613",
+      "price": "",
+      "participant": "",
+      "endsAt": "2026-11-09T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_081958",
+      "title": "2027 新北市平溪天燈節",
+      "city": "新北市",
+      "venue": "南山坪136號",
+      "address": "新北市平溪區南山坪136號",
+      "lat": 25.04679,
+      "lng": 121.7826,
+      "start": "2027-02-20",
+      "end": "2027-02-27",
+      "source": "https://newtaipei.travel/zh-tw/calendar/detail/3691",
+      "price": "",
+      "participant": "",
+      "endsAt": "2027-02-27T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "燈光秀"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "Event_A15010000H_082070",
+      "title": "2027高雄燈會",
+      "city": "高雄市",
+      "venue": "愛河灣",
+      "address": "高雄市苓雅區愛河灣",
+      "lat": 22.61857,
+      "lng": 120.2905,
+      "start": "2027-02-07",
+      "end": "2027-03-01",
+      "source": "https://www.facebook.com/khh.travel",
+      "price": "",
+      "participant": "",
+      "endsAt": "2027-03-01T00:00:00+08:00",
+      "organizer": null,
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "categories": [
+        "燈光秀"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "tourism",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "69c9855226b3242a48a9df49-fa45acc14e",
+      "title": "2026年12月【和美鎮立圖書館-親子英閱繪】",
+      "city": "彰化縣",
+      "venue": "彰化縣和美鎮立圖書館",
+      "address": "彰化縣和美鎮道周路346號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "source": "https://www.facebook.com/profile.php?id=100064506377025",
+      "price": "",
+      "performingUnit": "(中華民國)彰化縣和美鎮立圖書館",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "10:30–11:30",
+          "endsAt": "2026-12-13T11:30:00+08:00"
+        }
+      ],
+      "categories": [
+        "親子"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "69616b5026b3243dd4e6acc8-168c9e9b73",
+      "title": "烽火船說－水下文化資產特展",
+      "city": "台中市",
+      "venue": "文化部文化資產園區",
+      "address": "臺中市南區復興路三段362號",
+      "lat": 24.1329271,
+      "lng": 120.6808935,
+      "start": "2026-01-01",
+      "end": "2026-12-19",
+      "source": "https://reurl.cc/aMgGzG",
+      "price": "",
+      "performingUnit": "(中華民國)文化部文化資產局;(中華民國)國立科學工藝博物館",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-19",
+          "time": "09:00",
+          "endsAt": "2026-12-19T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6ae19da726b3245efc753732-96fd62b489",
+      "title": "藝教紀元—水墨藝術教育暨黃光男教授創作特展",
+      "city": "台北市",
+      "venue": "第1、2展覽廳",
+      "address": "臺北市南海路四十七號",
+      "lat": 25.032319,
+      "lng": 121.51206,
+      "start": "2026-11-28",
+      "end": "2026-12-27",
+      "source": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4606",
+      "price": "",
+      "performingUnit": "",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-11-28",
+          "end": "2026-12-27",
+          "time": "00:00",
+          "endsAt": "2026-12-27T00:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6acf2331eb4399d01039b21c-8295957829",
+      "title": "草圖—林明弘特展",
+      "city": "苗栗縣",
+      "venue": "苗北藝文中心",
+      "address": "350苗栗縣竹南鎮公園路206號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-10-02",
+      "end": "2026-12-27",
+      "source": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo",
+      "price": "",
+      "performingUnit": "林明弘",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-10-02",
+          "end": "2026-12-27",
+          "time": "09:00",
+          "endsAt": "2026-12-27T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "690ba12c26b324253c0dabcc-a447588bcb",
+      "title": "第三特展室（兒童館）：客庄遊樂去－探索客庄生活智慧及節慶生活",
+      "city": "苗栗縣",
+      "venue": "臺灣客家文化館（客家委員會客家文化發展中心）",
+      "address": "苗栗縣銅鑼鄉銅科南路6號",
+      "lat": 24.4663812,
+      "lng": 120.7645055,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "source": "https://thcdc.hakka.gov.tw/1241/1258/7372/8011/post",
+      "price": "",
+      "performingUnit": "(中華民國)客家委員會客家文化發展中心",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "time": "09:00",
+          "endsAt": "2026-12-31T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "695053cf26b32416dc34915d-3df1139620",
+      "title": "元清觀民俗文物常態特展",
+      "city": "彰化縣",
+      "venue": "元清觀民藝館",
+      "address": "彰化縣彰化市陳稜路126號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "source": "https://www.changhua.gov.tw/RowContent/140",
+      "price": "",
+      "performingUnit": "(中華民國)元清觀民藝館",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "time": "09:00",
+          "endsAt": "2026-12-31T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "695053d026b32416dc34915e-4b30c793a0",
+      "title": "彰化縣立圖書館-書道館常態特展",
+      "city": "彰化縣",
+      "venue": "彰化縣立圖書館",
+      "address": "彰化縣彰化市中山路2段500號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "source": "https://www.bocach.gov.tw/cp.aspx?n=184",
+      "price": "",
+      "performingUnit": "(中華民國)彰化縣文化局",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "time": "09:00",
+          "endsAt": "2026-12-31T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6a022afe26b3243414ccc75f-6850377b3a",
+      "title": "金鷹歸來：隆興閣掌中武林特展",
+      "city": "新北市",
+      "venue": "新莊文化藝術中心",
+      "address": "新北市新莊區中平路133號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-04-23",
+      "end": "2026-12-31",
+      "source": "https://www.xzcac.ntpc.gov.tw/xmdoc/cont?xsmsid=0G286658855814597144&sid=0Q104505578179667774",
+      "price": "",
+      "performingUnit": "(中華民國)隆興閣",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-04-23",
+          "end": "2026-12-31",
+          "time": "09:00",
+          "endsAt": "2026-12-31T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6a28645126b3243414ccd0af-a01e0588cb",
+      "title": "從前從前－繪說童話郵票特展",
+      "city": "台北市",
+      "venue": "郵政博物館",
+      "address": "臺北市中正區重慶南路2段45號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-07-11",
+      "end": "2026-12-31",
+      "source": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
+      "price": "",
+      "performingUnit": "(中華民國)郵政博物館",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-07-11",
+          "end": "2026-12-31",
+          "time": "09:00",
+          "endsAt": "2026-12-31T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "697a6a5b26b32454e437c53a-681a63aaff",
+      "title": "《謎知的冒險─開箱百年前的量水黑科技》量水器室特展",
+      "city": "高雄市",
+      "venue": "鼓山區（高雄市）=",
+      "address": "高雄市鼓山區",
+      "lat": null,
+      "lng": null,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "source": "https://heritage.kcg.gov.tw/KhccHeritageWebSite/ArticleManager/AssetsShowDetail/85380aba-040a-41b2-b",
+      "price": "",
+      "performingUnit": "(中華民國)麥薾藝術有限公司",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-12-31",
+          "time": "10:00",
+          "endsAt": "2026-12-31T18:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "698f772f26b32454e437c995-e2548e0464",
+      "title": "2026年1月【雲林布袋戲館-《傳藝之魂‧黃海岱與戲偶之道》特展】",
+      "city": "雲林縣",
+      "venue": "雲林布袋戲館",
+      "address": "雲林縣虎尾鎮林森路一段498號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-01-02",
+      "end": "2026-12-31",
+      "source": "https://www.facebook.com/yunlin.puppet",
+      "price": "",
+      "performingUnit": "(中華民國)雲林布袋戲館 ",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-01-02",
+          "end": "2026-12-31",
+          "time": "10:00",
+          "endsAt": "2026-12-31T18:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "698b826f26b32454e437c8c5-becb4ef1dd",
+      "title": "篳路藍縷．大埔城故事多｜埔里社廳設治150年紀念主題特展",
+      "city": "南投縣",
+      "venue": "國立暨南國際大學圖書館",
+      "address": "南投縣埔里鎮大學路500號",
+      "lat": 23.9511431,
+      "lng": 120.9306649,
+      "start": "2026-02-10",
+      "end": "2026-12-31",
+      "source": "https://www.lib.ncnu.edu.tw/index.php/tw/?fbclid=IwAR31wf7246eQMyBN4erTdYwfb4mC-0Trdib-kfTXSmN1kUqjxyLXIVAmfr0",
+      "price": "",
+      "performingUnit": "(中華民國)南投縣埔里鎮公所",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2026-02-10",
+          "end": "2026-12-31",
+          "time": "09:00",
+          "endsAt": "2026-12-31T21:30:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "6a28645126b3243414ccd0b0-a01e0588cb",
+      "title": "從前從前－繪說童話郵票特展",
+      "city": "台北市",
+      "venue": "郵政博物館",
+      "address": "臺北市中正區重慶南路2段45號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "source": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
+      "price": "",
+      "performingUnit": "(中華民國)郵政博物館",
+      "status": "scheduled",
+      "locationPrecision": "source",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "time": "09:00",
+          "endsAt": "2027-01-03T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "fetchedAt": "2026-12-10T12:48:46.448073+08:00",
+      "categoryVerified": false,
+      "provider": "culture",
+      "official": false,
+      "priority": 4,
+      "sourceKind": "reference",
+      "time": "",
+      "poster": null
+    },
+    {
+      "id": "curated-6",
+      "title": "碧潭閉幕煙火",
+      "city": "新北市",
+      "categories": [
+        "煙火"
+      ],
+      "venue": "碧潭風景區",
+      "lat": 24.956,
+      "lng": 121.536,
+      "locationPrecision": "approximate",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time": "20:00・約 5 分鐘",
+      "source": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=9ff0ec07cace3578f99fd5837f5a9e8d&id=e8ca970cde5c00e1",
+      "official": true,
+      "organizer": "新北市政府觀光旅遊局",
+      "price": null,
+      "priority": 0,
+      "fireworksTime": "20:00・約 5 分鐘",
+      "status": "scheduled",
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "curated-20",
+      "title": "宜蘭市聖誕點燈音樂晚會暨聖誕市集",
+      "city": "宜蘭縣",
+      "categories": [
+        "市集",
+        "歌手演出",
+        "燈光秀"
+      ],
+      "venue": "宜蘭市民之森廣場",
+      "lat": null,
+      "lng": null,
+      "locationPrecision": null,
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "市集 16:00 起，晚會 19:00–21:00",
+      "source": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=413171",
+      "official": true,
+      "organizer": "宜蘭縣政府",
+      "price": null,
+      "priority": 0,
+      "fireworksTime": null,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "curated-21",
+      "title": "宜蘭縣府聖誕音樂晚會暨聖誕市集",
+      "city": "宜蘭縣",
+      "categories": [
+        "市集",
+        "歌手演出"
+      ],
+      "venue": "宜蘭運動公園體育館",
+      "lat": null,
+      "lng": null,
+      "locationPrecision": null,
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "市集 16:00 起，晚會 19:00–21:30",
+      "source": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=413171",
+      "official": true,
+      "organizer": "宜蘭縣政府",
+      "price": null,
+      "priority": 0,
+      "fireworksTime": null,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "curated-26",
+      "title": "小青新咖啡節",
+      "city": "新北市",
+      "categories": [
+        "市集",
+        "美食"
+      ],
+      "venue": "新店碧潭東岸廣場",
+      "lat": 24.956,
+      "lng": 121.536,
+      "locationPrecision": "approximate",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "每日 10:00–21:00",
+      "source": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=b2689728fe6f192ac92dd07d652db137&id=e8ca970cde5c00e1",
+      "official": true,
+      "organizer": "新北市政府農業局",
+      "price": null,
+      "priority": 0,
+      "fireworksTime": null,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "verified-0",
+      "title": "台東香草生活節",
+      "city": "台東縣",
+      "venue": "鐵花步道旁草坪",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "time": "15:00–21:00",
+      "categories": [
+        "市集",
+        "美食",
+        "地方節慶"
+      ],
+      "source": "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6459?fid=9898",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "organizer": "台東縣政府",
+      "description": "香草品牌、在地小農、手作與飲食體驗。",
+      "lat": 22.7538,
+      "lng": 121.1458,
+      "locationPrecision": "approximate",
+      "coordinateSource": "https://www.1968services.tw/travel/C1_376540000A_001285",
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "verified-1",
+      "title": "新營聖誕點燈晚會暨甜蜜園遊市集",
+      "city": "台南市",
+      "venue": "新營文化中心戶外廣場",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "市集 15:00–19:30",
+      "categories": [
+        "市集",
+        "燈光秀",
+        "地方節慶"
+      ],
+      "source": "https://xinying-culture.tainan.gov.tw/index.php?did=963&inter=activity",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "price": "免費",
+      "organizer": "臺南市政府文化局新營文化中心",
+      "address": "台南市新營區中正路23號",
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "verified-2",
+      "title": "金沙鎮歡樂聖誕 × 時光繁星假日市集",
+      "city": "金門縣",
+      "venue": "金沙鎮公所旁、沙美市區",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "",
+      "categories": [
+        "市集",
+        "地方節慶"
+      ],
+      "source": "https://cabkc.kinmen.gov.tw/information?pid=7973&uid=185",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "organizer": "金沙鎮公所",
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "verified-5",
+      "title": "《K21》顏社二十一週年演唱會",
+      "city": "台北市",
+      "venue": "台北流行音樂中心表演廳",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "12/12 19:00；12/13 17:00",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://kaoinc.kktix.cc/events/kiorfd?locale=zh-TW",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "price": "售票",
+      "organizer": "顏社",
+      "address": "台北市南港區市民大道八段99號",
+      "sessions": [
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "19:00"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "17:00"
+        }
+      ],
+      "locationPrecision": "approximate",
+      "sourceKind": "ticket",
+      "lat": 25.0498,
+      "lng": 121.6011,
+      "poster": null
+    },
+    {
+      "id": "stance-fest-2026",
+      "title": "STANCE FEST TAIWAN 台灣汽車潮流文化祭",
+      "city": "台南市",
+      "venue": "大臺南會展中心",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "12/12 13:00–20:00；12/13 09:00–16:30",
+      "categories": [
+        "展覽",
+        "休閒"
+      ],
+      "source": "https://icctainan.com/whats-on-tc-2026/2026-sft/page/2/",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "price": "售票；12 歲以下免費",
+      "address": "台南市歸仁區歸仁十二路3號",
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "tainan-banquet-20261213",
+      "title": "台南總舖師四季辦桌 冬季場",
+      "city": "台南市",
+      "venue": "安平漁光島月牙灣",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "time": "",
+      "categories": [
+        "美食",
+        "地方節慶"
+      ],
+      "source": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8846340",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "price": "桌席售票",
+      "lineup": "明華園總團",
+      "organizer": "臺南市政府",
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hsinchu-fishing-market-20261212",
+      "title": "竹風好市・海味加倍",
+      "city": "新竹市",
+      "venue": "新竹漁港 竹風漁市及波光市集中間廣場",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "time": "兌換時間請查公告",
+      "categories": [
+        "市集",
+        "美食"
+      ],
+      "source": "https://tourism.hccg.gov.tw/events/115",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "organizer": "新竹市政府",
+      "description": "漁港消費活動，發券數量與時間依公告。",
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "taipei-winter-travel-2026",
+      "title": "台灣國際觀光旅遊展 冬季展",
+      "city": "台北市",
+      "venue": "花博公園圓山園區爭艷館",
+      "start": "2026-12-11",
+      "end": "2026-12-14",
+      "time": "",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.expopark.taipei/News_Content.aspx?n=91&s=4636",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "lat": 25.07181,
+      "lng": 121.52099,
+      "locationPrecision": "approximate",
+      "address": "台北市中山區玉門街1號",
+      "sourceKind": "host",
+      "poster": null
+    },
+    {
+      "id": "curated-25",
+      "title": "冬戀蘭陽溫泉季燈飾展示",
+      "city": "宜蘭縣",
+      "categories": [
+        "燈光秀",
+        "地方節慶"
+      ],
+      "venue": "礁溪湯圍溝溫泉公園",
+      "lat": 24.827,
+      "lng": 121.77,
+      "locationPrecision": "approximate",
+      "start": "2026-12-02",
+      "end": "2027-02-21",
+      "time": "每日 17:00–23:00",
+      "source": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=413171",
+      "official": true,
+      "organizer": "宜蘭縣政府",
+      "price": null,
+      "priority": 1,
+      "fireworksTime": null,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "poster": null
+    }
+  ],
+  "coverage": {
+    "monday": "2026-12-07",
+    "sunday": "2026-12-13",
+    "asOf": "2026-12-10",
+    "active": 30,
+    "pins": 12,
+    "cities": {
+      "台北市": 6,
+      "新北市": 5,
+      "基隆市": 0,
+      "桃園市": 0,
+      "新竹市": 1,
+      "新竹縣": 0,
+      "苗栗縣": 2,
+      "台中市": 2,
+      "彰化縣": 4,
+      "南投縣": 1,
+      "雲林縣": 1,
+      "嘉義市": 0,
+      "嘉義縣": 0,
+      "台南市": 3,
+      "高雄市": 1,
+      "屏東縣": 0,
+      "宜蘭縣": 2,
+      "花蓮縣": 0,
+      "台東縣": 1,
+      "澎湖縣": 0,
+      "金門縣": 1,
+      "連江縣": 0
+    },
+    "categories": {
+      "市集": 8,
+      "特賣會": 1,
+      "歌手演出": 5,
+      "煙火": 1,
+      "燈光秀": 3,
+      "地方節慶": 6,
+      "展覽": 13,
+      "美食": 5,
+      "親子": 1,
+      "休閒": 1
+    },
+    "sources": {
+      "editorial": 17,
+      "culture": 13
+    }
+  },
+  "sourceFreshness": {
+    "tourism": {
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
+    },
+    "culture": {
+      "status": "ok",
+      "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
+    }
+  },
+  "pendingCount": 5
+}

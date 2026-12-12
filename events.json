@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T14:41:00+08:00",
+  "generatedAt": "2026-12-12T16:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -4599,13 +4599,187 @@
       "lat": null,
       "lng": null,
       "poster": null
+    },
+    {
+      "id": "hunt-20261212-1500-01",
+      "title": "「我們這個島，超有事！」社區營造成果分享會",
+      "city": "連江縣",
+      "venue": "鐵板社區活動中心／日光春和",
+      "address": "連江縣（鐵板社區活動中心、日光春和，詳細地址依公告）",
+      "categories": [
+        "地方節慶",
+        "休閒"
+      ],
+      "source": "https://www.matsu-news.gov.tw/news/article/246758",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "sessions": [
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "13:00起（15:00移師日光春和）"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T15:05:00+08:00",
+      "categoryVerified": true,
+      "time": "13:00起（15:00移師日光春和）",
+      "description": "縣府文化處主辦，13:00鐵板社區活動中心老酒釀造體驗，15:00日光春和成果分享會。票價依公告（來源未載明票價）。來源：馬祖日報官方公告。",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1500-18",
+      "title": "2026年12月週末虎頭埤音樂展演",
+      "city": "台南市",
+      "venue": "虎頭埤風景區神社休憩所旁",
+      "address": "台南市（虎頭埤風景區，詳細地址依公告）",
+      "categories": [
+        "歌手演出",
+        "休閒"
+      ],
+      "source": "https://htp.tainan.gov.tw/zh-tw/event/news/8160",
+      "start": "2026-12-05",
+      "end": "2026-12-27",
+      "sessions": [
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "10:00–12:00、14:00–16:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-20",
+          "time": "10:00–12:00、14:00–16:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-27",
+          "time": "10:00–12:00、14:00–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T15:05:00+08:00",
+      "categoryVerified": true,
+      "time": "週末10:00–12:00、14:00–16:00（場次依公告）",
+      "description": "街頭藝人音樂展演，遇雨取消不另行公告，歡迎打賞、不提供遊客歡唱；12/13找樂子樂團、12/25林威志等。票價依公告（來源未載明入園費用）。來源：虎頭埤風景區官方頁。",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1530-14",
+      "title": "苗栗CHILL & FUN親子同樂活動",
+      "city": "苗栗縣",
+      "venue": "竹南運動公園（李科永紀念圖書館後方大草地一帶）",
+      "address": "苗栗縣（竹南運動公園，詳細地址依公告）",
+      "categories": [
+        "親子",
+        "地方節慶"
+      ],
+      "source": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&sms=9462&s=1024697",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "13:00–18:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "13:00–18:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T15:40:00+08:00",
+      "categoryVerified": true,
+      "time": "13:00–18:00",
+      "description": "票價依公告。苗栗耶誕城系列，YOYO哥哥姊姊帶動唱、親子互動舞台、闖關集點與每日7場手作坊（共420名額）。來源為苗栗縣政府官方公告。",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1530-06",
+      "title": "2027年阿里山日出印象音樂會",
+      "city": "嘉義縣",
+      "venue": "阿里山國家森林遊樂區祝山觀日平台（停機坪）",
+      "address": "嘉義縣（阿里山國家森林遊樂區祝山觀日平台，詳細地址依公告）",
+      "categories": [
+        "歌手演出",
+        "地方節慶"
+      ],
+      "source": "https://klpas.klcg.gov.tw/News_Content.aspx?n=8030&sms=12575&s=19274",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "05:30–07:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T15:40:00+08:00",
+      "categoryVerified": true,
+      "time": "05:30–07:30",
+      "description": "票價依公告（入園與交通費用依阿里山國家森林遊樂區公告）。嘉義縣文化觀光局辦理，第25屆元旦日出音樂會。來源為政府機關轉知公告。",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1500-05",
+      "title": "「豪爽揮灑‧筆竟情真」金門縣書法學會年度會員創作暨兩岸三地交流展",
+      "city": "金門縣",
+      "venue": "金門縣文化局（三個展場）",
+      "address": "金門縣（金門縣文化局，詳細地址依公告）",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://eykm.ey.gov.tw/page/E075F0ABB8632E5A/1a21623d-1983-4a3b-b7c5-ab1e975ef0aa",
+      "start": "2026-12-05",
+      "end": "2027-01-06",
+      "sessions": [
+        {
+          "start": "2026-12-05",
+          "end": "2027-01-06",
+          "time": "時間依公告"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T15:05:00+08:00",
+      "categoryVerified": true,
+      "time": "時間依公告",
+      "description": "金門縣文化局主辦，約250幅書法作品。票價依公告（來源未載明票價與每日開放時間）。來源：行政院金馬聯合服務中心官方頁。",
+      "lat": null,
+      "lng": null,
+      "poster": null
     }
   ],
   "coverage": {
     "monday": "2026-12-07",
     "sunday": "2026-12-13",
     "asOf": "2026-12-12",
-    "active": 91,
+    "active": 94,
     "pins": 12,
     "cities": {
       "新北市": 16,
@@ -4618,29 +4792,29 @@
       "南投縣": 1,
       "宜蘭縣": 4,
       "台東縣": 1,
-      "台南市": 6,
-      "金門縣": 2,
+      "台南市": 7,
+      "金門縣": 3,
       "新竹市": 3,
       "新竹縣": 1,
       "桃園市": 2,
       "嘉義縣": 2,
       "花蓮縣": 4,
       "嘉義市": 1,
-      "連江縣": 1,
+      "連江縣": 2,
       "澎湖縣": 1,
       "基隆市": 2
     },
     "categories": {
       "市集": 32,
-      "地方節慶": 26,
+      "地方節慶": 27,
       "特賣會": 2,
       "美食": 9,
-      "歌手演出": 18,
+      "歌手演出": 19,
       "親子": 16,
-      "展覽": 19,
+      "展覽": 20,
       "煙火": 1,
       "燈光秀": 13,
-      "休閒": 17,
+      "休閒": 19,
       "親子活動": 1
     },
     "sources": {

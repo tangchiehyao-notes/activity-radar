@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T02:44:00+08:00",
+  "generatedAt": "2026-12-13T03:47:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5270,6 +5270,39 @@
           "start": "2027-01-03",
           "end": "2027-01-03",
           "time": "14:30–16:30"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T17:10:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1700-12",
+      "title": "基隆市愛樂合唱團【舊是現在】音樂會",
+      "city": "基隆市",
+      "venue": "基隆表演藝術中心演藝廳",
+      "address": "基隆市",
+      "categories": [
+        "音樂",
+        "文化"
+      ],
+      "source": "https://klpas.klcg.gov.tw/News_Photo_Content.aspx?n=8045&s=19173",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:30",
+      "description": "以校園民歌為核心的混聲合唱音樂會。",
+      "price": "NT$300、500、800、1,000；餘票見 OPENTIX",
+      "official": true,
+      "sourceKind": "government",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:30"
         }
       ],
       "status": "scheduled",

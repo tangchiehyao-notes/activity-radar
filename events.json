@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T01:50:00+08:00",
+  "generatedAt": "2026-12-13T02:44:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5241,6 +5241,40 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-12T17:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1700-13",
+      "title": "Give Me Five－基隆少年合唱團5周年團慶音樂會",
+      "city": "基隆市",
+      "venue": "基隆表演藝術中心演藝廳",
+      "address": "基隆市",
+      "categories": [
+        "音樂",
+        "親子",
+        "文化"
+      ],
+      "source": "https://klctb.klcg.gov.tw/News_Content.aspx?n=7488&s=19276&sms=12483",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "14:30–16:30",
+      "description": "基隆少年合唱團五周年團慶，攜手在地合唱團跨世代獻聲。",
+      "price": "NT$500、NT$800、NT$2000（藝文贊助票）",
+      "official": true,
+      "sourceKind": "government",
+      "sessions": [
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "14:30–16:30"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T17:10:00+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,

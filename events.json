@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T22:48:00+08:00",
+  "generatedAt": "2026-12-12T23:49:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5111,6 +5111,38 @@
       "lng": null,
       "poster": null,
       "price": "免費索票，餘票未確認"
+    },
+    {
+      "id": "hunt-20261212-1600-06",
+      "title": "愛在聖誕愛在宜蘭聖誕燈車遊行（冬山鄉場）",
+      "city": "宜蘭縣",
+      "venue": "冬山鄉主要市區",
+      "address": "宜蘭縣冬山鄉主要市區",
+      "categories": [
+        "地方節慶",
+        "燈光秀"
+      ],
+      "source": "https://www.e-land.gov.tw/News_Content.aspx?n=2720&s=413171&sms=12290",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:00-19:30",
+      "description": "票價依公告（縣府來源頁未載明）。宜蘭聖誕燈車繞行十二鄉鎮主要市區，冬山鄉場12月19日19:00-19:30，詳細路線依主辦公告。來源為宜蘭縣政府官方頁。",
+      "official": true,
+      "sourceKind": "official",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:00-19:30"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T16:10:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
     }
   ],
   "coverage": {

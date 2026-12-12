@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T19:49:00+08:00",
+  "generatedAt": "2026-12-12T20:49:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5004,6 +5004,39 @@
           "start": "2027-01-24",
           "end": "2027-01-24",
           "time": "10:00–18:00"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T19:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "title": "「禪心．鄉情」李轂摩、蔡友、林隆達、林榮森四家書畫聯展",
+      "city": "南投縣",
+      "venue": "中台世界博物館 B2特展室",
+      "address": "南投縣埔里鎮中台路8號",
+      "categories": [
+        "展覽",
+        "文化"
+      ],
+      "source": "https://ctwm.org.tw/exhibition/special-exhibition/%E7%A6%AA%E5%BF%83-%E9%84%89%E6%83%85-%E6%9D%8E%E8%BD%82%E6%91%A9-%E8%94%A1%E5%8F%8B-%E6%9E%97%E9%9A%86%E9%81%94-%E6%9E%97%E6%A6%AE%E6%A3%AE%E5%9B%9B%E5%AE%B6%E6%9B%B8%E7%95%AB%E8%81%AF%E5%B1%95",
+      "start": "2026-12-29",
+      "end": "2027-02-28",
+      "time": "09:00–17:00，週一休館",
+      "description": "中台世界博物館 B2 特展室。週一及其他休館日、連假調整與票價請見館方參觀資訊。",
+      "price": "館方一般全票 NT$200，優待及免票資格依館方公告",
+      "official": true,
+      "sourceKind": "host",
+      "id": "hunt-20261212-1930-01",
+      "sessions": [
+        {
+          "start": "2026-12-29",
+          "end": "2027-02-28",
+          "time": "09:00–17:00，週一休館"
         }
       ],
       "status": "scheduled",

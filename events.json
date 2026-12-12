@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T21:46:00+08:00",
+  "generatedAt": "2026-12-12T22:48:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5079,6 +5079,38 @@
       "lat": null,
       "lng": null,
       "poster": null
+    },
+    {
+      "id": "hunt-20261212-1600-07",
+      "title": "2026洄瀾藝術節－夢回心聲・唱響洄瀾",
+      "city": "花蓮縣",
+      "venue": "花蓮縣立中正體育館",
+      "address": "花蓮縣花蓮市公園路53號",
+      "categories": [
+        "音樂"
+      ],
+      "source": "https://hlrcp.hccc.gov.tw/activity?id=15783",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00",
+      "description": "12月19日14:00於花蓮縣立中正體育館演出，須索票；餘票未確認。主辦：花蓮縣文化局、國立東華大學。",
+      "official": true,
+      "sourceKind": "official",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T16:10:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "price": "免費索票，餘票未確認"
     }
   ],
   "coverage": {

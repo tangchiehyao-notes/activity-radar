@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T16:45:00+08:00",
+  "generatedAt": "2026-12-12T17:47:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -4773,13 +4773,44 @@
       "lat": null,
       "lng": null,
       "poster": null
+    },
+    {
+      "id": "hunt-20261212-1530-09",
+      "title": "維也納銅管樂團《LIVE》2026臺灣巡演-新竹站",
+      "city": "新竹縣",
+      "venue": "新竹縣政府文化局演藝廳",
+      "address": "新竹縣縣政九路146號",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://www.opentix.life/event/2106995701583536129/",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "sessions": [
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "14:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T15:40:00+08:00",
+      "categoryVerified": true,
+      "time": "14:30",
+      "description": "14:30 開演。售票頁列演出約 100 分鐘（含中場）。票價及售票資訊見 OPENTIX。",
+      "lat": null,
+      "lng": null,
+      "poster": null
     }
   ],
   "coverage": {
     "monday": "2026-12-07",
     "sunday": "2026-12-13",
     "asOf": "2026-12-12",
-    "active": 94,
+    "active": 95,
     "pins": 12,
     "cities": {
       "新北市": 16,
@@ -4795,7 +4826,7 @@
       "台南市": 7,
       "金門縣": 3,
       "新竹市": 3,
-      "新竹縣": 1,
+      "新竹縣": 2,
       "桃園市": 2,
       "嘉義縣": 2,
       "花蓮縣": 4,
@@ -4809,7 +4840,7 @@
       "地方節慶": 27,
       "特賣會": 2,
       "美食": 9,
-      "歌手演出": 19,
+      "歌手演出": 20,
       "親子": 16,
       "展覽": 20,
       "煙火": 1,

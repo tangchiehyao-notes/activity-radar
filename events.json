@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T20:49:00+08:00",
+  "generatedAt": "2026-12-12T21:46:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5042,6 +5042,39 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-12T19:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "title": "神韻藝術團2027台灣巡迴－嘉義場",
+      "city": "嘉義縣",
+      "venue": "嘉義縣表演藝術中心－演藝廳",
+      "address": "嘉義縣民雄鄉建國路二段265號",
+      "categories": [
+        "文化",
+        "音樂"
+      ],
+      "source": "https://ticketstw.shenyun.com/event/list/index/",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "time": "各場次見官方售票頁",
+      "description": "嘉義場日期及場館依官方售票清單，入場時間及票價以售票頁為準。",
+      "price": "付費，依售票頁",
+      "official": true,
+      "sourceKind": "host",
+      "id": "hunt-20261212-1900-05",
+      "sessions": [
+        {
+          "start": "2027-01-15",
+          "end": "2027-01-17",
+          "time": "各場次見官方售票頁"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T19:10:00+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,

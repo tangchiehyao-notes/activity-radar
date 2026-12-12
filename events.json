@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T17:47:00+08:00",
+  "generatedAt": "2026-12-12T18:48:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -4801,6 +4801,37 @@
       "categoryVerified": true,
       "time": "14:30",
       "description": "14:30 開演。售票頁列演出約 100 分鐘（含中場）。票價及售票資訊見 OPENTIX。",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1600-08",
+      "title": "2026洄瀾美展",
+      "city": "花蓮縣",
+      "venue": "花蓮縣運動休閒園區A棟",
+      "address": "花蓮縣吉安鄉中山路一段195號",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.hccc.gov.tw/zh-tw/News/Detail/15826",
+      "start": "2026-12-19",
+      "end": "2027-01-17",
+      "time": "09:00-17:00（週一及國定假日休館）",
+      "description": "票價依主辦公告。第29屆洄瀾美展，24件決審入選作品；12月20日10:00開幕暨頒獎。來源為花蓮縣文化局官方頁。",
+      "official": true,
+      "sourceKind": "official",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2027-01-17",
+          "time": "09:00-17:00（週一及國定假日休館）"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T16:10:00+08:00",
+      "categoryVerified": true,
       "lat": null,
       "lng": null,
       "poster": null

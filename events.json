@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T04:44:00+08:00",
+  "generatedAt": "2026-12-13T05:44:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5336,6 +5336,44 @@
           "start": "2026-12-09",
           "end": "2026-12-22",
           "time": "09:00–17:00，12/12、13、19、20 有現場體驗 10:00–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T17:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1730-04",
+      "title": "12月文學小旅行（一桌楊梅故事／中壢不出國）",
+      "city": "桃園市",
+      "venue": "楊梅火車站出發（12/19）、中壢街區（12/20）",
+      "address": "桃園市",
+      "categories": [
+        "文化",
+        "休閒"
+      ],
+      "source": "https://tylm.tycg.gov.tw/tylm/wSite/ct?xItem=CAL_2c94830da1a08a8301a21c8578aa0035&detail=2c94830da1a08a8301a21c8578aa0035&ctNode=38190&mp=1",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "12/19 09:40–11:40、12/20 10:00–16:00",
+      "description": "桃園文學館走讀，楊梅客庄市場與中壢東南亞街區兩場。",
+      "price": "依官方公告（須報名）",
+      "official": true,
+      "sourceKind": "official",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "09:40–11:40（一桌楊梅故事）"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "10:00–16:00（中壢不出國）"
         }
       ],
       "status": "scheduled",

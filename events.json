@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T23:49:00+08:00",
+  "generatedAt": "2026-12-13T00:47:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5139,6 +5139,39 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-12T16:10:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1730-03",
+      "title": "2026桃園藝術巡演大園場－宋坤傳藝《酬神》",
+      "city": "桃園市",
+      "venue": "航空城博物館園區-05警戒區",
+      "address": "桃園市大園區桃航三路456巷60號",
+      "categories": [
+        "文化",
+        "地方節慶"
+      ],
+      "source": "https://www.tao.tycg.gov.tw/News_Content.aspx?n=5611&sms=10731&s=1998422",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00–15:50",
+      "description": "鼓藝、龍獅、武術舞蹈跨界擊樂戶外演出，自由入場。",
+      "price": "免費（戶外自由入場）",
+      "official": true,
+      "sourceKind": "official",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–15:50"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T17:40:00+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,

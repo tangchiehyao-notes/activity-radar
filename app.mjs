@@ -6,7 +6,8 @@ let openEventId=null;
 const eventLink=row=>location.origin+location.pathname+'#/event/'+encodeURIComponent(row.id);
 const eventIdFromHash=()=>{
   const m=location.hash.match(/^#\/event\/([^/?#]+)$/);
-  return m?decodeURIComponent(m[1]):null;
+  if(!m) return null;
+  try { return decodeURIComponent(m[1]); } catch { return null; }
 };
 function clearEventHash(){
   if(eventIdFromHash()) history.pushState(null,'',location.pathname+location.search);
@@ -35,6 +36,8 @@ function sourceActions(row){
   const label=row.sourceKind==='ticket'?'官方售票':row.sourceKind==='host'?'官方公告':'來源頁面';
   const source=node('a',label);
   source.href=url.href;
+  source.target='_blank';
+  source.rel='noopener';
   source.referrerPolicy='no-referrer';
 
   const copy=node('button','複製公告網址');

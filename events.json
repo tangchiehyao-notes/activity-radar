@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T03:47:00+08:00",
+  "generatedAt": "2026-12-13T04:44:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5312,13 +5312,46 @@
       "lat": null,
       "lng": null,
       "poster": null
+    },
+    {
+      "id": "hunt-20261212-1730-02",
+      "title": "回到當下的藝術——禪繞的靜心旅程",
+      "city": "桃園市",
+      "venue": "桃園光影文化館一樓展覽室",
+      "address": "桃園市桃園區埔新路12號",
+      "categories": [
+        "展覽",
+        "文化"
+      ],
+      "source": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2024029",
+      "start": "2026-12-09",
+      "end": "2026-12-22",
+      "time": "09:00–17:00，12/12、13、19、20 有現場體驗 10:00–16:00",
+      "description": "千人禪繞作品與師生創作展，結合藝術與正念。",
+      "price": "依官方公告",
+      "official": true,
+      "sourceKind": "official",
+      "sessions": [
+        {
+          "start": "2026-12-09",
+          "end": "2026-12-22",
+          "time": "09:00–17:00，12/12、13、19、20 有現場體驗 10:00–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T17:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
     }
   ],
   "coverage": {
     "monday": "2026-12-07",
     "sunday": "2026-12-13",
     "asOf": "2026-12-12",
-    "active": 96,
+    "active": 97,
     "pins": 12,
     "cities": {
       "新北市": 16,
@@ -5335,7 +5368,7 @@
       "金門縣": 3,
       "新竹市": 4,
       "新竹縣": 2,
-      "桃園市": 2,
+      "桃園市": 3,
       "嘉義縣": 2,
       "花蓮縣": 4,
       "嘉義市": 1,
@@ -5350,12 +5383,12 @@
       "美食": 9,
       "歌手演出": 20,
       "親子": 16,
-      "展覽": 21,
+      "展覽": 22,
       "煙火": 1,
       "燈光秀": 13,
       "休閒": 19,
       "親子活動": 1,
-      "文化": 1
+      "文化": 2
     },
     "sources": {
       "editorial": 77,

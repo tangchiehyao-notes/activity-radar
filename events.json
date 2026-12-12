@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-12T13:45:00+08:00",
+  "generatedAt": "2026-12-12T14:41:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -4467,6 +4467,135 @@
       "categoryVerified": true,
       "time": "每日15:00–16:40、19:30–21:00多場",
       "description": "國內外管樂團隊戶外演出，管樂節全期12/18–2027/1/1。戶外場免費。（Muse 13:30 獵集核實）",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1400-02",
+      "title": "點亮豐濱！族語詩歌高聲唱耶誕嘉年華暨文化健康站成果展",
+      "city": "花蓮縣",
+      "venue": "豐濱鄉公所前廣場",
+      "address": "花蓮縣豐濱鄉公所前廣場",
+      "categories": [
+        "地方節慶",
+        "歌手演出",
+        "市集"
+      ],
+      "source": "https://www.feng-bin.gov.tw/News_Content.aspx?n=39988&sms=28691&s=235391",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "17:00-21:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T14:05:00+08:00",
+      "categoryVerified": true,
+      "time": "17:00-21:30",
+      "description": "族語詩歌、教會耶誕布置競賽、文化健康站成果展、近20攤在地攤位與歲末摸彩，張惠春（SAYA）獻唱，免費參加。（Muse 14:00 獵集核實）",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1400-08",
+      "title": "自在相遇 Single, Still Lovely. 旅人驛站聖誕夜",
+      "city": "台東縣",
+      "venue": "旅人驛站 鐵花館",
+      "address": "臺東縣臺東市中山路402號",
+      "categories": [
+        "休閒",
+        "美食"
+      ],
+      "source": "https://www.traveler-inn.com/zh-tw/post/post-uyobvjsh",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "19:30-22:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T14:05:00+08:00",
+      "categoryVerified": true,
+      "time": "19:30-22:00",
+      "description": "18歲以上聖誕舊城走讀與交流活動，住客NT$100、一般民眾NT$299，含啤酒暢飲、熱紅酒與小點。（Muse 14:00 獵集核實）",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1400-10",
+      "title": "2027閃耀新北1314跨河煙火",
+      "city": "新北市",
+      "venue": "淡水金色水岸廣場",
+      "address": "新北市淡水區金色水岸",
+      "categories": [
+        "煙火",
+        "市集",
+        "歌手演出"
+      ],
+      "source": "https://newtaipei.travel/zh-tw/calendar/detail/4147",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "16:00-21:15"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T14:05:00+08:00",
+      "categoryVerified": true,
+      "time": "16:00-21:15，煙火20:27",
+      "description": "16:00起特色市集與舞台演出，20:27施放13分14秒、逾2公里跨河煙火，江美琪、范逸臣等演出，免費。（Muse 14:00 獵集核實）",
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "hunt-20261212-1430-14",
+      "title": "2026苗北藝術節：《國王歌手與TSO的聖誕音樂會》",
+      "city": "苗栗縣",
+      "venue": "苗栗縣苗北藝文中心 演藝廳（苗栗縣公園路206號）",
+      "address": "苗栗縣苗北藝文中心 演藝廳（苗栗縣公園路206號）",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://event.moc.gov.tw/search-2874525.html",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30–16:10"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "official",
+      "priority": 0,
+      "verifiedAt": "2026-12-12T14:35:00+08:00",
+      "categoryVerified": true,
+      "time": "14:30–16:10",
+      "description": "國王歌手與臺北市立交響樂團演出聖誕佳音、迪士尼選曲與胡桃鉗組曲。 票價：300元、500元、700元、1200元、1800元。（Muse 14:30 獵集核實，來源：文化部全國藝文活動資訊系統）",
       "lat": null,
       "lng": null,
       "poster": null

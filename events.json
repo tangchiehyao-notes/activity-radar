@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T05:44:00+08:00",
+  "generatedAt": "2026-12-13T06:42:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -4091,14 +4091,19 @@
         "親子",
         "地方節慶"
       ],
-      "source": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=2029863",
+      "source": "https://cycc.org.tw/en/node/288",
       "start": "2026-12-19",
       "end": "2026-12-27",
       "sessions": [
         {
           "start": "2026-12-19",
+          "end": "2026-12-20",
+          "time": "10:00–17:00"
+        },
+        {
+          "start": "2026-12-25",
           "end": "2026-12-27",
-          "time": "12/19-12/20、12/25-12/27，每日10:00-17:00"
+          "time": "10:00–17:00"
         }
       ],
       "status": "scheduled",

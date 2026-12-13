@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T13:45:00+08:00",
+  "generatedAt": "2026-12-13T14:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5812,6 +5812,40 @@
           "start": "2026-12-20",
           "end": "2026-12-20",
           "time": "15:00 起"
+        }
+      ]
+    },
+    {
+      "title": "媽宮城區文旅走讀（12月14日場）",
+      "city": "澎湖縣",
+      "venue": "澎湖銅山館集合",
+      "address": "澎湖縣馬公市復興里民族路25巷25號",
+      "categories": [
+        "走讀",
+        "文化",
+        "導覽"
+      ],
+      "source": "https://www.accupass.com/event/2608260206216665643820",
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "time": "14:30–17:00",
+      "description": "12/14 14:30–17:00，單場30人，主辦售票頁列報名規則。剩餘名額未確認。",
+      "price": "費用以主辦公告為準",
+      "official": true,
+      "sourceKind": "official",
+      "lat": 23.56573582,
+      "lng": 119.56380395,
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T14:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261213-1400-03",
+      "sessions": [
+        {
+          "start": "2026-12-14",
+          "end": "2026-12-14",
+          "time": "14:30–17:00"
         }
       ]
     }

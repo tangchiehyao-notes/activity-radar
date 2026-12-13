@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T06:42:00+08:00",
+  "generatedAt": "2026-12-13T07:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -3549,7 +3549,7 @@
       ],
       "categoryVerified": true,
       "city": "花蓮縣",
-      "description": "農創市集、舞台、手作與親子闖關；費用與報名未明。",
+      "description": "農創市集、舞台、手作與親子闖關。12/26 提供光復車站至會場接駁，班次未公布。憑 12/25 或 12/26 抵達光復站的火車票根，活動當日可洽服務台兌換 NT$100 市集券，庫存未確認。手作另報名，費用與退回條件見活動頁。",
       "end": "2026-12-26",
       "id": "hualien-rural-party-20261226",
       "lat": null,
@@ -3564,14 +3564,15 @@
           "time": "10:30–16:00"
         }
       ],
-      "source": "https://hualien.ardswc.gov.tw/News/event_more?id=4b93659c73d242c1902d415e9fbebbe8",
+      "source": "https://www.accupass.com/event/2611250613431452313698",
       "sourceKind": "host",
       "start": "2026-12-26",
       "status": "scheduled",
       "time": "10:30–16:00",
       "title": "山海農村派對",
       "venue": "大農大富平地森林園區",
-      "verifiedAt": "2026-12-12T10:43:00+08:00"
+      "verifiedAt": "2026-12-12T10:43:00+08:00",
+      "address": "花蓮縣光復鄉農場路31號"
     },
     {
       "categories": [
@@ -5385,6 +5386,53 @@
       "priority": 0,
       "verifiedAt": "2026-12-12T17:40:00+08:00",
       "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "accupass-2610201024076870541280",
+      "title": "台中國際插畫博覽會《怪可愛漫遊中》",
+      "city": "台中市",
+      "venue": "臺中國際會展中心",
+      "address": "臺中市西屯區黎明路三段1000號",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.accupass.com/event/2610201024076870541280",
+      "sourceKind": "host",
+      "official": true,
+      "categoryVerified": true,
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "time": "依一般入場場次",
+      "price": "早鳥單人 NT$130 至 12/18；一般單日 NT$180，餘票未確認",
+      "description": "12/24 上午買家限定；12/24–26 最晚入場 17:00，12/27 最晚入場 16:00。主辦為開翔國際展覽有限公司。",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "13:00–18:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "10:00–17:00"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T07:50:00+08:00",
       "lat": null,
       "lng": null,
       "poster": null

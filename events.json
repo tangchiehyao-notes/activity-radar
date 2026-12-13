@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T10:48:00+08:00",
+  "generatedAt": "2026-12-13T11:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5643,6 +5643,38 @@
       "lat": null,
       "lng": null,
       "poster": null
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T11:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "2026台中耶誕嘉年華「夢幻童話」",
+      "city": "台中市",
+      "venue": "舊台中火車站前廣場、綠川、柳川水岸廊道",
+      "categories": [
+        "地方節慶",
+        "煙火及燈光秀"
+      ],
+      "source": "https://www.taichung.gov.tw/8868/8872/12026/3424067",
+      "start": "2026-12-14",
+      "end": "2027-01-03",
+      "time": "燈景時段以市府公告為準",
+      "description": "原創夢幻童話主題，舊火車站17公尺主燈、綠川星芒水景、柳川巨型發光玫瑰與水舞秀，週五至週日藝文表演。票價未確認。臺中市政府官方活動行事曆確認日期與三大展區，TVBS第二來源確認點燈時間。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "government",
+      "id": "hunt-20261213-1130-02",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2026-12-14",
+          "end": "2027-01-03",
+          "time": "燈景時段以市府公告為準"
+        }
+      ]
     }
   ],
   "coverage": {

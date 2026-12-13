@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T09:51:00+08:00",
+  "generatedAt": "2026-12-13T10:48:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5571,6 +5571,78 @@
       "lng": null,
       "poster": null,
       "price": "未確認"
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T10:10:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "title": "2026北流耶誕小鎮「耶誕老公公不在家2」",
+      "city": "台北市",
+      "venue": "臺北流行音樂中心陽光廣場",
+      "address": "台北市南港區市民大道八段99號",
+      "categories": [
+        "聖誕",
+        "音樂",
+        "市集"
+      ],
+      "source": "https://www.tmc.taipei/tw/news/announcement/3Ecd358E7Fa1",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "13:00–22:00",
+      "description": "近40組音樂人戶外舞台與店家演出，耶誕市集、美食餐車與闖關，市集13:00–22:00。兩日全程免費入場（餐飲商品另計）。官方原文（臺北流行音樂中心新聞稿2026-12-03）。",
+      "price": "免費入場",
+      "official": true,
+      "sourceKind": "host",
+      "id": "hunt-20261213-1000-01",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-20",
+          "time": "13:00–22:00"
+        }
+      ]
+    },
+    {
+      "title": "Pinkoi × 新光三越「星願奇蹟之森耶誕市集」",
+      "city": "台北市",
+      "venue": "台北車站 1 樓大廳（多功能展演區）",
+      "address": "台北市中正區北平西路3號",
+      "categories": [
+        "聖誕",
+        "市集"
+      ],
+      "source": "https://blog.pinkoi.com/tw/news/expo/2611-taiwan-craft-markets/",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "time": "12/24–26 10:00–22:00、12/27 10:00–20:00",
+      "description": "Pinkoi與新光三越在北車一樓大廳室內耶誕森林辦市集，50+原創設計品牌。主辦方Pinkoi官方部落格公告＋風傳媒報導，日期地點一致。票價未確認。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "host",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-26",
+          "time": "10:00–22:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "10:00–20:00"
+        }
+      ],
+      "id": "hunt-20261213-1030-05",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T10:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
     }
   ],
   "coverage": {

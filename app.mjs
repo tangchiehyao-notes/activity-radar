@@ -270,7 +270,7 @@ async function start(){
   $('city').onchange=()=>render({recenter:true});
   for(const id of ['period','from','to']) $(id).onchange=()=>render();
   $('search').onsubmit=event=>{event.preventDefault();render({fit:true});};
-  $('reset').onclick=()=>{type='';$('city').value='';$('period').value='week';$('keyword').value='';$('from').value=$('to').value=taipeiDay();render({recenter:true});};
+  $('reset').onclick=()=>{type='';$('city').value='';$('period').value='seven';$('keyword').value='';$('from').value=$('to').value=taipeiDay();render({recenter:true});};
   $('retry').onclick=loadEvents;
   $('keyword').onsearch=()=>render();
   $('view').onclick=setView;$('close').onclick=()=>closeDrawer(true);

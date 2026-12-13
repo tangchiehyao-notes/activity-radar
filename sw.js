@@ -1,5 +1,5 @@
 const PREFIX='activity-radar-';
-const CACHE=PREFIX+'shell-v6-6';
+const CACHE=PREFIX+'shell-v6-6-seven';
 const SHELL=['./','./index.html','./style.css','./app.mjs','./model.mjs','./manifest.webmanifest','./icon-192.png','./icon-512.png','./vendor/leaflet.js','./vendor/leaflet.css','./data-land.json','./events.json','./release.json'];
 async function valid(response, path) {
   if (!response.ok || response.redirected) return false;

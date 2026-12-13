@@ -19,6 +19,7 @@ function shift(day, days){
 export function bounds(period,day,from,to){
   const monday=shift(day,-(new Date(day+'T00:00:00Z').getUTCDay()+6)%7);
   switch(period){
+    case 'seven': return [day,shift(day,6)];
     case 'today': return [day,day];
     case 'tomorrow': return [shift(day,1),shift(day,1)];
     case 'week': return [monday,shift(monday,6)];

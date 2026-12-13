@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T12:50:00+08:00",
+  "generatedAt": "2026-12-13T13:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5742,6 +5742,78 @@
         }
       ],
       "address": "基隆市中正區和一路2巷11號"
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T13:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "2026糸糸市集 Taiwan Yarn Festival（第六屆）",
+      "city": "台北市",
+      "venue": "松山文創園區北向製菸工廠",
+      "address": "台北市信義區光復南路133號",
+      "categories": [
+        "市集",
+        "文創",
+        "手作"
+      ],
+      "source": "https://taiwanyarnfestival.oen.tw/events/3J7ubuTQYT5quH2nhbQURptoLDl",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "time": "12/18 11:00 開始、12/20 17:00 結束（每日開放時間依主辦公告）",
+      "description": "線材與編織市集。12/12 起停止網路售票，活動期間現場單日票 NT$250。",
+      "price": "單日票250元",
+      "official": true,
+      "sourceKind": "ticket",
+      "id": "hunt-20261213-1300-02",
+      "lat": 25.04483551,
+      "lng": 121.56007001,
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-20",
+          "time": "12/18 11:00 開始、12/20 17:00 結束（每日開放時間依主辦公告）"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T13:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "衛武營黃昏市集｜遇見冬日「聖誕夢」12/19–20",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心北廣場",
+      "address": "高雄市鳳山區三多一路1號",
+      "categories": [
+        "市集",
+        "聖誕"
+      ],
+      "source": "https://venuehire.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7?lang=zh",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "15:00 起",
+      "description": "衛武營北廣場黃昏市集，自由參與。此筆僅列 12/19、20 場次。",
+      "price": "市集區免費入場",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1300-03",
+      "lat": 22.6231821,
+      "lng": 120.34247838,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "15:00 起"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "15:00 起"
+        }
+      ]
     }
   ],
   "coverage": {

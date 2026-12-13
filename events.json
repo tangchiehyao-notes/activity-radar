@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T11:45:00+08:00",
+  "generatedAt": "2026-12-13T12:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5675,6 +5675,73 @@
           "time": "燈景時段以市府公告為準"
         }
       ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T11:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "115年冬季新北好茶（坪林主場）",
+      "city": "新北市",
+      "venue": "新北市坪林茶業博物館旁廣場",
+      "categories": [
+        "市集",
+        "美食",
+        "地方節慶",
+        "文化"
+      ],
+      "source": "https://newtaipei.travel/zh-tw/calendar/detail/4116",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "10:00–17:00",
+      "description": "60攤特色市集、在地小吃、闖關、茶鄉印記尋寶與小小茶師體驗，消費滿額贈品茗杯／小茶罐。全期12/5–12/20含台北希望廣場場與坪林12/12、13、19、20，本筆列坪林主場週末場。票價未確認。新北市觀光旅遊網官方活動頁確認日期時段地點，經濟日報第二來源佐證。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "government",
+      "id": "hunt-20261213-1130-05",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-20",
+          "time": "10:00–17:00"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T12:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "【委託行走讀系列】正港正濱味！漁業 vs 原民之謎",
+      "city": "基隆市",
+      "venue": "集合：八尺門停車場（路線經正濱漁港、和平島、阿拉寶灣／奇浩部落）",
+      "categories": [
+        "文化",
+        "休閒"
+      ],
+      "source": "https://www.accupass.com/event/2611041055442048712088",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "10:00–14:00",
+      "description": "主辦委託行街區走讀，含導覽、便當、DIY、保險，10人成團，ACCUPASS報名。官方原文（主辦活動頁）。",
+      "price": "原價1,280元、早鳥999元",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1200-01",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "10:00–14:00"
+        }
+      ],
+      "address": "基隆市中正區和一路2巷11號"
     }
   ],
   "coverage": {

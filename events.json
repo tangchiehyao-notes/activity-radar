@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T07:50:00+08:00",
+  "generatedAt": "2026-12-13T08:49:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5436,6 +5436,76 @@
       "lat": null,
       "lng": null,
       "poster": null
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T08:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "title": "金寧圖書館親子體驗：薑餅屋裡的聖誕奇蹟／冬至玩創意",
+      "city": "金門縣",
+      "venue": "金寧鄉圖書館二樓研習教室",
+      "address": "金門縣金寧鄉圖書館",
+      "categories": [
+        "親子"
+      ],
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592352/",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "09:00–12:00；14:30–16:30",
+      "description": "限金門地區親子家庭，每場 30 組。線上報名、電話通知錄取後，須按期限借閱 10 本書完成報名。名額與費用未確認。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "host",
+      "id": "hunt-20261213-0830-01",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "09:00–12:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:30–16:30"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T08:40:00+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "title": "2026新北耶誕平安晚會—萌幻奇遇 佳音來臨",
+      "city": "新北市",
+      "venue": "新北市市民廣場",
+      "address": "新北市板橋區中山路1段161號",
+      "categories": [
+        "地方節慶",
+        "親子"
+      ],
+      "source": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=671cc3f5f056cd3df36ba8b48e0d5ec2&id=2d113acd09f81b46",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "14:00–22:00",
+      "description": "新北市政府民政局與教會舉辦，包含愛心園遊會、晚會及合唱。費用及報名條件未確認。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "host",
+      "id": "hunt-20261213-0830-03",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:00–22:00"
+        }
+      ]
     }
   ],
   "coverage": {

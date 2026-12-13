@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T08:49:00+08:00",
+  "generatedAt": "2026-12-13T09:51:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -5506,6 +5506,71 @@
           "time": "14:00–22:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261213-0930-01",
+      "title": "岡山醒村「眾神聖誕」",
+      "city": "高雄市",
+      "venue": "岡山醒村",
+      "address": null,
+      "categories": [
+        "市集",
+        "地方節慶"
+      ],
+      "source": "https://khvillages.kcg.gov.tw/Announcement/C000002?ID=39e05b55-0f21-4fdb-8b11-15db46ef7bd0&PageType=1",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-20",
+          "time": "未確認"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "government",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T09:40:00+08:00",
+      "categoryVerified": true,
+      "time": "未確認",
+      "description": "主題市集、節慶體驗及露天電影。活動期間無汽車停車場；文化局公告岡山火車站及捷運岡山高醫站往返醒村免費接駁，班次未確認。",
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "price": "未確認"
+    },
+    {
+      "id": "hunt-20261213-0930-02",
+      "title": "鳳山黃埔新村「聖誕星空電影院」",
+      "city": "高雄市",
+      "venue": "鳳山黃埔新村",
+      "address": null,
+      "categories": [
+        "地方節慶"
+      ],
+      "source": "https://khvillages.kcg.gov.tw/Announcement/C000002?ID=39e05b55-0f21-4fdb-8b11-15db46ef7bd0&PageType=1",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-26",
+          "time": "依主辦公告"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "government",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T09:40:00+08:00",
+      "categoryVerified": true,
+      "time": "依主辦公告",
+      "description": "黃埔新村聖誕電影特別企劃。開演時間、片名及費用未確認。",
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "price": "未確認"
     }
   ],
   "coverage": {

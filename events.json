@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-13T14:45:00+08:00",
+  "generatedAt": "2026-12-15T01:47:37+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -4447,7 +4447,7 @@
     },
     {
       "id": "hunt-20261212-1330-10",
-      "title": "2026嘉義市國際管樂節・戶外音樂會（12/25–27）",
+      "title": "2026嘉義市國際管樂節・戶外音樂會",
       "city": "嘉義市",
       "venue": "中正公園、文化公園",
       "address": "嘉義市中正公園／文化公園",
@@ -4455,14 +4455,333 @@
         "歌手演出",
         "親子"
       ],
-      "source": "https://www.chiayiband.com.tw/2026/en/program/schedule.html",
-      "start": "2026-12-25",
-      "end": "2026-12-27",
+      "source": "https://www.chiayiband.com.tw/2026/tw/program/schedule.html",
+      "start": "2026-12-20",
+      "end": "2027-01-01",
       "sessions": [
         {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "中正公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "文化公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "中正公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "文化公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-21",
+          "end": "2026-12-21",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-21",
+          "end": "2026-12-21",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
           "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "中正公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "文化公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "中正公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "文化公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "中正公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "文化公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "中正公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "文化公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "中正公園",
+          "time": "17:00–17:40"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "文化公園",
+          "time": "17:00–17:40"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-27",
           "end": "2026-12-27",
-          "time": "每日15:00–16:40、19:30–21:00多場"
+          "venue": "中正公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "venue": "文化公園",
+          "time": "15:00–15:40"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "venue": "中正公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "venue": "文化公園",
+          "time": "16:00–16:40"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "venue": "文化公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "venue": "文化公園",
+          "time": "20:20–21:00"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "venue": "中正公園",
+          "time": "19:30–20:10"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "venue": "中正公園",
+          "time": "20:20–21:00"
         }
       ],
       "status": "scheduled",
@@ -4471,8 +4790,8 @@
       "priority": 0,
       "verifiedAt": "2026-12-12T13:35:00+08:00",
       "categoryVerified": true,
-      "time": "每日15:00–16:40、19:30–21:00多場",
-      "description": "國內外管樂團隊戶外演出，管樂節全期12/18–2027/1/1。戶外場免費。（Muse 13:30 獵集核實）",
+      "time": "依場地與日期，詳見官方節目表",
+      "description": "中正公園：12/20–27、1/1。文化公園：12/20、12/22–29。12/30、31 無戶外場。逐場時間見主辦節目表。",
       "lat": null,
       "lng": null,
       "poster": null
@@ -5848,6 +6167,849 @@
           "time": "14:30–17:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261212-1600-09",
+      "title": "2026田尾聖誕市集",
+      "city": "彰化縣",
+      "venue": "田尾鄉怡心園",
+      "address": "彰化縣田尾鄉民族路一段156號",
+      "categories": [
+        "市集",
+        "聖誕"
+      ],
+      "source": "https://www.chcg.gov.tw/TSO/tianwei/04bulletin/bulletin02_con.aspx?bull_id=442836",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "09:00–18:00",
+      "description": "入場費依主辦公告（來源標示未載明）。田尾怡心園聖誕市集。來源為集時通媒體整理。 更正：田尾鄉公所官方公告僅確認12/20怡心園歲末感恩市集，12/19場次無官方證據，已改依官方日期時段。",
+      "official": true,
+      "sourceKind": "official",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "09:00–18:00"
+        }
+      ],
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T17:40:00+08:00",
+      "categoryVerified": true,
+      "lat": 23.896255,
+      "lng": 120.531969,
+      "poster": null
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T15:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "2026基隆美展成果展",
+      "city": "基隆市",
+      "venue": "基隆美術館301展覽室",
+      "address": "基隆市中正區信一路181號",
+      "categories": [
+        "展覽",
+        "文化"
+      ],
+      "source": "https://kmoa.klcg.gov.tw/News_Content.aspx?n=7503&s=19130",
+      "start": "2026-11-20",
+      "end": "2026-12-19",
+      "time": "週二至週日10:00–18:00，週一及國定假日休館",
+      "description": "基隆美術館官方12月展覽公告明載展期至12/19、免費入場（部分媒體寫至12/20，以官方為準）。",
+      "price": "免費入場",
+      "official": true,
+      "sourceKind": "government",
+      "id": "hunt-20261213-1500-05",
+      "lat": 25.131347,
+      "lng": 121.744152,
+      "sessions": [
+        {
+          "start": "2026-11-20",
+          "end": "2026-12-19",
+          "time": "週二至週日10:00–18:00（週一休館）"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T15:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "新竹縣立總圖書館正式開館",
+      "city": "新竹縣",
+      "venue": "新竹縣立總圖書館",
+      "address": "新竹縣竹北市自強三路155號",
+      "categories": [
+        "文化",
+        "休閒"
+      ],
+      "source": "https://www.hclibraryopening.com.tw/",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "14:00正式開館（上午不開放）",
+      "description": "聯合、自由兩獨立媒體引新竹縣政府文化局說法確認。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "host",
+      "id": "hunt-20261213-1530-08",
+      "lat": 24.81439858,
+      "lng": 121.01883776,
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "14:00正式開館（上午不開放）"
+        }
+      ]
+    },
+    {
+      "title": "KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST 台北場（米津玄師）",
+      "city": "台北市",
+      "venue": "臺北大巨蛋",
+      "address": "台北市信義區忠孝東路四段515號",
+      "categories": [
+        "演唱會",
+        "歌手演出"
+      ],
+      "source": "https://yk2026.abigart.com/",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "time": "兩日皆15:00入場、18:00開演",
+      "description": "主辦BIG ART官方活動頁載明日期、入場／開演時間與票價，臺北市大型群聚活動安全管理資訊網行事曆同步列管12/26–27臺北大巨蛋。實名制。",
+      "price": "NT$1,800–5,980",
+      "official": true,
+      "sourceKind": "official",
+      "lat": 25.04229633,
+      "lng": 121.5607567,
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T16:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261213-1630-01",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-27",
+          "time": "兩日皆15:00入場、18:00開演"
+        }
+      ]
+    },
+    {
+      "title": "《漂浪半島》原創民謠搖滾音樂劇（2026南風音樂節）",
+      "city": "屏東縣",
+      "venue": "恆春文化中心劇場館",
+      "address": "屏東縣恆春鎮東門路1巷18號",
+      "categories": [
+        "演唱會",
+        "節慶",
+        "文化"
+      ],
+      "source": "https://fengyu.tako.life/news/calendar/ticketed-drifting-peninsula-original-musical",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "每日14:30開演",
+      "description": "原創音樂劇，12/19、20 各14:30於恆春文化中心劇場館演出，購票依主辦頁。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "ticket",
+      "lat": 22.00378747,
+      "lng": 120.74971867,
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T16:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261213-1630-04",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:30開演"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30開演"
+        }
+      ]
+    },
+    {
+      "title": "「麋鹿了22次響奏你」2026年聖誕音樂會",
+      "city": "台南市",
+      "venue": "新營文化中心演藝廳",
+      "address": "臺南市新營區中正路23號",
+      "categories": [
+        "音樂",
+        "聖誕"
+      ],
+      "source": "https://xinying-culture.tainan.gov.tw/index.php?inter=activity&did=954",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:30 起",
+      "description": "善化高中音「躍」校友管樂團演出。免費索票入場，剩餘票券未確認。",
+      "price": "免費，需索票",
+      "official": true,
+      "sourceKind": "official",
+      "lat": null,
+      "lng": null,
+      "id": "hunt-20261213-1730-01",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T17:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:30 起"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T17:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "打開名人書坊：吳鈞堯「故事與軼事：作家的種種不為人知」講座",
+      "city": "金門縣",
+      "venue": "國立金門大學圖資大樓陳開蓉會議廳",
+      "address": "金門縣金寧鄉大學路1號",
+      "categories": [
+        "講座",
+        "文學"
+      ],
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592343/",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00–16:00（13:30報到）",
+      "description": "金門縣文化局主辦、金門大學合辦，作家吳鈞堯返鄉談創作故事。官方原文（金門日報，海報文化局提供）。",
+      "price": "未確認（需線上報名）",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1700-02",
+      "lat": 24.44848196,
+      "lng": 118.32267532,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–16:00（13:30報到）"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T17:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "「情緒有感‧從耳開始」SEL情緒覺察與自我照顧工作坊（文化局場）",
+      "city": "金門縣",
+      "venue": "金門縣文化局演藝廳三樓會議室",
+      "address": "金門縣金城鎮環島北路一段66號",
+      "categories": [
+        "工作坊",
+        "講座"
+      ],
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592351/",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "09:00–12:00（限額40名，線上報名）",
+      "description": "文化局多元閱讀推廣，耳穴保健師謝佩琳主講含實作。官方原文（金門日報）。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1700-03",
+      "lat": 24.44090215,
+      "lng": 118.32342267,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "09:00–12:00（限額40名，線上報名）"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T15:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "2026糖都嘉年華「建國眷村村里蚤市」",
+      "city": "雲林縣",
+      "venue": "虎尾建國眷村文創園區",
+      "address": "雲林縣虎尾鎮建國一村55號",
+      "categories": [
+        "市集",
+        "地方節慶"
+      ],
+      "source": "https://tour.yunlin.gov.tw/main/modules/MySpace/BlogInfo.php?xmlid=1052687",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "",
+      "description": "雲林縣觀光網確認 12/19 建國眷村文創園區村里蚤市。公告未載本場時間或價格。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1530-01",
+      "lat": 23.71415,
+      "lng": 120.422,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "title": "《神韻2027台灣巡迴演出》台北場",
+      "city": "台北市",
+      "venue": "臺北表演藝術中心",
+      "address": "臺北市士林區劍潭路1號",
+      "categories": [
+        "文化",
+        "舞蹈",
+        "音樂"
+      ],
+      "source": "https://tpac.org.taipei/program/2073",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "time": "",
+      "description": "場次及票價依場館公告，售票狀態以售票系統為準。",
+      "price": "NT$2,600–6,000",
+      "official": true,
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null,
+      "id": "hunt-20261213-1730-05",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T17:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "19:30"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "14:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "19:30"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "14:00"
+        }
+      ]
+    },
+    {
+      "title": "NCT 127 5TH TOUR 'NEO CITY : TAIPEI - THE REDLINE' 台北站",
+      "city": "台北市",
+      "venue": "台北小巨蛋",
+      "address": "臺北市松山區南京東路四段2號",
+      "categories": [
+        "音樂",
+        "演唱會"
+      ],
+      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=8D53F44C29594FDC&sms=F9A95D3F5A5C2C68",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "18:00",
+      "description": "場次及票價依場館公告，售票狀態以售票系統為準。",
+      "price": "NT$800–6,380",
+      "official": true,
+      "sourceKind": "official",
+      "lat": null,
+      "lng": null,
+      "id": "hunt-20261213-1730-06",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T17:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "sessions": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T15:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "2026南投縣玉山美術獎得獎作品展",
+      "city": "南投縣",
+      "venue": "南投縣政府文化局",
+      "address": "南投縣南投市建國路135號",
+      "categories": [
+        "展覽",
+        "文化"
+      ],
+      "source": "https://data.nantou.gov.tw/dataset/502bdf01-a881-42b5-a035-88ab30afcf16/resource/9324a2af-051e-4e04-8192-7a3cd027ae78/preview",
+      "start": "2026-12-12",
+      "end": "2026-12-31",
+      "time": "",
+      "description": "南投縣 12 月藝文活動表第 116 項，展期 12/12 至 12/31。每日開放時段與票價待確認。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1530-03",
+      "lat": 23.90799,
+      "lng": 120.68155,
+      "sessions": [
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-31",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T15:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "李一星2026個展：白噪音",
+      "city": "嘉義縣",
+      "venue": "國立中正大學圖書館 1F 多功能展演廳、B1 藝術迴廊",
+      "address": "嘉義縣民雄鄉大學路一段168號",
+      "categories": [
+        "展覽",
+        "文化"
+      ],
+      "source": "https://lib.ccu.edu.tw/p/406-1011-93750,r11.php?Lang=zh-tw",
+      "start": "2026-10-16",
+      "end": "2026-12-31",
+      "time": "",
+      "description": "中正大學圖書館公告展期 10/16–12/31，展出分布於圖書館一樓及地下一樓。請查圖書館開放時間。",
+      "price": "未確認",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1530-04",
+      "lat": 23.55858,
+      "lng": 120.47222,
+      "sessions": [
+        {
+          "start": "2026-10-16",
+          "end": "2026-12-31",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-13T15:40:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "title": "2026糖都嘉年華「華武壟糖業文化路徑主題導覽」",
+      "city": "雲林縣",
+      "venue": "雲林故事館（集合）",
+      "address": "雲林縣虎尾鎮林森路一段528號",
+      "categories": [
+        "文化",
+        "休閒"
+      ],
+      "source": "https://docs.google.com/forms/d/e/1FAIpQLSfLHATeGbDQYd5oSoPl7u9L-upq2FoTHwHk3b3zjUJqoaqi6w/viewform",
+      "start": "2026-12-26",
+      "end": "2027-03-28",
+      "time": "",
+      "description": "主辦報名表列 26 梯，15 歲以上，每梯 15 人，線上或現場報名。12/26 首梯表單標已額滿，其他梯次以報名頁為準。",
+      "price": "免費",
+      "official": true,
+      "sourceKind": "official",
+      "id": "hunt-20261213-1530-02",
+      "lat": 23.709118,
+      "lng": 120.432851,
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": ""
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": ""
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": ""
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": ""
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": ""
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": ""
+        },
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": ""
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": ""
+        },
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": ""
+        },
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": ""
+        },
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": ""
+        },
+        {
+          "start": "2027-01-31",
+          "end": "2027-01-31",
+          "time": ""
+        },
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": ""
+        },
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-14",
+          "time": ""
+        },
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": ""
+        },
+        {
+          "start": "2027-02-21",
+          "end": "2027-02-21",
+          "time": ""
+        },
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": ""
+        },
+        {
+          "start": "2027-02-28",
+          "end": "2027-02-28",
+          "time": ""
+        },
+        {
+          "start": "2027-03-06",
+          "end": "2027-03-06",
+          "time": ""
+        },
+        {
+          "start": "2027-03-07",
+          "end": "2027-03-07",
+          "time": ""
+        },
+        {
+          "start": "2027-03-13",
+          "end": "2027-03-13",
+          "time": ""
+        },
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-14",
+          "time": ""
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-20",
+          "time": ""
+        },
+        {
+          "start": "2027-03-21",
+          "end": "2027-03-21",
+          "time": ""
+        },
+        {
+          "start": "2027-03-27",
+          "end": "2027-03-27",
+          "time": ""
+        },
+        {
+          "start": "2027-03-28",
+          "end": "2027-03-28",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "kcg-bridge-sugar-20261219",
+      "title": "2026橋頭糖藝文化節－橋糖喜事",
+      "city": "高雄市",
+      "venue": "橋頭糖廠",
+      "address": "高雄市橋頭區糖廠路24號",
+      "categories": [
+        "地方節慶"
+      ],
+      "source": "https://kcginfo.kcg.gov.tw/News_Content.aspx?n=C527413F7300192A&s=564A5BCE68C62850&sms=114AAE178CD95D4C",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "09:00–17:00",
+      "price": "未確認",
+      "description": "高雄市府公告 12/19 09:00–17:00。里民園遊券資格另依區公所公告。",
+      "official": true,
+      "sourceKind": "official",
+      "status": "scheduled",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "09:00–17:00"
+        }
+      ]
+    },
+    {
+      "id": "hualien-meilun-forest-20261219",
+      "title": "2026森之音・美崙山森林季",
+      "city": "花蓮縣",
+      "venue": "花蓮市美崙山大草坪",
+      "address": "",
+      "categories": [
+        "市集",
+        "親子",
+        "音樂"
+      ],
+      "source": "https://www.hl.gov.tw/News_Content.aspx?n=32725&s=235408&sms=25832",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "",
+      "price": "免費入場",
+      "description": "12/19 11:00–19:00、12/20 11:00–18:00。個別體驗依現場公告。",
+      "official": true,
+      "sourceKind": "official",
+      "status": "scheduled",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "11:00–19:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "11:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "furever-songshan-20261218",
+      "title": "毛孩藝術生活節 FURever Art Festival 2026",
+      "city": "台北市",
+      "venue": "松山文創園區2號倉庫",
+      "address": "",
+      "categories": [
+        "展覽",
+        "市集"
+      ],
+      "source": "https://www.songshanculturalpark.org/exhibition/activity/c738025c-425f-4fdb-b7f0-79fcf49c7dc1",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "time": "11:00–19:00",
+      "price": "免費入場",
+      "description": "每日11:00–19:00，18:40最後入場。",
+      "official": true,
+      "sourceKind": "official",
+      "status": "scheduled",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "ty-airmuseum-xmas-20261225",
+      "title": "航空城博物館05警戒區聖誕活動",
+      "city": "桃園市",
+      "venue": "航空城博物館05警戒區",
+      "address": "桃園市大園區桃航三路456巷60號",
+      "source": "https://culture.tycg.gov.tw/News_Content.aspx?n=8812&s=1998457&sms=12719",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "time": "10:00–17:00",
+      "description": "現場自由參與，徽章、彩繪及祈願森林另採現場報名及各別時段。",
+      "price": "未確認",
+      "categories": [
+        "地方節慶"
+      ],
+      "official": true,
+      "sourceKind": "official",
+      "status": "scheduled",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "10:00–17:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "10:00–17:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "10:00–17:00"
+        }
+      ]
+    },
+    {
+      "id": "fourfour-nancun-xmas-20261219",
+      "title": "四四南村×新動市集：南村耶耶YA",
+      "city": "台北市",
+      "venue": "信義公民會館中央廣場",
+      "address": "",
+      "source": "https://17847market.com.tw/【台北】-12-1912-20-四四南村x新動市集part3-南村耶耶ya-臺北市/",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "11:00–18:00",
+      "description": "主辦招商頁列每日時段，公告的攤商費用不適用於一般觀眾。",
+      "price": "未確認",
+      "categories": [
+        "地方節慶"
+      ],
+      "official": true,
+      "sourceKind": "official",
+      "status": "scheduled",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "11:00–18:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "11:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "weiwuying-69dda80cc3aa6c0007ef8b22",
+      "title": "衛武營芭蕾舞劇《遇見胡桃鉗》",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心戲劇院",
+      "address": "高雄市鳳山區三多一路1號",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/69dda80cc3aa6c0007ef8b22?lang=zh",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "19:30"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:30"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30"
+        }
+      ],
+      "time": "12/18 19:30、12/19–20 14:30",
+      "price": "NT$600／900／1,200／1,500",
+      "description": "節目約120分鐘，含中場休息20分鐘。建議5歲以上觀賞。票價為公告票面。",
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T00:43:04+08:00",
+      "categoryVerified": true,
+      "lat": 22.6231821,
+      "lng": 120.34247838,
+      "poster": null
+    },
+    {
+      "id": "weiwuying-69b9fe66f0402e0007963cd1",
+      "title": "2026 明華園總團旗艦製作《烏龍天下》",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心歌劇院",
+      "address": "高雄市鳳山區三多一路1號",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/69b9fe66f0402e0007963cd1?lang=zh",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:30"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30"
+        }
+      ],
+      "time": "每日 14:30",
+      "price": "NT$200–2,800",
+      "description": "明華園戲劇總團歌仔戲演出，公告票面 NT$200–2,800。",
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T01:47:37+08:00",
+      "categoryVerified": true,
+      "lat": 22.6231821,
+      "lng": 120.34247838,
+      "poster": null
     }
   ],
   "coverage": {

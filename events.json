@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T15:46:47+08:00",
+  "generatedAt": "2026-12-15T16:43:13+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7262,6 +7262,31 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-15T15:46:47+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "juisui-yearend-20261218",
+      "title": "115年瑞穗鄉歲末感恩聯歡晚會",
+      "city": "花蓮縣",
+      "venue": "瑞穗鄉公所前廣場",
+      "address": "花蓮縣瑞穗鄉瑞穗鄉公所前廣場",
+      "categories": [
+        "地方節慶",
+        "市集"
+      ],
+      "source": "https://www.juisui.gov.tw/News_Content.aspx?n=1554&s=233713&sms=9857",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "18:00–22:00",
+      "description": "公所預告時段為18:00–22:00，依現場公告。入場費未載明。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T16:43:13+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,

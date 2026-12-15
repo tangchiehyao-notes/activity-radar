@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T13:43:11+08:00",
+  "generatedAt": "2026-12-15T14:42:40+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7199,6 +7199,31 @@
           "time": "變裝優惠"
         }
       ]
+    },
+    {
+      "id": "hololive-travel-diary-nanxi-20261217",
+      "title": "hololive production Travel Diary 旅行日記展",
+      "city": "台北市",
+      "venue": "新光三越台北南西店本館 9F",
+      "address": "台北市中山區南京西路12號",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://noonx.kktix.cc/events/a7wd2e40",
+      "start": "2026-12-17",
+      "end": "2027-02-14",
+      "time": "依售票頁與場館公告",
+      "price": "全票 NT$480；愛心票 NT$240（須符合資格）",
+      "description": "12/17–20、12/25–27 及翌年其他指定日期須另預約入場梯次，請查售票頁。",
+      "official": true,
+      "sourceKind": "ticket",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T14:42:40+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
     }
   ],
   "coverage": {

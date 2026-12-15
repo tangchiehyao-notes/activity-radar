@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T01:47:37+08:00",
+  "generatedAt": "2026-12-15T10:43:08+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7010,6 +7010,72 @@
       "lat": 22.6231821,
       "lng": 120.34247838,
       "poster": null
+    },
+    {
+      "id": "citylink-nangang-winter-market-20261211",
+      "title": "CITYMARKET｜HOLLY JOLLY 聖誕派對街",
+      "city": "台北市",
+      "venue": "CITYLINK 南港店 AB 棟 1F 廣場",
+      "address": "台北市南港區忠孝東路七段369號",
+      "categories": [
+        "市集"
+      ],
+      "source": "https://www.citylink.tw/wp-content/uploads/2026-Ng%E5%86%AC%E5%AD%A3_EDM%E7%AC%AC%E4%B8%80%E6%B3%A2.pdf#page=3",
+      "start": "2026-12-11",
+      "end": "2026-12-27",
+      "time": "依各場次",
+      "description": "CITYLINK 冬日主題市集的 HOLLY JOLLY 分場。入場費未載明。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T09:47:04+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "sessions": [
+        {
+          "start": "2026-12-11",
+          "end": "2026-12-11",
+          "time": "11:00–22:00"
+        },
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "15:00–22:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "11:00–20:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "11:00–20:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "15:00–22:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "11:00–20:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "11:00–20:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "11:00–20:00"
+        }
+      ]
     }
   ],
   "coverage": {

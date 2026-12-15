@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T16:43:13+08:00",
+  "generatedAt": "2026-12-15T17:45:33+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7272,21 +7272,194 @@
       "title": "115年瑞穗鄉歲末感恩聯歡晚會",
       "city": "花蓮縣",
       "venue": "瑞穗鄉公所前廣場",
-      "address": "花蓮縣瑞穗鄉瑞穗鄉公所前廣場",
+      "address": "花蓮縣瑞穗鄉成功南路19號",
       "categories": [
         "地方節慶",
         "市集"
       ],
-      "source": "https://www.juisui.gov.tw/News_Content.aspx?n=1554&s=233713&sms=9857",
+      "source": "https://www.juisui.gov.tw/News_Content.aspx?n=1554&s=235182&sms=9857",
       "start": "2026-12-18",
       "end": "2026-12-18",
       "time": "18:00–22:00",
-      "description": "公所預告時段為18:00–22:00，依現場公告。入場費未載明。",
+      "description": "公所公告晚會 18:00–22:00，有市集與表演。入場費未載明。",
       "official": true,
       "sourceKind": "host",
       "status": "scheduled",
       "priority": 0,
-      "verifiedAt": "2026-12-15T16:43:13+08:00",
+      "verifiedAt": "2026-12-15T17:45:33+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "tise-tainex-743",
+      "title": "2026臺灣服務業國際博覽會 TISE",
+      "city": "台北市",
+      "venue": "臺北南港展覽館1館1樓",
+      "address": "台北市南港區經貿二路1號",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://roccoc.synology.me/2026expo/index.html",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-17",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "10:00–17:00"
+        }
+      ],
+      "time": "依場次",
+      "price": "公開展覽免門票",
+      "description": "開幕、午宴及媒合資格依各項公告。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T17:45:33+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "houli-3430399",
+      "title": "后里區馬鈴薯暨花卉產業文化活動",
+      "city": "台中市",
+      "venue": "后里區公所及鎮安宮前廣場",
+      "address": "台中市后里區后里區公所及鎮安宮前廣場",
+      "categories": [
+        "地方節慶"
+      ],
+      "source": "https://www.taichung.gov.tw/3430399/post",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "10:00–16:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "10:00–16:00"
+        }
+      ],
+      "time": "依場次",
+      "price": "未載明",
+      "description": "兩日主舞台 10:00 入場；09:30 食農課程另有名額及現場報名。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T17:45:33+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "huashan-jimmy-20261224",
+      "title": "《與幾米頭碰頭》全境式沉浸互動展",
+      "city": "台北市",
+      "venue": "華山1914文化創意產業園區 東3A館",
+      "address": "台北市中正區八德路一段1號",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G64OJ2&kdid=A03",
+      "start": "2026-12-24",
+      "end": "2027-02-14",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2027-02-04",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-14",
+          "time": "10:00–18:00"
+        }
+      ],
+      "time": "依場次",
+      "price": "預售 NT$420／展期全票 NT$450",
+      "description": "17:00 最後入場；2/5 除夕休館。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T17:45:33+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "tixfun-Q029259I",
+      "title": "巧虎耶誕 SPECSHOW《耶誕幸福急轉彎》",
+      "city": "台北市",
+      "venue": "臺北市政大樓親子劇場",
+      "address": "台北市信義區市府路1號",
+      "categories": [
+        "親子"
+      ],
+      "source": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q029259I",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "11:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "15:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:30"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "11:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "15:00"
+        }
+      ],
+      "time": "依場次",
+      "price": "常規票面 NT$600–2,300",
+      "description": "五場；票級依節目冊，特殊方案依售票頁。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T17:45:33+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,

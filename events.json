@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T11:42:58+08:00",
+  "generatedAt": "2026-12-15T13:43:11+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7122,6 +7122,83 @@
       "lat": null,
       "lng": null,
       "poster": null
+    },
+    {
+      "id": "cksmh-61197",
+      "title": "鳩安居歲月－張克齊藝術回顧展",
+      "city": "台北市",
+      "venue": "中正紀念堂 2 展廳",
+      "address": "台北市中正區中山南路21號",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197",
+      "start": "2026-12-16",
+      "end": "2027-01-05",
+      "time": "開放依場館公告",
+      "price": "免費參觀",
+      "description": "館方公告展期自12/16 09:00至1/5 18:00。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T13:43:11+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "shoushanzoo-219",
+      "title": "壽山動物園萌虎慶生派對系列",
+      "city": "高雄市",
+      "venue": "高雄市壽山動物園",
+      "address": "高雄市鼓山區萬壽路350號",
+      "categories": [
+        "親子"
+      ],
+      "source": "https://zoo.kcg.gov.tw/zh-tw/news/219/",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "time": "依各場次",
+      "price": "一般依園方票價；指定場次老虎變裝免費",
+      "description": "12/19 上午慶生。12/19、20、25、26、27 老虎變裝免費入園；12/25 下午有繪本與限量徽章體驗。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T13:43:11+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null,
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "上午慶生；變裝優惠"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "變裝優惠"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "下午繪本與限量體驗；變裝優惠"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "變裝優惠"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "變裝優惠"
+        }
+      ]
     }
   ],
   "coverage": {

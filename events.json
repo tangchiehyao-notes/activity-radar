@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T18:51:16+08:00",
+  "generatedAt": "2026-12-15T19:44:47+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7588,6 +7588,102 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-15T18:51:16+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "food-free-library-dongshi-20261219",
+      "title": "東勢許良宇圖書館週年音樂會－東勢國中弦樂四重奏",
+      "city": "台中市",
+      "venue": "東勢許良宇圖書館 2 樓多功能活動室",
+      "address": "",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=145245",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00"
+        }
+      ],
+      "price": "免費，須報名",
+      "description": "14:00–15:30，須報名、限 50 名。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T19:44:47+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "chen-pi-hsien-20261219",
+      "title": "陳必先2026鋼琴獨奏會",
+      "city": "高雄市",
+      "venue": "衛武營音樂廳",
+      "address": "",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://npac-weiwuying.org/programs/6a8276a19dd5a100078803b1?lang=zh",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:30",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:30"
+        }
+      ],
+      "price": "NT$500–2,000",
+      "description": "票面依座區。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T19:44:47+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "rurika-20261220",
+      "title": "《尋愛未明》琉璃花 RURIKA 2026 主催演出",
+      "city": "高雄市",
+      "venue": "LIVE WAREHOUSE 大庫",
+      "address": "",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.indievox.com/activity/detail/26_iv04142fd",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "15:30",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "15:30"
+        }
+      ],
+      "price": "預售 NT$500／現場 NT$1,000",
+      "description": "場館公告確認大庫，時間以售票頁現行場次為準。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T19:44:47+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,

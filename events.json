@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T17:45:33+08:00",
+  "generatedAt": "2026-12-15T18:51:16+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7460,6 +7460,134 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-15T17:45:33+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "himari-20261218-kh",
+      "title": "HIMARI 小提琴獨奏會｜高雄",
+      "city": "高雄市",
+      "venue": "衛武營音樂廳",
+      "address": "高雄市鳳山區三多一路1號",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6a261de4808b39000870246e?lang=zh",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "19:30"
+        }
+      ],
+      "time": "19:30",
+      "price": "票面 NT$800–3,600",
+      "description": "票面不代表即時餘票。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T18:51:16+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "himari-20261220-tpe",
+      "title": "HIMARI 小提琴獨奏會｜台北",
+      "city": "台北市",
+      "venue": "國家音樂廳",
+      "address": "台北市中正區中山南路21-1號",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://himari-info.com/concert/20261220_recital_taipei_jp.html",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "19:00"
+        }
+      ],
+      "time": "19:00",
+      "price": "演出者官網標示已售罄",
+      "description": "18:00 開放入場，19:00 開演；演出者官網標示售罄。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T18:51:16+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "vilnius-20261219-pingtung",
+      "title": "立陶宛 Vilnius 國家合唱團首度訪台｜屏東",
+      "city": "屏東縣",
+      "venue": "屏東演藝廳音樂廳",
+      "address": "屏東縣屏東市民生路4-17號",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.opentix.life/event/2114926880582537216",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:30"
+        }
+      ],
+      "time": "14:30",
+      "price": "依售票頁選場查詢",
+      "description": "建議6歲以上；台北場另列。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T18:51:16+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
+    },
+    {
+      "id": "vilnius-20261220-tpe",
+      "title": "立陶宛 Vilnius 國家合唱團首度訪台｜台北",
+      "city": "台北市",
+      "venue": "國家音樂廳",
+      "address": "台北市中正區中山南路21-1號",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.opentix.life/event/2114926880582537216",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30"
+        }
+      ],
+      "time": "14:30",
+      "price": "依售票頁選場查詢",
+      "description": "建議6歲以上；屏東場另列。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T18:51:16+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T10:43:08+08:00",
+  "generatedAt": "2026-12-15T11:42:58+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -7076,6 +7076,52 @@
           "time": "11:00–20:00"
         }
       ]
+    },
+    {
+      "id": "simplecell-lalaport-winter-202612",
+      "title": "單細胞市集 × LaLaport 冬季聖誕月",
+      "city": "台中市",
+      "venue": "LaLaport 台中北館與南館 1F 戶外人行道",
+      "address": "台中市東區進德路600號",
+      "categories": [
+        "市集"
+      ],
+      "source": "https://17847market.com.tw/【台中】-12-1212-20-單細胞市集x-lalaport-十二月-冬季聖誕月/",
+      "start": "2026-12-12",
+      "end": "2026-12-20",
+      "sessions": [
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "13:30–20:30"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "13:30–20:30"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "13:30–20:30"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "13:30–20:30"
+        }
+      ],
+      "time": "13:30–20:30",
+      "description": "活動在兩個週末舉辦，場地位於空中走廊下方。費用未確認。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-15T11:42:58+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null,
+      "poster": null
     }
   ],
   "coverage": {

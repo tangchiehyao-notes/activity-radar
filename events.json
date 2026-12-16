@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T08:46:08+08:00",
+  "generatedAt": "2026-12-16T09:42:48+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -8656,6 +8656,62 @@
       "priority": 0,
       "categoryVerified": true,
       "verifiedAt": "2026-12-16T08:46:08+08:00",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "huashan-walkers-20261219",
+      "title": "散步遊者市集｜新歲與歡慶",
+      "city": "台北市",
+      "venue": "華山1914 中三前廣場／忠孝三角",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "categories": [
+        "市集"
+      ],
+      "source": "https://www.huashan1914.com/exhibition",
+      "description": "每日時間依場館公告。",
+      "price": "費用待確認",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-20"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-16T09:42:48+08:00",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "taichung-good-christmas-20261224",
+      "title": "2026 台中好聖誕",
+      "city": "台中市",
+      "venue": "臺中市民廣場",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.taichung.gov.tw/3431854/post",
+      "description": "12/24 市集 17:00 開始。各日活動依市府公告。",
+      "price": "費用待確認",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-27"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-16T09:42:48+08:00",
       "lat": null,
       "lng": null
     }

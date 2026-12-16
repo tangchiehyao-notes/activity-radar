@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T17:46:06+08:00",
+  "generatedAt": "2026-12-17T02:48:30+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -1970,9 +1970,9 @@
         "市集",
         "地方節慶"
       ],
-      "source": "https://khh.travel/zh-tw/event/calendardetail/8188/",
+      "source": "https://kpmc.com.tw/program/2026%E5%B9%B412%E6%9C%88%E5%B8%82%E9%9B%86%E5%85%AC%E5%91%8A/",
       "start": "2026-12-12",
-      "end": "2026-12-13",
+      "end": "2026-12-27",
       "sessions": [
         {
           "start": "2026-12-12",
@@ -1983,16 +1983,41 @@
           "start": "2026-12-13",
           "end": "2026-12-13",
           "time": "15:00–21:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "15:00–21:00"
         }
       ],
       "status": "scheduled",
       "official": true,
       "sourceKind": "host",
       "priority": 0,
-      "verifiedAt": "2026-12-12T08:38:04+08:00",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
       "categoryVerified": true,
       "time": "每日 15:00–21:00",
-      "description": "高雄旅遊網官方公告；為「2026高流聖誕趴」子項，本週末場次。",
+      "description": "12/12、13 場次保留；12/19、20、25、26、27 場次位於珊瑚礁群。",
       "lat": null,
       "lng": null,
       "poster": null
@@ -9562,6 +9587,283 @@
       "official": true,
       "priority": 0,
       "verifiedAt": "2026-12-16T17:46:06+08:00",
+      "categoryVerified": true
+    },
+    {
+      "id": "runidre-moondog",
+      "title": "RUNIDRE 台北場",
+      "city": "台北市",
+      "venue": "MOONDOG",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "17:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "17:00"
+        }
+      ],
+      "source": "https://runidre.com/",
+      "price": "票面免費；ibon 每筆取票 NT$30",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "art-food-kpmc",
+      "title": "藝遊味境好集市",
+      "city": "高雄市",
+      "venue": "高流海音館廣場",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "time": "14:00–20:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–20:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:00–20:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "14:00–20:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "14:00–20:00"
+        }
+      ],
+      "source": "https://kpmc.com.tw/program/2026%E5%B9%B412%E6%9C%88%E5%B8%82%E9%9B%86%E5%85%AC%E5%91%8A/",
+      "price": "免費參觀",
+      "categories": [
+        "市集"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "sweetjohn-legacy",
+      "title": "甜約翰十週年演唱會",
+      "city": "台北市",
+      "venue": "Legacy Taipei",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "time": "19:30",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "19:30"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:30"
+        }
+      ],
+      "source": "https://www.legacy.com.tw/article/page/taipei/3326",
+      "price": "預售 NT$1,300；未售罄才有現場票 NT$1,500",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "gboyswag-tmc",
+      "title": "鼓鼓呂思緯《我現在又在想你了》",
+      "city": "台北市",
+      "venue": "台北流行音樂中心表演廳",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:00",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:00"
+        }
+      ],
+      "source": "https://www.tmc.taipei/tw/blog/show/GBOYSWAG2026",
+      "price": "一般 NT$980–3,580；珍藏套票 NT$4,580",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "mont-tmc",
+      "title": "M.O.N.T 台北場",
+      "city": "台北市",
+      "venue": "北流 Live House D",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "13:00",
+      "sessions": [
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "13:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "18:00"
+        }
+      ],
+      "source": "https://lingchenpai.kktix.cc/events/a0d6fwlop",
+      "price": "NT$3,680；身障 NT$1,840",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "shiao-syntrend",
+      "title": "蕭閎仁 三創演出",
+      "city": "台北市",
+      "venue": "三創 5F",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:00",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:00"
+        }
+      ],
+      "source": "https://mufsic.kktix.cc/events/fdfb1f9f",
+      "price": "單人 NT$2,100；雙人 NT$3,900；愛心 NT$1,050",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "xinu-the-wall",
+      "title": "XinU 台北場",
+      "city": "台北市",
+      "venue": "The Wall",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "18:30",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "18:30"
+        }
+      ],
+      "source": "https://baodaorecords.kktix.cc/events/omiev",
+      "price": "一般 NT$1,300；VIP NT$2,500；愛心 NT$650",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "kwonder-linkou",
+      "title": "K-WONDER 台北場",
+      "city": "桃園市",
+      "venue": "林口體育館",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "18:30",
+      "sessions": [
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "18:30"
+        }
+      ],
+      "source": "https://showoffice.com.tw/news?uid=Nevdhup9PB",
+      "price": "一般 NT$3,680–6,880；愛心 NT$2,940",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "categoryVerified": true
+    },
+    {
+      "id": "anna-legacy",
+      "title": "土屋安娜 2027 世界巡迴台北站",
+      "city": "台北市",
+      "venue": "Legacy Taipei",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "time": "18:00",
+      "sessions": [
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-20",
+          "time": "18:00"
+        }
+      ],
+      "source": "https://digitalidea.kktix.cc/events/ccf8600d",
+      "price": "一般 NT$2,680；VIP NT$3,080；SVIP NT$3,880；身障 NT$1,280",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T02:48:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
       "categoryVerified": true
     }
   ],

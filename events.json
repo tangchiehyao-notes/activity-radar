@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T09:42:48+08:00",
+  "generatedAt": "2026-12-16T10:43:11+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -8695,7 +8695,8 @@
       "start": "2026-12-24",
       "end": "2026-12-27",
       "categories": [
-        "展覽"
+        "展覽",
+        "市集"
       ],
       "source": "https://www.taichung.gov.tw/3431854/post",
       "description": "12/24 市集 17:00 開始。各日活動依市府公告。",
@@ -8711,7 +8712,108 @@
       "sourceKind": "host",
       "priority": 0,
       "categoryVerified": true,
-      "verifiedAt": "2026-12-16T09:42:48+08:00",
+      "verifiedAt": "2026-12-16T10:43:11+08:00",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "death-note-huashan-20261219",
+      "title": "死亡筆記本｜正義的對決沉浸體驗展",
+      "venue": "華山西一館",
+      "city": "台北市",
+      "start": "2026-12-19",
+      "end": "2027-04-06",
+      "time": "11:00–19:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2027-02-04",
+          "time": "11:00–19:00"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-04-06",
+          "time": "11:00–19:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.huashan1914.com/exhibition/%E6%AD%BB%E4%BA%A1%E7%AD%86%E8%A8%98%E6%9C%AC%E3%80%90%E6%AD%A3%E7%BE%A9%E7%9A%84%E5%B0%8D%E6%B1%BA%E3%80%91%E6%B2%89%E6%B5%B8%E9%AB%94%E9%A9%97%E5%B1%95",
+      "description": "18:00 停售及停止入場，2/5 除夕休館。",
+      "price": "票種與價格依正式售票頁",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-16T10:43:11+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "apothecary-huashan-20261219",
+      "title": "藥師少女的獨語｜宮廷的試煉沉浸體驗展",
+      "venue": "華山中4B館",
+      "city": "台北市",
+      "start": "2026-12-19",
+      "end": "2027-04-06",
+      "time": "11:00–19:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2027-02-04",
+          "time": "11:00–19:00"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-04-06",
+          "time": "11:00–19:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.huashan1914.com/exhibition/%E8%97%A5%E5%B8%AB%E5%B0%91%E5%A5%B3%E7%9A%84%E7%8D%A8%E8%AA%9E%E3%80%90%E5%AE%AE%E5%BB%B7%E7%9A%84%E8%A9%A6%E7%85%89%E3%80%91%E6%B2%89%E6%B5%B8%E9%AB%94%E9%A9%97%E5%B1%95",
+      "description": "18:00 停售及停止入場，2/5 除夕休館。",
+      "price": "票種與價格依正式售票頁",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-16T10:43:11+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "huashan-christmas-village-20261128",
+      "title": "2026 華山聖誕村｜好事再發生",
+      "venue": "華山1914文創園區",
+      "city": "台北市",
+      "start": "2026-11-28",
+      "end": "2027-01-03",
+      "time": "11:00–21:00",
+      "sessions": [
+        {
+          "start": "2026-11-28",
+          "end": "2027-01-03",
+          "time": "11:00–21:00"
+        }
+      ],
+      "categories": [
+        "展覽",
+        "市集"
+      ],
+      "source": "https://www.huashan1914.com/en-US/exhibition/HuashanChristmasVillage",
+      "description": "園區節慶企劃；手作聖誕市集為 12/24–27。",
+      "price": "費用待確認",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-16T10:43:11+08:00",
+      "categoryVerified": true,
       "lat": null,
       "lng": null
     }

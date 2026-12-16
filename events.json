@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T10:43:11+08:00",
+  "generatedAt": "2026-12-16T11:43:35+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -8813,6 +8813,71 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-16T10:43:11+08:00",
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "fintech-taipei-20261218",
+      "title": "FinTech Taipei 2026 台北金融科技博覽展",
+      "city": "台北市",
+      "venue": "台北世貿一館 A+D 區",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "time": null,
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": null
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": null
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.fintechtaipei.tw/Visitor",
+      "price": "免費，須預先報名",
+      "description": "憑報名通知 QR code 入場。每日時間依主辦公告。",
+      "verifiedAt": "2026-12-16T11:43:35+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "noa-taipei-20261220",
+      "title": "乃紫 noa live in Taipei 2026",
+      "city": "台北市",
+      "venue": "Legacy Taipei（華山中5A館）",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "18:00",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "18:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://jmgroup.kktix.cc/events/0875100c?locale=zh-TW",
+      "price": "一般站票 NT$2,300",
+      "description": "其他票級及餘票依售票頁。",
+      "verifiedAt": "2026-12-16T11:43:35+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
       "categoryVerified": true,
       "lat": null,
       "lng": null

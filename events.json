@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T21:46:21+08:00",
+  "generatedAt": "2026-12-16T08:46:08+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -8531,6 +8531,131 @@
       "verifiedAt": "2026-12-15T20:43:39+08:00",
       "priority": 0,
       "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "atarayo-taipei-20261219",
+      "title": "Atarayo ASIA TOUR 2026 台北場",
+      "city": "台北市",
+      "venue": "台北流行音樂中心表演廳",
+      "categories": [
+        "表演"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:00"
+        }
+      ],
+      "price": "NT$2,600–3,800",
+      "description": "身障席另有票級，VIP 為加購。",
+      "source": "https://binliveco.kktix.cc/events/kbrte",
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-16T08:46:08+08:00",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "doh-day-off-kaohsiung-20261219",
+      "title": "都敬秀 DAY OFF 高雄場",
+      "city": "高雄市",
+      "venue": "高雄流行音樂中心海音館",
+      "categories": [
+        "表演"
+      ],
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "18:00／17:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "18:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "17:00"
+        }
+      ],
+      "price": "NT$3,880–6,480",
+      "description": "身心席另有票級，演出時間依現場公告。",
+      "source": "https://kpmc.com.tw/program/2026-hih-1219/",
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-16T08:46:08+08:00",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "pingtung-cifeng-lights-20261218",
+      "title": "屏東聖誕節｜慈鳳宮周邊燈區",
+      "city": "屏東縣",
+      "venue": "屏東市慈鳳宮周邊",
+      "categories": [
+        "展覽"
+      ],
+      "start": "2026-12-18",
+      "end": "2027-03-01",
+      "time": "17:30–22:00",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2027-03-01",
+          "time": "17:30–22:00"
+        }
+      ],
+      "price": "費用待確認",
+      "description": "期間每日 17:30–22:00 亮燈。",
+      "source": "https://www.amazing-pingtung.com/ptcm",
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-16T08:46:08+08:00",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "taichung-coastal-voucher-20261218",
+      "title": "甲安埔美食物調券現場兌換",
+      "city": "台中市",
+      "venue": "大安港媽祖文化園區",
+      "categories": [
+        "其他"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "11:00",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "11:00"
+        }
+      ],
+      "price": "現金 NT$100 兌換面額 NT$200",
+      "description": "限量 1,000 份，兌完為止。",
+      "source": "https://www.taichung.gov.tw/3431429/post",
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "host",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-16T08:46:08+08:00",
       "lat": null,
       "lng": null
     }

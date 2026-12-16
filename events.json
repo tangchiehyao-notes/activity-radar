@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T11:43:35+08:00",
+  "generatedAt": "2026-12-16T12:47:18+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -8874,6 +8874,106 @@
       "price": "一般站票 NT$2,300",
       "description": "其他票級及餘票依售票頁。",
       "verifiedAt": "2026-12-16T11:43:35+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hebe-taipei-arena-20261218",
+      "title": "田馥甄《要去什麼地方》台北小巨蛋演唱會",
+      "city": "台北市",
+      "venue": "台北小巨蛋",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "time": "各場時段見場次",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "19:30–22:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "18:30–21:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "18:30–21:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=8DA71330A665A8F4&sms=F9A95D3F5A5C2C68",
+      "price": "NT$800–5,200",
+      "description": "表列為場館預計結束時間，餘票依正式售票頁。",
+      "verifiedAt": "2026-12-16T12:47:18+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "tainan-martin-20261218",
+      "title": "台南好YOUNG｜南紡馬丁音樂會",
+      "city": "台南市",
+      "venue": "南紡購物中心",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "19:30–21:00",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "19:30–21:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.tainan.gov.tw/news_content.aspx?n=13370&s=8850809",
+      "price": "費用待確認",
+      "description": "活動依市府公告。",
+      "verifiedAt": "2026-12-16T12:47:18+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "the-rappers-premiere-20261219",
+      "title": "大嘻哈時代3｜大嘻哈FUN東區首映派對",
+      "city": "台北市",
+      "venue": "台北東區頂好廣場",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.youtube.com/watch?v=jeolc5spX7w",
+      "price": "費用待確認",
+      "description": "首映派對由節目方與東區商圈發展協會合作。",
+      "verifiedAt": "2026-12-16T12:47:18+08:00",
       "official": true,
       "sourceKind": "host",
       "status": "scheduled",

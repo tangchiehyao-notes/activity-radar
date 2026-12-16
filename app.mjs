@@ -99,7 +99,7 @@ function shareActions(row){
 }
 const range=event=>event.start===event.end?event.start:event.start+' ～ '+event.end;
 function badge(name){
-  const [icon,color]=CATEGORIES[name]; const e=node('span',icon+' '+name,'tag');
+  const [icon,color]=Object.hasOwn(CATEGORIES,name)?CATEGORIES[name]:['•','#52606d']; const e=node('span',icon+' '+name,'tag');
   e.style.setProperty('--tag',color);return e;
 }
 function info(row){

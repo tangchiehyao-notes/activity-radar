@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T16:44:03+08:00",
+  "generatedAt": "2026-12-16T17:46:06+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -9413,6 +9413,156 @@
       "categoryVerified": true,
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "live-connection-syntrend-202612",
+      "title": "《整個世界，只有你連上了我》台北見面會",
+      "city": "台北市",
+      "venue": "三創 SYNTREND SHOW 多元廳",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "13:30",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "13:30"
+        }
+      ],
+      "source": "https://forcefilms.kktix.cc/events/a83hylc8d8",
+      "price": "NT$2,400／3,200／3,880，愛心席 NT$1,600",
+      "lat": null,
+      "lng": null,
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-16T17:46:06+08:00",
+      "categoryVerified": true
+    },
+    {
+      "id": "yesung-linkou-202612",
+      "title": "YESUNG 十週年巡演 台北場",
+      "city": "桃園市",
+      "venue": "國立體育大學綜合體育館",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "time": "18:00",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "18:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "18:00"
+        }
+      ],
+      "source": "https://farglorycreative.kktix.cc/events/0agt5r2dr?locale=zh-TW",
+      "price": "NT$2,880–5,880，身障席 NT$2,440",
+      "lat": null,
+      "lng": null,
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-16T17:46:06+08:00",
+      "categoryVerified": true
+    },
+    {
+      "id": "pentagon-tera-202612",
+      "title": "PENTAGON 十週年台北場",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "18:00",
+      "sessions": [
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "18:00"
+        }
+      ],
+      "source": "https://www.have-tickets.com/detail/MmFTZ1psVlQrZU9DeU96bFNzVW13Zz09.html",
+      "price": "NT$3,800／4,800／5,800，愛心席 NT$2,400",
+      "lat": null,
+      "lng": null,
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-16T17:46:06+08:00",
+      "categoryVerified": true
+    },
+    {
+      "id": "mrchildren-arena-202612",
+      "title": "Mr.Children Tour 2026 台北站",
+      "city": "台北市",
+      "venue": "台北小巨蛋",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "time": "17:00",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "17:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "16:00"
+        }
+      ],
+      "source": "https://tour.mrchildren.jp/taipei_cn.html",
+      "price": "NT$800–7,000",
+      "lat": null,
+      "lng": null,
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-16T17:46:06+08:00",
+      "categoryVerified": true
+    },
+    {
+      "id": "neciken-tera-202612",
+      "title": "南西肯恩《怪物 The Monster》台北場",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "time": "20:00",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "20:00"
+        }
+      ],
+      "source": "https://xiaonan.kktix.cc/events/5d7f60d0",
+      "price": "NT$1,380",
+      "lat": null,
+      "lng": null,
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-16T17:46:06+08:00",
+      "categoryVerified": true
     }
   ],
   "coverage": {

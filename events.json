@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T15:46:08+08:00",
+  "generatedAt": "2026-12-16T16:44:03+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -9138,6 +9138,276 @@
       "verifiedAt": "2026-12-16T13:43:40+08:00",
       "official": true,
       "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "next-big-thing-20261218",
+      "title": "2026 The Next Big Thing 大團誕生（年終特別場）",
+      "city": "台北市",
+      "venue": "Legacy Taipei",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "time": "20:00",
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "20:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://www.legacy.com.tw/article/page/taipei/3355",
+      "price": "單人預售 NT$300／現場 NT$350，身障票 NT$150",
+      "description": "19:00 入場；預售完售即無現場票。",
+      "verifiedAt": "2026-12-16T14:50:00+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "ffo-westar-20261219",
+      "title": "F.F.O 2 週年聖誕夜",
+      "city": "台北市",
+      "venue": "WESTAR",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "17:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "17:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://kkboxtw.kktix.cc/events/aif6k7a?locale=zh-TW",
+      "price": "普通 NT$1,380／2,580／3,380，愛心席 NT$690",
+      "description": "15:30 入場。",
+      "verifiedAt": "2026-12-16T14:50:00+08:00",
+      "official": true,
+      "sourceKind": "ticketing",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "arkis-westar-20261220",
+      "title": "ARKis 2 週年聖誕派對",
+      "city": "台北市",
+      "venue": "WESTAR",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "14:00",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://kkboxtw.kktix.cc/events/78547195?locale=zh-TW",
+      "price": "普通 NT$1,380／2,580／3,380，愛心席 NT$690",
+      "description": "12:30 入場。",
+      "verifiedAt": "2026-12-16T14:50:00+08:00",
+      "official": true,
+      "sourceKind": "ticketing",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "ntx-hanaspace-20261220",
+      "title": "2026 NTX ASIA TOUR: FAN CONCERT IN TAIPEI",
+      "city": "台北市",
+      "venue": "花漾展演空間",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "13:00",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "13:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "18:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://lingchenpai.kktix.cc/events/21eb5bdd?locale=zh-TW",
+      "price": "GA NT$2,480／VIP NT$3,480／身障席 NT$1,740",
+      "description": "全區座席，兩場。",
+      "verifiedAt": "2026-12-16T14:50:00+08:00",
+      "official": true,
+      "sourceKind": "ticketing",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shadows-enth-pipe-20261219",
+      "title": "SHADOWS × ENTH -EAZY- WINTER 2026 台北場",
+      "city": "台北市",
+      "venue": "PIPE LIVE MUSIC",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "18:30",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "18:30"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://go.fansi.me/events/590010",
+      "price": "預售 NT$1,500／現場 NT$1,700",
+      "verifiedAt": "2026-12-16T16:44:03+08:00",
+      "official": true,
+      "sourceKind": "ticket",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "shadows-enth-legacy-20261220",
+      "title": "SHADOWS × ENTH -EAZY- WINTER 2026 台中場",
+      "city": "台中市",
+      "venue": "Legacy Taichung",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "18:30",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "18:30"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://www.indievox.com/activity/detail/26_iv04243d9",
+      "price": "預售 NT$1,500／現場 NT$1,700（預售完售則不開放）／身障票 NT$750",
+      "verifiedAt": "2026-12-16T16:44:03+08:00",
+      "official": true,
+      "sourceKind": "ticket",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "dew-tee-zepp-20261227",
+      "title": "Dew Tee Fan Meeting in Taipei",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "17:30",
+      "sessions": [
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "17:30"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://roverfilm.kktix.cc/events/d2967b9a?locale=en",
+      "price": "NT$3,800–8,200／愛心席 NT$1,900",
+      "verifiedAt": "2026-12-16T16:44:03+08:00",
+      "official": true,
+      "sourceKind": "ticket",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "iris-mondo-pipe-20261230",
+      "title": "IRIS MONDO「LIFELINE」Asia Tour 台灣站",
+      "city": "台北市",
+      "venue": "PIPE Live Music",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "time": "19:00",
+      "sessions": [
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "19:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://ballinglikejay.kktix.cc/events/ed75e5c5",
+      "price": "預售 NT$600",
+      "verifiedAt": "2026-12-16T16:44:03+08:00",
+      "official": true,
+      "sourceKind": "ticket",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "awkward-sub-20261219",
+      "title": "阿克沃《裂縫之間》發片場",
+      "city": "台北市",
+      "venue": "SUB",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:30",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:30"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://sublive.tw/20261219-%E9%98%BF%E5%85%8B%E6%B2%83",
+      "price": "預售單人 NT$650／現場 NT$800／愛心席 NT$325",
+      "verifiedAt": "2026-12-16T16:44:03+08:00",
+      "official": true,
+      "sourceKind": "ticket",
       "status": "scheduled",
       "priority": 0,
       "categoryVerified": true,

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T02:48:30+08:00",
+  "generatedAt": "2026-12-17T03:50:30+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -9865,6 +9865,35 @@
       "lng": null,
       "priority": 0,
       "categoryVerified": true
+    },
+    {
+      "id": "nchive-weve-taipei-20261226",
+      "title": "NCHIVE《WE’VE》台灣場",
+      "city": "台北市",
+      "venue": "花漾展演空間",
+      "address": "台北市中正區仁愛路一段17號10樓",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "17:00",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "17:00"
+        }
+      ],
+      "source": "https://ticketplus.com.tw/activity/60e8ce3bec8b93499dc1962af2588f8f",
+      "price": "B區 NT$1,900／A區 NT$2,900／VIP NT$3,880",
+      "categories": [
+        "歌手演出"
+      ],
+      "official": true,
+      "sourceKind": "ticket",
+      "status": "scheduled",
+      "verifiedAt": "2026-12-17T03:50:30+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
     }
   ],
   "coverage": {

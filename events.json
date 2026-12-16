@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T12:47:18+08:00",
+  "generatedAt": "2026-12-16T13:43:40+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -8974,6 +8974,166 @@
       "price": "費用待確認",
       "description": "首映派對由節目方與東區商圈發展協會合作。",
       "verifiedAt": "2026-12-16T12:47:18+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cosmos-tera-20261217",
+      "title": "宇宙人《Dear You》Live Tour 台北場",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "time": "20:00",
+      "sessions": [
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-17",
+          "time": "20:00"
+        },
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "20:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://tixcraft.com/activity/detail/26_cosmos",
+      "price": "站席 NT$2,100／身障席 NT$1,050",
+      "description": "拓元售票公告列有台北兩場，購票狀態以售票頁為準。",
+      "verifiedAt": "2026-12-16T13:43:40+08:00",
+      "official": true,
+      "sourceKind": "ticketing",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "lin-sheng-xiang-kpmc-20261219",
+      "title": "人生如電——林生祥30週年演唱會 高雄場",
+      "city": "高雄市",
+      "venue": "LIVE WAREHOUSE 大庫",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:00",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://kpmc.com.tw/program/2026-lwh-1219/",
+      "price": "站位預售 NT$1,300／現場 NT$1,500，座席預售 NT$1,800／現場 NT$2,000",
+      "description": "高雄流行音樂中心公布演出至 21:00。",
+      "verifiedAt": "2026-12-16T13:43:40+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "huang-chih-bin-legacy-20261219",
+      "title": "黃奇斌《若無你我欲去佗位》限定專場",
+      "city": "台北市",
+      "venue": "Legacy Taipei（華山中5A館）",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:30",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:30"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.legacy.com.tw/article/page/taipei/3321",
+      "price": "全區站席 NT$1,880／身障席 NT$940",
+      "description": "依票面序號入場。",
+      "verifiedAt": "2026-12-16T13:43:40+08:00",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "yo-hitoto-taipei-20261220",
+      "title": "一青窈 Live Show 2026 in TAIPEI ～序曲～",
+      "city": "台北市",
+      "venue": "台北遠東香格里拉飯店 香格里拉宴會廳",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "13:00",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "13:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "19:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://welcome-music.kktix.cc/events/g7dy3hr",
+      "price": "單人 NT$5,280／雙人 NT$8,988，含餐",
+      "description": "午宴及晚宴兩場。",
+      "verifiedAt": "2026-12-16T13:43:40+08:00",
+      "official": true,
+      "sourceKind": "ticketing",
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hifi-unicorn-taipei-20261220",
+      "title": "Hi-Fi Un!corn 2026 LIVE HOUSE TOUR II IN TAIPEI -TELESCOPE-",
+      "city": "台北市",
+      "venue": "CLAPPER STUDIO",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "18:00",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "18:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.showoffice.com.tw/news?uid=N67SfWoCC7",
+      "price": "站席 NT$3,800／5,200，輪椅席 NT$1,900",
+      "description": "SHOW Office 主辦，公告售票通路為 Ticket Plus。",
+      "verifiedAt": "2026-12-16T13:43:40+08:00",
       "official": true,
       "sourceKind": "host",
       "status": "scheduled",

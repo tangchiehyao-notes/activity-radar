@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-16T13:43:40+08:00",
+  "generatedAt": "2026-12-16T15:46:08+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -568,7 +568,7 @@
       "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
       "price": "12000、10000、6000、5000、3800、3000、2800、2200",
       "performingUnit": "",
-      "status": "scheduled",
+      "status": "postponed",
       "locationPrecision": "source",
       "sessions": [
         {
@@ -594,7 +594,9 @@
       "priority": 2,
       "sourceKind": "ticket",
       "time": "",
-      "poster": null
+      "poster": null,
+      "description": "原訂 2026/12/26、12/27 兩場均延期，新日期未定。請以主辦後續公告為準。",
+      "statusSource": "https://news.tvbs.com.tw/entertainment/music/4065399"
     },
     {
       "id": "6ad658f626b3245efc7536b8-84eeb8a5ad",

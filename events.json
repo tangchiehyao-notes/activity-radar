@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T22:50:00+08:00",
+  "generatedAt": "2026-12-17T23:46:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -13505,6 +13505,44 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T22:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "hsinchu-vision-concert-20261219",
+      "title": "勢如破「竹」～呂超倫的巴哈大提琴無伴奏組曲",
+      "city": "新竹市",
+      "venue": "新竹文創館",
+      "source": "https://www.hsinchuvision.tw/activity-1219-1530.html",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "15:30–16:30",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T23:46:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "hsinchu-vision-concert-20261220",
+      "title": "風的路徑：城市的五種呼吸",
+      "city": "新竹市",
+      "venue": "新竹文創館",
+      "source": "https://www.hsinchuvision.tw/",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "15:00",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T23:46:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T23:46:00+08:00",
+  "generatedAt": "2026-12-18T00:44:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -13543,6 +13543,25 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T23:46:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "changhua-folk-song-20261220",
+      "title": "愛在彰化－2026歲末民歌演唱會",
+      "city": "彰化縣",
+      "venue": "員林市公19晴雨球場",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "18:30",
+      "source": "https://www.chcg.gov.tw/ch2/newsdetail.aspx?bull_id=443200",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T00:44:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

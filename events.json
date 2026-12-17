@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T18:45:00+08:00",
+  "generatedAt": "2026-12-17T19:43:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -13203,6 +13203,26 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T18:45:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "pingtung-wind-festival-20261225",
+      "title": "2026屏東風域祭",
+      "city": "屏東縣",
+      "venue": "屏東縣牡丹遊客中心",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "source": "https://www.dbnsa.gov.tw/zh-tw/news/NewsPage?a=116&id=3615",
+      "description": "延期後新檔期，包含音樂展演、小農市集與體驗。各子活動時間及報名以主辦公告為準。",
+      "categories": [
+        "地方節慶",
+        "市集"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T19:43:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T14:50:00+08:00",
+  "generatedAt": "2026-12-17T15:43:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -12358,8 +12358,8 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T14:50:00+08:00",
-      "lat": null,
-      "lng": null,
+      "lat": 25.04229633,
+      "lng": 121.5607567,
       "priority": 0
     },
     {
@@ -12519,7 +12519,8 @@
       "sessions": [
         {
           "start": "2027-01-15",
-          "end": "2027-01-15"
+          "end": "2027-01-15",
+          "time": "19:30"
         }
       ],
       "categories": [
@@ -12527,7 +12528,7 @@
       ],
       "status": "scheduled",
       "official": true,
-      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0
@@ -12538,13 +12539,14 @@
       "city": "台北市",
       "venue": "Legacy TERA",
       "source": "https://www.legacy.com.tw/article/page/great/3354",
-      "price": "依場館公告",
+      "price": "一般 NT$1,400／身障 NT$700",
       "start": "2027-01-29",
       "end": "2027-01-29",
       "sessions": [
         {
           "start": "2027-01-29",
-          "end": "2027-01-29"
+          "end": "2027-01-29",
+          "time": "20:00"
         }
       ],
       "categories": [
@@ -12552,10 +12554,11 @@
       ],
       "status": "scheduled",
       "official": true,
-      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
       "lat": null,
       "lng": null,
-      "priority": 0
+      "priority": 0,
+      "description": "19:00 入場，20:00 開演。"
     },
     {
       "id": "roy-kim-20270130",
@@ -12582,6 +12585,200 @@
       "lat": null,
       "lng": null,
       "priority": 0
+    },
+    {
+      "id": "jypark-20270227",
+      "title": "J.Y. PARK CONCERT WET IN TAIPEI",
+      "city": "台北市",
+      "venue": "台北國際會議中心",
+      "source": "https://tixcraft.com/activity/detail/27_jypark",
+      "price": "一般 NT$2,880–4,880；VIP 5,880；身障 2,940",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "taemin-20270209",
+      "title": "TAEMIN WORLD TOUR LiMiNaL in TAIPEI",
+      "city": "台北市",
+      "venue": "臺北小巨蛋",
+      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C3E11509C9FDB6BA&sms=F9A95D3F5A5C2C68",
+      "price": "依場館公告",
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "bigbang-20270226",
+      "title": "BIGBANG XX：COSMOS 高雄 2/26 場",
+      "city": "高雄市",
+      "venue": "高雄國家體育場",
+      "source": "https://kham.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1FR3RBV",
+      "price": "依寬宏售票頁",
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-26",
+          "end": "2027-02-26",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "chopin24-20270220",
+      "title": "瘋迷24蕭邦",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心",
+      "source": "https://membercenter.npac-weiwuying.org/programs/6a8560559199ab00089d55b5?lang=zh",
+      "price": "依場館場次與票種",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "blue-20270117",
+      "title": "Blue 25th Anniversary Tour 高雄場",
+      "city": "高雄市",
+      "venue": "高雄流行音樂中心海音館",
+      "source": "https://tixcraft.com/activity/detail/27_bluekh",
+      "price": "依售票頁",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "19:30"
+        }
+      ]
+    },
+    {
+      "id": "rchord-20270109",
+      "title": "謝和弦《夠愛》20週年巡迴演唱會 高雄市",
+      "city": "高雄市",
+      "venue": "後台 Backstage Live（鯨魚03館）",
+      "source": "https://rchordlab.kktix.cc/events/a0cc5aac?locale=zh-TW",
+      "price": "依 KKTIX 場次票種",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "rchord-20270213",
+      "title": "謝和弦《夠愛》20週年巡迴演唱會 台北市",
+      "city": "台北市",
+      "venue": "Legacy Taipei",
+      "source": "https://rchordlab.kktix.cc/events/a0cc5aac?locale=zh-TW",
+      "price": "依 KKTIX 場次票種",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "rchord-20270314",
+      "title": "謝和弦《夠愛》20週年巡迴演唱會 台中市",
+      "city": "台中市",
+      "venue": "Legacy Taichung",
+      "source": "https://rchordlab.kktix.cc/events/a0cc5aac?locale=zh-TW",
+      "price": "依 KKTIX 場次票種",
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-14",
+          "time": "16:00"
+        }
+      ]
     }
   ],
   "coverage": {

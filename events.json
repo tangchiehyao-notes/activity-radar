@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T08:48:34+08:00",
+  "generatedAt": "2026-12-17T09:47:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -10278,6 +10278,58 @@
       "priority": 0,
       "verifiedAt": "2026-12-17T08:48:34+08:00",
       "time": "18:00"
+    },
+    {
+      "id": "mj116-ogs-dome-20270320",
+      "title": "頑童MJ116 OGS 台北大巨蛋",
+      "venue": "台北大巨蛋",
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://tixcraft.com/activity/detail/27_mj116_r",
+      "price": "依售票頁公告",
+      "description": "僅限本色會員購票。",
+      "sessions": [
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-20",
+          "time": "19:00"
+        },
+        {
+          "start": "2027-03-21",
+          "end": "2027-03-21",
+          "time": "16:30"
+        }
+      ],
+      "city": "台北市",
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T09:47:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "craft-dream-a9-20261218",
+      "title": "工藝之夢",
+      "venue": "新光三越台北信義新天地 A9 9F",
+      "start": "2026-12-18",
+      "end": "2026-12-28",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://culture.skm.com.tw/ActEvent/Cweb/PlaceInfor?ActUUID=1a711e18-6e62-4dea-aeab-b002de6ceb54&MenuUUID=2174f8c2-500e-4321-a25f-f3364e5e8be6",
+      "price": "票價待確認",
+      "description": "依百貨營業時間。",
+      "city": "台北市",
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T09:47:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
     }
   ],
   "coverage": {

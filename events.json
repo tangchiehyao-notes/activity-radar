@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T19:43:00+08:00",
+  "generatedAt": "2026-12-17T20:42:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -13223,6 +13223,66 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T19:43:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "yongkang-busker-20261220",
+      "title": "永康探索公園街藝｜南風薩克斯風樂團",
+      "city": "台南市",
+      "venue": "永康探索公園",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "15:00–18:00",
+      "source": "https://buskersapply.tainan.gov.tw/index.php?id=97&inter=space",
+      "description": "依臺南市街頭藝人資訊平台排班，實際演出以現場為準。",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T20:42:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "yongkang-busker-20261226",
+      "title": "永康探索公園街藝｜翠蓮薩克斯風",
+      "city": "台南市",
+      "venue": "永康探索公園",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "15:00–18:00",
+      "source": "https://buskersapply.tainan.gov.tw/index.php?id=97&inter=space",
+      "description": "依臺南市街頭藝人資訊平台排班，實際演出以現場為準。",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T20:42:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "yongkang-busker-20261227",
+      "title": "永康探索公園街藝｜古代人",
+      "city": "台南市",
+      "venue": "永康探索公園",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "15:00–18:00",
+      "source": "https://buskersapply.tainan.gov.tw/index.php?id=97&inter=space",
+      "description": "依臺南市街頭藝人資訊平台排班，實際演出以現場為準。",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T20:42:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

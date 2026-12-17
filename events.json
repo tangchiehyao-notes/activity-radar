@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T12:50:00+08:00",
+  "generatedAt": "2026-12-17T13:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -12162,6 +12162,73 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T12:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "boynextdoor-taoyuan-20270108",
+      "title": "BOYNEXTDOOR TOUR KNOCK ON Vol.2 IN TAIPEI",
+      "city": "桃園市",
+      "venue": "國立體育大學綜合體育館",
+      "price": "NT$2,980–6,980",
+      "source": "https://tixcraft.com/activity/detail/27_bnd",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "sessions": [
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "time": "19:00"
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "18:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "17:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T13:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "akmu-taipei-20270116",
+      "title": "AKMU ASIA TOUR 2027 AKDONGDEUL IN TAIPEI",
+      "city": "台北市",
+      "venue": "臺北流行音樂中心表演廳",
+      "price": "一般票 NT$3,800–6,400；身障席 NT$2,900／3,200",
+      "source": "https://www.tmc.taipei/tw/blog/show/AKMU2027",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "18:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "17:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T13:50:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

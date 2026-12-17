@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T16:42:00+08:00",
+  "generatedAt": "2026-12-17T17:51:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -12671,10 +12671,12 @@
       ],
       "status": "scheduled",
       "official": true,
-      "verifiedAt": "2026-12-17T15:43:00+08:00",
+      "verifiedAt": "2026-12-17T17:51:00+08:00",
       "lat": null,
       "lng": null,
-      "priority": 0
+      "priority": 0,
+      "time": "2/20 17:00 至 2/21 17:00",
+      "description": "跨日節目。分場為日落場 2/20 17:00–24:00、白晝場 2/21 09:30–17:00，另可依場館公告選票。"
     },
     {
       "id": "blue-20270117",
@@ -12895,6 +12897,86 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T16:42:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "fanmei50-20261219",
+      "title": "汎美50週年舞展",
+      "city": "高雄市",
+      "venue": "高雄文化中心至善廳",
+      "source": "https://khcc.kcg.gov.tw/rwd_home02.aspx?DATA=-40219&EXEC=D&ID=%245700&IDK=2",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:30–21:30",
+      "price": "NT$200–1,000",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T17:51:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "taipei-xiangsheng-kaohsiung-20261219",
+      "title": "2026臺北相聲大會高雄場",
+      "city": "高雄市",
+      "venue": "大東文化藝術中心演藝廳",
+      "source": "https://khcc.kcg.gov.tw/rwd_home03.aspx?AP=%24M102_DATE-115%2F12%2F19&DATA=-40457&EXEC=D&ID=%24M102&IDK=2",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:30–16:30",
+      "price": "NT$800–2,000",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T17:51:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "tco-youth-xi-20261220",
+      "title": "TCO青少好聲音Ⅺ",
+      "city": "台北市",
+      "venue": "中山堂中正廳",
+      "source": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=82B9A2F2F6175C82&sms=778856C209BCE527",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "19:30",
+      "price": "NT$300／500",
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T17:51:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "burning-season-20261220",
+      "title": "《燃燒歲月》4K修復",
+      "city": "高雄市",
+      "venue": "內惟藝術中心 Reel One 1廳",
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH45",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "14:00",
+      "price": "NT$260",
+      "categories": [
+        "表演"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T17:51:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

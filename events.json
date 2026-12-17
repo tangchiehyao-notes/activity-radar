@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T13:50:00+08:00",
+  "generatedAt": "2026-12-17T14:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -12229,6 +12229,356 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T13:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "grasshopper-20270116",
+      "title": "草蜢 THREE IN LOVE 演唱會2027 台北站",
+      "city": "台北市",
+      "venue": "臺北小巨蛋",
+      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=90445C2F49E9AE35",
+      "price": "800–4,880",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "19:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "18:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "accusefive-20270109",
+      "title": "告五人《在這裡 @century》高雄場",
+      "city": "高雄市",
+      "venue": "高雄巨蛋",
+      "source": "https://tixcraft.com/activity/detail/27_afkh",
+      "price": "依售票頁",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "18:30"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "18:30"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "jeonghan-joshua-20270108",
+      "title": "JEONGHAN X JOSHUA JOURNEY INTO [DREAMING]",
+      "city": "台北市",
+      "venue": "臺北小巨蛋",
+      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=1F35F594D0A70F5A",
+      "price": "800–6,880",
+      "start": "2027-01-08",
+      "end": "2027-01-10",
+      "sessions": [
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "time": "19:00"
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "18:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "17:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "yoasobi-20270109",
+      "title": "YOASOBI ASIA TOUR 台北站",
+      "city": "台北市",
+      "venue": "臺北大巨蛋",
+      "source": "https://www.uniopen.com/news/content/6aa8d7e3f8cb703a4472a636",
+      "price": "1,800–6,880（實名登記抽選）",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "18:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "18:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "artms-20270103",
+      "title": "ARTMS WORLD TOUR ART OF BLUE BLOOD",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "source": "https://tixcraft.com/activity/detail/27_artms",
+      "price": "1,580–4,980（含福利券）",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "sessions": [
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "18:30"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "idolish7-20270109",
+      "title": "IDOLiSH7 VISIBLIVE 台北場",
+      "city": "台北市",
+      "venue": "台北國際會議中心大會堂",
+      "source": "https://kham.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1IUXJYR",
+      "price": "1,280–3,280",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "14:30"
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:30"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "fifty-fifty-20270131",
+      "title": "FIFTY FIFTY Still LoBubble 台北場",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "source": "https://www.legacy.com.tw/article/page/great/3346",
+      "price": "3,680–4,880",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "sessions": [
+        {
+          "start": "2027-01-31",
+          "end": "2027-01-31",
+          "time": "18:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "cosmos-kh-20270101",
+      "title": "宇宙人《Dear You》Live Tour 高雄場",
+      "city": "高雄市",
+      "venue": "LIVE WAREHOUSE",
+      "source": "https://tixcraft.com/activity/detail/26_cosmos",
+      "price": "2,100",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "20:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "20:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "cosmos-tc-20270213",
+      "title": "宇宙人《Dear You》Live Tour 台中場",
+      "city": "台中市",
+      "venue": "Legacy Taichung",
+      "source": "https://tixcraft.com/activity/detail/26_cosmos",
+      "price": "2,100",
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "20:00"
+        },
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-14",
+          "time": "20:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "atc-20270115",
+      "title": "AGAINST THE CURRENT：TILL DEATH & BACK TOUR",
+      "city": "台北市",
+      "venue": "台北國際會議中心",
+      "source": "https://tixcraft.com/activity/detail/27_atc",
+      "price": "依售票頁",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "sessions": [
+        {
+          "start": "2027-01-15",
+          "end": "2027-01-15"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "easyweeds-20270129",
+      "title": "溫室雜草《衝突的意義 Mastering》",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "source": "https://www.legacy.com.tw/article/page/great/3354",
+      "price": "依場館公告",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "sessions": [
+        {
+          "start": "2027-01-29",
+          "end": "2027-01-29"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "roy-kim-20270130",
+      "title": "ROY KIM LIVE TOUR [R:O:Y]",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "source": "https://tixcraft.com/activity/detail/27_roykim",
+      "price": "一般票 4,300–5,000／身障席 2,500",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "sessions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": "18:00"
+        }
+      ],
+      "categories": [
+        "歌手演出"
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T14:50:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

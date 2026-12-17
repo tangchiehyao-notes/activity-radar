@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-17T21:50:00+08:00",
+  "generatedAt": "2026-12-17T22:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -13464,6 +13464,47 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T21:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "kmfa-monochrome-salon-20261219",
+      "title": "抽色以後──單色攝影的美學與靈魂",
+      "city": "高雄市",
+      "venue": "高雄市立美術館 B1 映所",
+      "start": "2026-12-19",
+      "time": "11:00–12:30",
+      "categories": [
+        "講座"
+      ],
+      "description": "線上報名者優先入座，未報名者可視現場座位參加。",
+      "source": "https://www.kmfa.gov.tw/OnlineApplyDetailC001200.aspx?Cond=d1ea3eb4-0e7f-48c9-a8f8-bb78a9357b98",
+      "end": "2026-12-19",
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T22:50:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "clab-taking-long-way-tour-20261220",
+      "title": "繞一下 Taking the Long Way｜策展人導覽",
+      "city": "台北市",
+      "venue": "C-LAB C1 服務中心一樓集合",
+      "start": "2026-12-20",
+      "time": "14:00–15:00",
+      "categories": [
+        "導覽",
+        "展覽"
+      ],
+      "description": "單場策展人導覽，參加方式與名額依主辦活動頁。",
+      "source": "https://www.accupass.com/event/2611120839275992848780",
+      "end": "2026-12-20",
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-17T22:50:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

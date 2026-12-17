@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T00:44:00+08:00",
+  "generatedAt": "2026-12-18T02:48:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -13562,6 +13562,46 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-18T00:44:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "mermaid-huashan-20261218",
+      "title": "真珠美人魚 POP-UP SHOP",
+      "city": "台北市",
+      "venue": "華山1914文化創意產業園區 中5B鍋爐室",
+      "start": "2026-12-18",
+      "end": "2027-04-06",
+      "time": "11:00–19:00",
+      "price": "免費入場",
+      "description": "特殊開放時間以主辦公告為準。",
+      "categories": [
+        "展覽"
+      ],
+      "source": "https://www.huashan1914.com/exhibition/%E7%9C%9F%E7%8F%A0%E7%BE%8E%E4%BA%BA%E9%AD%9APOP-UPSHOP",
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T02:48:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "pinglin-tail-bridge-tea-concert-20261226",
+      "title": "坪林尾橋茶席音樂會",
+      "city": "新北市",
+      "venue": "坪林尾橋",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "categories": [
+        "表演"
+      ],
+      "description": "茶席及音樂演出。時間、費用及參加方式請以主辦公告為準。",
+      "source": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=1e5ddcb27c2bab5cf75df3efc310ec80&id=e8ca970cde5c00e1",
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T02:48:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

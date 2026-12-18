@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T20:45:00+08:00",
+  "generatedAt": "2026-12-18T21:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16180,6 +16180,31 @@
           "start": "2026-12-20",
           "end": "2026-12-20",
           "time": "13:30–17:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "taipei-christmas-breakfast-run-20261219",
+      "title": "2026臺北馬拉松耶誕歡樂早餐跑",
+      "city": "台北市",
+      "venue": "臺北市市民廣場",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "05:30–09:00",
+      "description": "9公里組06:00起跑、3公里組07:30起跑。參賽以主辦報名規定為準。",
+      "source": "https://sports.gov.taipei/News_Content.aspx?n=1FF3DE0605A74B47&s=89ADF417193F9605&sms=72544237BBE4C5F6",
+      "categories": [
+        "戶外"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "05:30–09:00"
         }
       ],
       "status": "scheduled",

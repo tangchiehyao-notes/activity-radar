@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T22:45:00+08:00",
+  "generatedAt": "2026-12-19T00:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16212,6 +16212,31 @@
       "lat": null,
       "lng": null,
       "price": "參賽費：9公里 NT$800、3公里 NT$650"
+    },
+    {
+      "id": "taipei-marathon-main-20261220",
+      "title": "2026臺北馬拉松正式賽",
+      "city": "台北市",
+      "venue": "臺北市市民廣場（起跑）",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "06:30–12:15",
+      "description": "全馬06:30起跑，臺北田徑場終點12:15關門，個人限時330分鐘。體育局交管公告另列全馬路線時段至12:00。觀賽請依現場交管與動線，參賽依主辦資格。",
+      "source": "https://www.taipeicitymarathon.com/REGULATION202612.php",
+      "categories": [
+        "戶外"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "06:30–12:15"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null
     }
   ],
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T00:45:00+08:00",
+  "generatedAt": "2026-12-19T06:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16231,6 +16231,31 @@
           "start": "2026-12-20",
           "end": "2026-12-20",
           "time": "06:30–12:15"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "taipei-marathon-half-20261220",
+      "title": "2026臺北半程馬拉松",
+      "city": "台北市",
+      "venue": "臺北市市民廣場（起跑）",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "07:00–10:15",
+      "description": "半程一般組07:00起跑；輪椅組06:55起跑，南京東路四段終點10:15關門。參賽須依大會資格，例行登記已截止。",
+      "source": "https://www.taipeicitymarathon.com/REGULATION202612.php",
+      "categories": [
+        "休閒"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "07:00–10:15"
         }
       ],
       "status": "scheduled",

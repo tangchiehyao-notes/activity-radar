@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T14:45:00+08:00",
+  "generatedAt": "2026-12-18T15:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15839,6 +15839,48 @@
       "lat": null,
       "lng": null,
       "verifiedAt": "2026-12-18T14:45:00+08:00"
+    },
+    {
+      "id": "ginz-market-20261217",
+      "title": "GINZ MARKET",
+      "city": "台北市",
+      "venue": "MADEINMARK",
+      "address": "台北市中正區信義路二段79巷38號2樓",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "time": "13:00–19:00",
+      "price": "NT$100",
+      "description": "限 ACCUPASS 指定日期與時段購票，每帳號最多兩張。12 歲以下含 12 歲可憑證免費，由持票成人全程陪同。",
+      "source": "https://www.accupass.com/event/2611090237413794324980",
+      "categories": [
+        "市集"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-17",
+          "time": "13:00–19:00"
+        },
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "13:00–19:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "13:00–19:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "13:00–19:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null
     }
   ],
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T18:45:00+08:00",
+  "generatedAt": "2026-12-18T19:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16074,6 +16074,58 @@
           "start": "2026-12-20",
           "end": "2026-12-20",
           "time": "14:30–15:30"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "clab-creators-20261219",
+      "title": "2027 CREATORS 徵件說明會",
+      "city": "台北市",
+      "venue": "空總 C3 分享吧",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00",
+      "source": "https://clab.org.tw/news/2027-creators-open-call",
+      "description": "免費，須線上報名；本日期為說明會。",
+      "price": "免費",
+      "categories": [
+        "講座"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "songshan-xiahai-20261220",
+      "title": "松山霞海文化小旅行",
+      "city": "台北市",
+      "venue": "松山霞海城隍廟集合",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "14:30–16:00",
+      "source": "https://www.travel.taipei/zh-tw/activity/details/68392",
+      "description": "八德路四段439號集合。免費限額，須報名；換水錢體驗可自備五元。",
+      "price": "免費",
+      "categories": [
+        "導覽"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30–16:00"
         }
       ],
       "official": true,

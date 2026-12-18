@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T16:45:00+08:00",
+  "generatedAt": "2026-12-18T17:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15915,7 +15915,7 @@
       "title": "繼承新制，遺產怎麼分？",
       "city": "新北市",
       "venue": "板橋龍巖大樓1002會議室",
-      "address": "",
+      "address": "新北市板橋區中正路528號10樓",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "time": "14:00–16:20",
@@ -16003,6 +16003,33 @@
       "lat": null,
       "lng": null,
       "verifiedAt": "2026-12-18T16:45:00+08:00"
+    },
+    {
+      "id": "caves-little-manager-20261225",
+      "title": "小小店長體驗趣・聖誕特輯",
+      "city": "台北市",
+      "venue": "敦煌書局中山店",
+      "address": "台北市中山北路三段58號",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "time": "14:00–15:30",
+      "price": "NT$499",
+      "description": "適合5至12歲，須報名；含NT$100敦煌提貨券。12/22 23:59 為退費申請截止。",
+      "source": "https://events.caves.com.tw/Events/1309",
+      "categories": [
+        "親子"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "14:00–15:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null
     }
   ],
   "coverage": {

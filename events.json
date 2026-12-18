@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T13:45:00+08:00",
+  "generatedAt": "2026-12-18T14:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15725,6 +15725,120 @@
       "verifiedAt": "2026-12-18T13:45:00+08:00",
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "yujing-play-20261218",
+      "title": "玉井芒好玩・草地親子同樂會",
+      "city": "台南市",
+      "venue": "玉井區運動公園",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "time": "14:00–17:00",
+      "source": "https://www.tainan.gov.tw/News_Content.aspx?n=13372&s=8851468&sms=9752",
+      "description": "戶外大型遊具免費體驗。",
+      "categories": [
+        "親子"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "14:00–17:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–17:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:00–17:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T14:45:00+08:00"
+    },
+    {
+      "id": "yujing-market-20261219",
+      "title": "玉井芒好玩・特色美食市集",
+      "city": "台南市",
+      "venue": "玉井區運動公園",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "15:00–19:30",
+      "source": "https://www.tainan.gov.tw/News_Content.aspx?n=13372&s=8851468&sms=9752",
+      "description": "同日芒果集章 14:00–17:00。",
+      "categories": [
+        "市集"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "15:00–19:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T14:45:00+08:00"
+    },
+    {
+      "id": "shekinah-drama-20261219",
+      "title": "夏凱納青年聖誕歡慶・尋光尋見愛",
+      "city": "台北市",
+      "venue": "夏凱納二樓大堂",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "17:00",
+      "source": "https://www.shekinahch.org/2026-shekinah-christmas-activity/",
+      "description": "歌舞劇免費入場。",
+      "categories": [
+        "表演"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "17:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T14:45:00+08:00"
+    },
+    {
+      "id": "shekinah-market-20261219",
+      "title": "夏凱納聖誕暖心微市集",
+      "city": "台北市",
+      "venue": "夏凱納一樓副堂",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "19:00–21:00",
+      "source": "https://www.shekinahch.org/2026-shekinah-christmas-activity/",
+      "description": "需報名，限國中、高中職、大學及研究所學生。",
+      "categories": [
+        "市集"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:00–21:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T14:45:00+08:00"
     }
   ],
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T06:45:00+08:00",
+  "generatedAt": "2026-12-18T08:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15393,6 +15393,120 @@
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-18T06:45:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "yunlin-love-liar-20261219",
+      "title": "愛情的騙子",
+      "city": "雲林縣",
+      "venue": "雲林布袋戲館劇院",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "14:30–15:00",
+      "source": "https://mlphc.yunlin.gov.tw/News_Content.aspx?n=3756&s=615365&sms=16727",
+      "categories": [
+        "表演"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:30–15:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30–15:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T08:45:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "yunlin-pigsy-20261225",
+      "title": "豬八戒的夢中情人",
+      "city": "雲林縣",
+      "venue": "雲林布袋戲館劇院",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "time": "14:00–15:00",
+      "source": "https://mlphc.yunlin.gov.tw/News_Content.aspx?n=3756&s=615365&sms=16727",
+      "categories": [
+        "表演"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "14:00–15:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T08:45:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "yunlin-zhenwu-20261226",
+      "title": "真武收妖錄",
+      "city": "雲林縣",
+      "venue": "雲林布袋戲館劇院",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "time": "14:30–15:00",
+      "source": "https://mlphc.yunlin.gov.tw/News_Content.aspx?n=3756&s=615365&sms=16727",
+      "categories": [
+        "表演"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "14:30–15:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "14:30–15:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T08:45:00+08:00",
+      "lat": null,
+      "lng": null,
+      "priority": 0
+    },
+    {
+      "id": "keelung-lizhing-20261225",
+      "title": "李靖斬龍",
+      "city": "基隆市",
+      "venue": "基隆國門廣場",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "time": "19:00",
+      "source": "https://www.klcg.gov.tw/tw/development/2631-325666.html",
+      "categories": [
+        "表演"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "19:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T08:45:00+08:00",
       "lat": null,
       "lng": null,
       "priority": 0

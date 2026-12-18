@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T08:45:00+08:00",
+  "generatedAt": "2026-12-18T09:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15510,6 +15510,33 @@
       "lat": null,
       "lng": null,
       "priority": 0
+    },
+    {
+      "id": "paperwindmill-liuqiu-20261219",
+      "title": "紙風車阿猴落地掃2",
+      "city": "屏東縣",
+      "venue": "小琉球三隆宮",
+      "address": "屏東縣琉球鄉本福村中山路45號",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "16:00",
+      "description": "免費入場。",
+      "source": "https://www.paperwindmill.com.tw/zh-tw/paper/schedule?page=1",
+      "categories": [
+        "表演"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "16:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T09:45:00+08:00"
     }
   ],
   "coverage": {

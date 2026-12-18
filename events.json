@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T19:45:00+08:00",
+  "generatedAt": "2026-12-18T20:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16130,6 +16130,60 @@
       ],
       "official": true,
       "status": "scheduled",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "art-crisis-20261219",
+      "title": "藝術危機應變課程（12/19場）",
+      "city": "台北市",
+      "venue": "小樹屋楓香401",
+      "address": "台北市中山區民權東路二段46號4樓之1",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00–17:30",
+      "price": "會員 NT$600／一般 NT$1,000",
+      "description": "須購票；價格為單日場。",
+      "source": "https://www.accupass.com/event/2611250743283658544500",
+      "categories": [
+        "工作坊"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–17:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "scrum-bricks-20261220",
+      "title": "Scrum Bricks 積木 Scrum 體驗營",
+      "city": "台北市",
+      "venue": "TCCC 台北松江1館",
+      "address": "台北市中山區松江路131號7樓",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "13:30–17:30",
+      "price": null,
+      "description": "限額須報名；實付依票種，名額未核。",
+      "source": "https://www.accupass.com/event/2611301348342087961858",
+      "categories": [
+        "工作坊"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "13:30–17:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
       "lat": null,
       "lng": null
     }

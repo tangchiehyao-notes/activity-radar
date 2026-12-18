@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T12:45:00+08:00",
+  "generatedAt": "2026-12-18T13:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15669,6 +15669,62 @@
       "lat": null,
       "lng": null,
       "verifiedAt": "2026-12-18T12:45:00+08:00"
+    },
+    {
+      "id": "weiwuying-playground-20261222",
+      "title": "意識與表象的遊樂園",
+      "city": "高雄市",
+      "venue": "衛武營表演廳",
+      "address": "高雄市鳳山區三多一路1號",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "time": "19:30–21:00",
+      "price": "NT$800",
+      "description": "約90分鐘，建議7歲以上",
+      "source": "https://www.npac-weiwuying.org/programs/6a86ae029199ab00089d9ac6?lang=zh",
+      "categories": [
+        "音樂"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "19:30–21:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T13:45:00+08:00",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "weiwuying-french-christmas-20261223",
+      "title": "探索管風琴：法蘭西聖誕之光",
+      "city": "高雄市",
+      "venue": "衛武營音樂廳",
+      "address": "高雄市鳳山區三多一路1號",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "time": "14:30–15:30",
+      "price": "NT$300",
+      "description": "約60分鐘，建議5歲以上",
+      "source": "https://www.npac-weiwuying.org/programs/6a1ce6997b4519000777aaf5?lang=zh",
+      "categories": [
+        "音樂"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "14:30–15:30"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "verifiedAt": "2026-12-18T13:45:00+08:00",
+      "lat": null,
+      "lng": null
     }
   ],
   "coverage": {

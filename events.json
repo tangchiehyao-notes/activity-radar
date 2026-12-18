@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T21:45:00+08:00",
+  "generatedAt": "2026-12-18T22:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16195,7 +16195,7 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "time": "05:30–09:00",
-      "description": "9公里組06:00起跑、3公里組07:30起跑。參賽以主辦報名規定為準。",
+      "description": "9公里組06:00起跑、3公里組07:30起跑。例行參賽報名已截止。以下費用為參賽費，早餐市集另依大會公告。",
       "source": "https://sports.gov.taipei/News_Content.aspx?n=1FF3DE0605A74B47&s=89ADF417193F9605&sms=72544237BBE4C5F6",
       "categories": [
         "戶外"
@@ -16210,7 +16210,8 @@
       "status": "scheduled",
       "official": true,
       "lat": null,
-      "lng": null
+      "lng": null,
+      "price": "參賽費：9公里 NT$800、3公里 NT$650"
     }
   ],
   "coverage": {

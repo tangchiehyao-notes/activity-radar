@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T09:45:00+08:00",
+  "generatedAt": "2026-12-18T10:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15537,6 +15537,32 @@
       "lat": null,
       "lng": null,
       "verifiedAt": "2026-12-18T09:45:00+08:00"
+    },
+    {
+      "id": "wda-zhubei-glimmer-market-20261219",
+      "title": "微光市集・創業分享會",
+      "city": "新竹縣",
+      "venue": "新瓦屋集會堂及東側草皮",
+      "address": "新竹縣竹北市文興路一段123號",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "11:00–16:00",
+      "source": "https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&s=1AAAD831E9E6CB5B&sms=6A5E82A16F18A41D",
+      "categories": [
+        "市集"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "11:00–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T10:45:00+08:00"
     }
   ],
   "coverage": {

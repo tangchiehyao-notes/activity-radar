@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T17:45:00+08:00",
+  "generatedAt": "2026-12-18T18:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16028,6 +16028,56 @@
       ],
       "status": "scheduled",
       "official": true,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hiro-shizuoka-20261219",
+      "title": "Hiro 嘻說日本靜岡篇×產地餐桌",
+      "city": "台北市",
+      "venue": "南京東路三段248號4樓之3",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00–16:00",
+      "source": "https://www.accupass.com/event/2611120538411105552361",
+      "description": "免費講座，請依主辦頁報名。",
+      "categories": [
+        "講座"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–16:00"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "eslite-yantiehua-20261220",
+      "title": "《閻鐵花二部曲》新書分享會",
+      "city": "台中市",
+      "venue": "誠品台中中友店11樓環形書區",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "14:30–15:30",
+      "source": "https://meet.eslite.com/tw/tc/artshow/202611230027",
+      "description": "台中市北區三民路三段161號，費用與報名條件依主辦公告。",
+      "categories": [
+        "講座"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:30–15:30"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
       "lat": null,
       "lng": null
     }

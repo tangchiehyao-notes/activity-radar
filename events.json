@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T15:45:00+08:00",
+  "generatedAt": "2026-12-18T16:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15881,6 +15881,128 @@
       "official": true,
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "tuntun-film-20261219",
+      "title": "屯放映《顏色擷取樣本.mov》映後講座",
+      "city": "台北市",
+      "venue": "屯屯",
+      "address": "台北市中山區長安東路一段39號3樓",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00–16:00",
+      "price": "NT$350",
+      "description": "含一杯飲品，現場購書85折。",
+      "source": "https://www.accupass.com/event/2612020848031398329431",
+      "categories": [
+        "講座"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T16:45:00+08:00"
+    },
+    {
+      "id": "inheritance-talk-20261219",
+      "title": "繼承新制，遺產怎麼分？",
+      "city": "新北市",
+      "venue": "板橋龍巖大樓1002會議室",
+      "address": "",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00–16:20",
+      "price": "免費",
+      "description": "報名時須選現場或 Teams，不能臨時更改；場地調整僅通知現場票者。",
+      "source": "https://www.accupass.com/event/2609290256001682620440",
+      "categories": [
+        "講座"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–16:20"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T16:45:00+08:00"
+    },
+    {
+      "id": "windwing-christmas-20261220",
+      "title": "聖誕節銅管音樂會",
+      "city": "台北市",
+      "venue": "新湖國小新湖藝Fun館",
+      "address": "台北市內湖區民權東路六段138號",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "15:00–18:00",
+      "price": null,
+      "description": "風翼銅管合奏團。票價及即時票況待確認。",
+      "source": "https://www.accupass.com/event/2612071455475489878360",
+      "categories": [
+        "音樂"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "15:00–18:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T16:45:00+08:00"
+    },
+    {
+      "id": "shekinah-kids-20261219",
+      "title": "夏凱納兒童精彩聖誕活動",
+      "city": "台北市",
+      "venue": "夏凱納 B1 兒童教室",
+      "address": "台北市中山區植福路170號",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "19:00／09:00／11:00",
+      "price": null,
+      "description": "適合3至12歲，免報名。票價未確認。",
+      "source": "https://www.accupass.com/event/2611200932051748441688",
+      "categories": [
+        "親子"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "19:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "09:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "11:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T16:45:00+08:00"
     }
   ],
   "coverage": {

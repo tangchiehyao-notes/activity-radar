@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T10:45:00+08:00",
+  "generatedAt": "2026-12-18T12:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -15563,6 +15563,112 @@
       "lat": null,
       "lng": null,
       "verifiedAt": "2026-12-18T10:45:00+08:00"
+    },
+    {
+      "id": "typl-christmas-games-20261219",
+      "title": "「愛的超能力」聖誕桌遊特別企畫",
+      "city": "桃園市",
+      "venue": "桃園市立圖書館總館6樓多功能活動室",
+      "address": "桃園市桃園區南平路303號",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:00–16:00",
+      "source": "https://www.typl.gov.tw/kids/Activity/Content/10333",
+      "description": "免費，須報名。限國小二至六年級，24 人，額滿可候補。",
+      "categories": [
+        "親子"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:00–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T12:45:00+08:00"
+    },
+    {
+      "id": "taipei-wenxie-tour-20261219",
+      "title": "臺北市文協風華導覽",
+      "city": "台北市",
+      "venue": "渭水驛站",
+      "address": "台北市大同區延平北路二段27號",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "13:00–16:00",
+      "source": "https://www.accupass.com/event/2611200437223399526510",
+      "description": "免費，須事先報名，每人一份表單。戶外步行導覽，全程使用 LINE 群組通話。",
+      "categories": [
+        "戶外"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "13:00–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T12:45:00+08:00"
+    },
+    {
+      "id": "tamsui-christmas-tree-20261219",
+      "title": "光映淡水・耶誕樹手作",
+      "city": "新北市",
+      "venue": "淡水紅毛城簡報室",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "14:30–16:00",
+      "source": "https://www.accupass.com/event/2612070151176047314980",
+      "description": "須報名，年滿12歲且能獨立操作，每場15人。體驗免費，紅毛城入園票另計。",
+      "categories": [
+        "親子"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "14:30–16:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T12:45:00+08:00"
+    },
+    {
+      "id": "tamsui-christmas-bouquet-20261220",
+      "title": "光映淡水・花束掛飾手作",
+      "city": "新北市",
+      "venue": "淡水紅毛城簡報室",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "10:30–12:00",
+      "source": "https://www.accupass.com/event/2612070151176047314980",
+      "description": "須報名，年滿12歲且能獨立操作，每場15人。體驗免費，紅毛城入園票另計。",
+      "categories": [
+        "親子"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "10:30–12:00"
+        }
+      ],
+      "status": "scheduled",
+      "official": true,
+      "lat": null,
+      "lng": null,
+      "verifiedAt": "2026-12-18T12:45:00+08:00"
     }
   ],
   "coverage": {

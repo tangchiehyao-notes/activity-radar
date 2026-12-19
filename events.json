@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T10:49:00+08:00",
+  "generatedAt": "2026-12-19T11:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16403,6 +16403,119 @@
       ],
       "source": "https://www.chcg.gov.tw/DTO/social/03bulletin/bulletin04_con.aspx?bull_id=443245",
       "description": "07:00開放入場、08:00升旗、08:30起健行及市集。線上報名至12/28 23:59或額滿；現場報名07:00–08:00，名額依公告。"
+    },
+    {
+      "id": "hunt-20261219-1040-01",
+      "title": "2026台北風情聖誕嘉年華｜飛行船市集",
+      "city": "台北市",
+      "venue": "圓山花博入口廣場",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "time": "每日時間見場次",
+      "categories": [
+        "市集"
+      ],
+      "price": "自由入場（個別體驗另計）",
+      "source": "https://www.zsdda.org/2026christmas/",
+      "description": "12/19 12:00–20:00、12/20 12:00–19:00。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "12:00–20:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "12:00–19:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261219-1110-02",
+      "title": "2027新北市元旦升旗典禮",
+      "city": "新北市",
+      "venue": "新北市政府市民廣場",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "08:30–10:00",
+      "categories": [
+        "地方節慶"
+      ],
+      "price": "未確認",
+      "source": "https://www.ca.ntpc.gov.tw/new/home.jsp?id=74c16ae5eac8e9b6",
+      "description": "08:30開場，09:00升旗，10:00結束。中山路一段161號。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "08:30–10:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261219-1110-03",
+      "title": "2027中壢區元旦升旗典禮",
+      "city": "桃園市",
+      "venue": "華勛公園",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "08:00–09:30",
+      "categories": [
+        "地方節慶"
+      ],
+      "price": "未確認",
+      "source": "https://www.zhongli.tycg.gov.tw/News_Content.aspx?n=5605&s=2054280",
+      "description": "08:55升旗。12/22 10:00起桃園市民卡APP報名，限200名，無現場報名。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "08:00–09:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261219-guishan-newyear",
+      "title": "2027龜山區元旦升旗典禮",
+      "city": "桃園市",
+      "venue": "龜山區中山天幕廣場",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "08:00–10:00",
+      "categories": [
+        "地方節慶"
+      ],
+      "price": "未確認",
+      "source": "https://typass.tycg.gov.tw/activity/view?index=true&uuid=7b3bd442-ac3c-4253-8860-b1bc4c858bfc",
+      "description": "網路報名12/21 12:00至12/27 12:00，400名，額滿提前截止。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "08:00–10:00"
+        }
+      ]
     }
   ],
   "coverage": {

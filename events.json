@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T09:48:00+08:00",
+  "generatedAt": "2026-12-19T10:49:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16374,6 +16374,35 @@
           "time": "19:00–20:40"
         }
       ]
+    },
+    {
+      "id": "hunt-20261219-1010-01",
+      "title": "彰化加速、幸福領航｜元旦升旗暨公益園遊會及健行",
+      "city": "彰化縣",
+      "venue": "彰化縣立體育場",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "08:00–10:30",
+      "categories": [
+        "地方節慶",
+        "市集",
+        "休閒"
+      ],
+      "lat": null,
+      "lng": null,
+      "priority": 0,
+      "official": true,
+      "price": "未確認",
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "08:00–10:30"
+        }
+      ],
+      "source": "https://www.chcg.gov.tw/DTO/social/03bulletin/bulletin04_con.aspx?bull_id=443245",
+      "description": "07:00開放入場、08:00升旗、08:30起健行及市集。線上報名至12/28 23:59或額滿；現場報名07:00–08:00，名額依公告。"
     }
   ],
   "coverage": {

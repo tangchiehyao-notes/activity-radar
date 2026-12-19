@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T14:45:00+08:00",
+  "generatedAt": "2026-12-19T15:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -17664,6 +17664,112 @@
           "start": "2026-12-26",
           "end": "2026-12-26",
           "time": "13:30–14:00"
+        }
+      ]
+    },
+    {
+      "id": "storyhouse-20261220",
+      "title": "雲林故事館19週年故事嘉年華｜12/20場次",
+      "city": "雲林縣",
+      "venue": "雲林故事館",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "time": "時間見各場次",
+      "categories": [
+        "親子"
+      ],
+      "price": "一般入館50元，免費資格依館方",
+      "source": "https://www.ylstoryhouse.org.tw/index.php?id=10&inter=news&nId=1632",
+      "description": "11:00–12:00劇場、14:00–17:00體驗與表演；各項報名及費用請查館方。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "11:00–12:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "14:00–17:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261219-1510-01",
+      "title": "ONE ART Taipei 2027 藝術台北 × Photo ONE 攝影博覽會",
+      "city": "台北市",
+      "venue": "JR東日本大飯店台北",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "11:00–19:00",
+      "categories": [
+        "展覽"
+      ],
+      "price": "一般單日450元",
+      "source": "https://www.onearttaipei.com/visitor-information",
+      "description": "僅列公眾開放日；1/15為預展。官方票務：https://www.photoonetaipei.com/buyticket",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "11:00–19:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "11:00–19:00"
+        }
+      ]
+    },
+    {
+      "id": "taichung-trades-202701",
+      "title": "2027臺中百工百業博覽會",
+      "city": "台中市",
+      "venue": "臺中國際會展中心",
+      "start": "2027-01-15",
+      "end": "2027-01-18",
+      "time": "10:00–18:00",
+      "categories": [
+        "展覽"
+      ],
+      "price": "依各展區公告",
+      "source": "https://souvenir.kje-event.com.tw/about/",
+      "description": "黎明路三段1000號；部分展區需個別預約，依主辦公告。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-15",
+          "end": "2027-01-15",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-01-18",
+          "end": "2027-01-18",
+          "time": "10:00–18:00"
         }
       ]
     }

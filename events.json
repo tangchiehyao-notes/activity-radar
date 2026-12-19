@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T08:49:00+08:00",
+  "generatedAt": "2026-12-19T09:48:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16288,6 +16288,90 @@
           "start": "2027-01-01",
           "end": "2027-01-01",
           "time": "07:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261219-0940-01",
+      "title": "大溪區2027元旦升旗典禮",
+      "city": "桃園市",
+      "venue": "僑愛市民活動中心前廣場",
+      "address": "僑愛一街55號",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "09:10",
+      "categories": [
+        "地方節慶"
+      ],
+      "price": "未確認",
+      "source": "https://www.daxi.tycg.gov.tw/News_Content.aspx?n=7532&s=2027011",
+      "description": "07:50起發放物資，08:00表演，09:10升旗，09:40摸彩；結束時間未確認。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "09:10"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261219-0940-02",
+      "title": "龍潭區2027元旦升旗典禮",
+      "city": "桃園市",
+      "venue": "龍潭運動公園田徑場",
+      "address": "公園路39號",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:00–08:00",
+      "categories": [
+        "地方節慶"
+      ],
+      "price": "未確認",
+      "source": "https://typass.tycg.gov.tw/activity/view?uuid=bbbb2f43-f63e-402e-b5b0-b678f26c0ce8",
+      "description": "桃園市民卡活動列表顯示報名已額滿；現場參與資格請依主辦公告。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:00–08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261219-0910-02",
+      "title": "無聲室內樂《風景之間》",
+      "city": "台南市",
+      "venue": "森養廳",
+      "address": "長榮路一段89號B1",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:00–20:40",
+      "categories": [
+        "歌手演出"
+      ],
+      "price": "購票入場，票價未確認",
+      "source": "https://www.accupass.com/event/2611110619062070457259",
+      "description": "木管五重奏音樂會；依主辦 ACCUPASS 頁購票。",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:00–20:40"
         }
       ]
     }

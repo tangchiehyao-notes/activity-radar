@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T06:45:00+08:00",
+  "generatedAt": "2026-12-19T08:49:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -16262,6 +16262,34 @@
       "official": true,
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "hunt-20261219-0840-03",
+      "title": "2027雲林元旦升旗暨健行「晨光正好・雲林真好」",
+      "city": "雲林縣",
+      "venue": "雲林縣立田徑場",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "07:00",
+      "categories": [
+        "地方節慶",
+        "休閒"
+      ],
+      "price": "未確認",
+      "source": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180&sms=9662",
+      "description": "雲林縣政府公告元旦上午7時舉辦升旗暨健行。結束時間、費用與報名方式待確認。",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "07:00"
+        }
+      ]
     }
   ],
   "coverage": {

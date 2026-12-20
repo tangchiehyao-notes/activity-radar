@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T23:49:00+08:00",
+  "generatedAt": "2026-12-21T00:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -20681,11 +20681,12 @@
       "end": "2027-03-28",
       "time": "14:30–16:30",
       "categories": [
-        "表演"
+        "表演",
+        "親子"
       ],
       "source": "https://www.opentix.life/event/2125435012744892417",
       "description": "14:30 開演，約120分鐘。票價及票況依售票頁。",
-      "price": "未確認",
+      "price": "NT$300–1,200",
       "lat": null,
       "lng": null,
       "official": true,
@@ -20697,6 +20698,34 @@
           "end": "2027-03-28",
           "time": "14:30–16:30",
           "endsAt": "2027-03-28T16:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1810-02",
+      "title": "狂美《宮崎駿動畫配樂II》交響音樂會｜苗北場",
+      "city": "苗栗縣",
+      "venue": "苗北藝文中心演藝廳",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "time": "14:30–16:50",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.opentix.life/event/2112827249197789184",
+      "description": "14:30 開演，約16:50結束。此筆只列苗北場，票況依售票頁。",
+      "price": "NT$500–2,600",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-03-27",
+          "end": "2027-03-27",
+          "time": "14:30–16:50",
+          "endsAt": "2027-03-27T16:50:00+08:00"
         }
       ]
     }

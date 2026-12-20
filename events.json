@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T17:50:00+08:00",
+  "generatedAt": "2026-12-20T18:48:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -20253,15 +20253,15 @@
       "id": "hunt-20261220-1740-01",
       "title": "行過山河．遇見星空",
       "city": "高雄市",
-      "venue": "衛武營國家藝術文化中心",
+      "venue": "衛武營音樂廳",
       "start": "2027-01-07",
       "end": "2027-01-07",
-      "time": "19:30 開演",
+      "time": "19:30–21:30",
       "categories": [
         "表演"
       ],
       "source": "https://www.npac-weiwuying.org/programs/6a991dbaa243ae0007eb5b22",
-      "description": "票況及入場規則依場館節目頁。",
+      "description": "結束時間依場館公告約略全長推算，實際依演出。",
       "price": "未確認",
       "lat": null,
       "lng": null,
@@ -20272,7 +20272,8 @@
         {
           "start": "2027-01-07",
           "end": "2027-01-07",
-          "time": "19:30 開演"
+          "time": "19:30–21:30",
+          "endsAt": "2027-01-07T21:30:00+08:00"
         }
       ]
     },
@@ -20280,16 +20281,16 @@
       "id": "hunt-20261220-1740-02",
       "title": "NTSO榮光與信念—水藍，蔣啟真與國臺交",
       "city": "高雄市",
-      "venue": "衛武營國家藝術文化中心",
+      "venue": "衛武營音樂廳",
       "start": "2027-01-08",
       "end": "2027-01-08",
-      "time": "19:30 開演",
+      "time": "19:30–21:30",
       "categories": [
         "表演"
       ],
       "source": "https://www.npac-weiwuying.org/programs/6a72d3cfb9145f0007d60128",
-      "description": "票況及入場規則依場館節目頁。",
-      "price": "未確認",
+      "description": "結束時間依場館公告約略全長推算，實際依演出。",
+      "price": "NT$100–2,000",
       "lat": null,
       "lng": null,
       "official": true,
@@ -20299,7 +20300,8 @@
         {
           "start": "2027-01-08",
           "end": "2027-01-08",
-          "time": "19:30 開演"
+          "time": "19:30–21:30",
+          "endsAt": "2027-01-08T21:30:00+08:00"
         }
       ]
     },
@@ -20307,16 +20309,16 @@
       "id": "hunt-20261220-1740-03",
       "title": "狂美《璀璨經典百老匯》交響音樂會",
       "city": "高雄市",
-      "venue": "衛武營國家藝術文化中心",
+      "venue": "衛武營音樂廳",
       "start": "2027-01-30",
       "end": "2027-01-30",
-      "time": "14:30 開演",
+      "time": "14:30–16:50",
       "categories": [
         "表演"
       ],
       "source": "https://aiap.npac-weiwuying.org/programs/6ac4b7947a63f600077248d9?lang=zh",
-      "description": "票況及入場規則依場館節目頁。",
-      "price": "未確認",
+      "description": "結束時間依場館公告約略全長推算，實際依演出。",
+      "price": "NT$600–2,600",
       "lat": null,
       "lng": null,
       "official": true,
@@ -20326,7 +20328,126 @@
         {
           "start": "2027-01-30",
           "end": "2027-01-30",
-          "time": "14:30 開演"
+          "time": "14:30–16:50",
+          "endsAt": "2027-01-30T16:50:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1810-03",
+      "title": "法蘭茲與朋友們《海底歷險記》",
+      "venue": "衛武營歌劇院",
+      "city": "高雄市",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "time": "14:45–16:30",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://membercenter.npac-weiwuying.org/programs/6acee944869757000895feb0?lang=zh",
+      "description": "結束時間依場館公告約略全長推算，實際依演出。",
+      "price": "NT$600–2,800；另有 NT$5,000 贊助票",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "14:45–16:30",
+          "endsAt": "2027-02-27T16:30:00+08:00"
+        },
+        {
+          "start": "2027-02-28",
+          "end": "2027-02-28",
+          "time": "14:45–16:30",
+          "endsAt": "2027-02-28T16:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1810-04",
+      "title": "《雙城樂章》虹韻新春音樂會",
+      "venue": "衛武營音樂廳",
+      "city": "高雄市",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time": "19:30–21:20",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6ad5db658697570008993031",
+      "description": "結束時間依場館公告約略全長推算，實際依演出。",
+      "price": "NT$600–3,000",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "19:30–21:20",
+          "endsAt": "2027-02-27T21:20:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1810-05",
+      "title": "《德奧靈魂與斯拉夫之春》",
+      "venue": "衛武營表演廳",
+      "city": "高雄市",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time": "19:30–21:20",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://npac-weiwuying.org/programs/6afc17b980a8cc0139bc7f4b",
+      "description": "結束時間依場館公告約略全長推算，實際依演出。",
+      "price": "NT$1,000–2,500",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "19:30–21:20",
+          "endsAt": "2027-02-27T21:20:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1840-05",
+      "title": "《靈感　城市　探戈》",
+      "venue": "衛武營表演廳",
+      "city": "高雄市",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "time": "15:00–16:45",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6ae3fddc555c1b000868e34e",
+      "description": "結束時間依場館公告約略全長推算，實際依演出。",
+      "price": "NT$500",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": "15:00–16:45",
+          "endsAt": "2027-01-30T16:45:00+08:00"
         }
       ]
     }

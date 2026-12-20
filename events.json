@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T18:48:00+08:00",
+  "generatedAt": "2026-12-20T19:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -20448,6 +20448,145 @@
           "end": "2027-01-30",
           "time": "15:00–16:45",
           "endsAt": "2027-01-30T16:45:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1840-01",
+      "title": "2027許凱閔室內樂音樂會之「音樂旅行」",
+      "city": "高雄市",
+      "venue": "衛武營表演廳",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "14:30–16:10",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6ae3f774555c1b000868e221?lang=zh",
+      "description": "票況以售票頁為準。若列結束時間，依場館公告約略全長推算。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "14:30–16:10",
+          "endsAt": "2027-01-10T16:10:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1840-02",
+      "title": "台大合唱團2027冬季音樂會《水之敘嶼》",
+      "city": "苗栗縣",
+      "venue": "苗北藝文中心演藝廳",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "time": "19:30 開演",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.opentix.life/event/2117517393538945025",
+      "description": "票況以售票頁為準。若列結束時間，依場館公告約略全長推算。",
+      "price": "NT$300／600／1,200",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-22",
+          "end": "2027-01-22",
+          "time": "19:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1910-01",
+      "title": "高雄之音管樂團第54場音樂會《奧影流光》",
+      "city": "高雄市",
+      "venue": "衛武營音樂廳",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "19:30–21:10",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6a991b4ed79537000796bc8e?lang=zh",
+      "description": "票況以售票頁為準。若列結束時間，依場館公告約略全長推算。",
+      "price": "NT$500",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "19:30–21:10",
+          "endsAt": "2027-01-02T21:10:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1910-02",
+      "title": "帕維爾．納塞西安鋼琴獨奏會",
+      "city": "高雄市",
+      "venue": "衛武營音樂廳",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "time": "19:30–21:10",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6aa0c4e48979e70007eaceaa",
+      "description": "票況以售票頁為準。若列結束時間，依場館公告約略全長推算。",
+      "price": "NT$600–3,000",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-31",
+          "end": "2027-01-31",
+          "time": "19:30–21:10",
+          "endsAt": "2027-01-31T21:10:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1910-03",
+      "title": "林佳田男高音獻聲衛武營",
+      "city": "高雄市",
+      "venue": "衛武營表演廳",
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "time": "19:00–20:25",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://npac-weiwuying.org/programs/6aed40b3555c1b00086d3722",
+      "description": "票況以售票頁為準。若列結束時間，依場館公告約略全長推算。",
+      "price": "NT$600",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-03",
+          "end": "2027-02-03",
+          "time": "19:00–20:25",
+          "endsAt": "2027-02-03T20:25:00+08:00"
         }
       ]
     }

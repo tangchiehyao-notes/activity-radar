@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T08:50:00+08:00",
+  "generatedAt": "2026-12-20T10:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -17964,6 +17964,161 @@
           "start": "2027-02-02",
           "end": "2027-02-02",
           "time": "15:00–21:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-0910-01",
+      "title": "2027關山千人拔蘿蔔季主場",
+      "city": "台東縣",
+      "venue": "關山鎮指定蘿蔔田區",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "categories": [
+        "地方節慶"
+      ],
+      "time": "09:00 起",
+      "source": "https://www.guanshan.gov.tw/news/detail/3620",
+      "description": "主場活動，詳細點位依鎮公所更新。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "09:00 起"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-0910-02",
+      "title": "米國學校限定拔蘿蔔體驗場",
+      "city": "台東縣",
+      "venue": "關山米國學校",
+      "start": "2027-01-16",
+      "end": "2027-01-24",
+      "categories": [
+        "親子"
+      ],
+      "time": "依報名場次",
+      "source": "https://www.guanshan.gov.tw/news/detail/3637",
+      "description": "需報名，個別場次與名額依報名頁。",
+      "price": "NT$250／人",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-24",
+          "time": "依報名場次"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-0910-03",
+      "title": "2027高雄冬日遊樂園（小小兵）",
+      "city": "高雄市",
+      "venue": "愛河灣",
+      "start": "2027-01-23",
+      "end": "2027-02-14",
+      "categories": [
+        "地方節慶"
+      ],
+      "time": "依市府公告",
+      "source": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=C1CBF1C97CAEAF71",
+      "description": "小小兵主題活動，分區開放資訊依市府公告。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-02-14",
+          "time": "依市府公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-0940-01",
+      "title": "攤玩聖誕市集",
+      "city": "台北市",
+      "venue": "西門町電影公園",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "categories": [
+        "市集"
+      ],
+      "time": "14:00–20:00",
+      "source": "https://tanwanmarket.com/",
+      "description": "12 月聖誕場，場地為康定路 19 號。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-27",
+          "time": "14:00–20:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-0940-02",
+      "title": "攤玩市集 新年市集",
+      "city": "台北市",
+      "venue": "西門町電影公園",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "categories": [
+        "市集"
+      ],
+      "time": "14:00–20:00",
+      "source": "https://tanwanmarket.com/",
+      "description": "五個週末場次，週一至週四無排程。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "time": "14:00–20:00"
+        },
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-10",
+          "time": "14:00–20:00"
+        },
+        {
+          "start": "2027-01-15",
+          "end": "2027-01-17",
+          "time": "14:00–20:00"
+        },
+        {
+          "start": "2027-01-22",
+          "end": "2027-01-24",
+          "time": "14:00–20:00"
+        },
+        {
+          "start": "2027-01-29",
+          "end": "2027-01-31",
+          "time": "14:00–20:00"
         }
       ]
     }

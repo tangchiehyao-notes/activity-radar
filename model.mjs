@@ -1,7 +1,15 @@
 export const CATEGORIES = {
   '市集':['▦','#8252af'],'特賣會':['％','#a94427'],'歌手演出':['♫','#246f9c'],'煙火':['✹','#b22b57'],
-  '燈光秀':['✧','#5444a8'],'地方節慶':['◆','#9c590e'],'展覽':['▤','#226851'],'美食':['●','#b03625'],'親子':['★','#135c91'],'休閒':['▲','#526b3f']
+  '表演':['♫','#246f9c'],'燈光秀':['✧','#5444a8'],'地方節慶':['◆','#9c590e'],'展覽':['▤','#226851'],'美食':['●','#b03625'],'親子':['★','#135c91'],'休閒':['▲','#526b3f']
 };
+const PERFORMANCE_CATEGORIES = new Set(['表演', '歌手演出', '音樂', '演唱會', '舞蹈']);
+const matchesCategory = (row, category) => category === '表演'
+  ? row.categories.some(tag => PERFORMANCE_CATEGORIES.has(tag))
+  : row.categories.includes(category);
+export const categoryStyle = category => Object.hasOwn(CATEGORIES, category)
+  ? CATEGORIES[category]
+  : ['•', '#52606d'];
+
 export const CITIES = {
   '台北市':[25.044,121.545,12],'新北市':[25.01,121.465,11],'基隆市':[25.13,121.74,12],'桃園市':[24.99,121.30,11],
   '新竹市':[24.804,120.968,12],'新竹縣':[24.834,121.011,11],'苗栗縣':[24.55,120.82,10],'台中市':[24.15,120.67,11],
@@ -38,7 +46,7 @@ export function filter(rows,{date,category,city,query,now,includePast=false,nowM
   if(!from||!to||to<from) return [];
   const needles=fold(query).trim().split(/\s+/).filter(Boolean);
   return rows.filter(row=>{
-    if((category && !row.categories.includes(category)) || (city && city!==row.city) || ['cancelled','postponed','unconfirmed'].includes(row.status)) return false;
+    if((category && !matchesCategory(row,category)) || (city && city!==row.city) || ['cancelled','postponed','unconfirmed'].includes(row.status)) return false;
     const sessions=row.sessions?.length?row.sessions:[row];
     if(!sessions.some(s=>s.end>=from&&s.start<=to&&(includePast||sessionEnd(s)>=nowMs))) return false;
     return needles.every(word=>fold([row.title,row.address,row.venue,row.city,row.lineup,row.description,row.organizer,...row.categories].join(' ')).includes(word));
@@ -56,5 +64,5 @@ export function clusters(rows,zoom,project){
 }
 
 export function displayCategory(row, activeCategory) {
-  return activeCategory && row.categories.includes(activeCategory) ? activeCategory : row.categories[0];
+  return activeCategory && matchesCategory(row,activeCategory) ? activeCategory : row.categories[0];
 }

@@ -1,4 +1,4 @@
-import {CATEGORIES,CITIES,taipeiDay,bounds,filter,clusters,displayCategory} from './model.mjs';
+import {CATEGORIES,CITIES,taipeiDay,bounds,filter,clusters,displayCategory,categoryStyle} from './model.mjs';
 const $=id=>document.getElementById(id);
 let all=[], shown=[], type='', listMode=false, map, pins;
 let dataState='loading', dataUpdated='';
@@ -99,7 +99,7 @@ function shareActions(row){
 }
 const range=event=>event.start===event.end?event.start:event.start+' ～ '+event.end;
 function badge(name){
-  const [icon,color]=Object.hasOwn(CATEGORIES,name)?CATEGORIES[name]:['•','#52606d']; const e=node('span',icon+' '+name,'tag');
+  const [icon,color]=categoryStyle(name); const e=node('span',icon+' '+name,'tag');
   e.style.setProperty('--tag',color);return e;
 }
 function info(row){
@@ -142,7 +142,7 @@ function listCard(row){
   return card;
 }
 function markerIcon(rows){
-  const group=rows.length>1; const [icon,color]=group?['','#174d45']:CATEGORIES[displayCategory(rows[0],type)];
+  const group=rows.length>1; const [icon,color]=group?['','#174d45']:categoryStyle(displayCategory(rows[0],type));
   const label=group?String(rows.length):icon;
   const content=node('span',label,'pin');content.style.setProperty('--pin',color);
   content.style.width='100%';content.style.height='100%';

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-20T15:45:00+08:00",
+  "generatedAt": "2026-12-20T17:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -20163,6 +20163,170 @@
           "end": "2027-01-03",
           "time": "12:30–17:00",
           "endsAt": "2027-01-03T17:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1710-01",
+      "title": "星耀百老匯",
+      "city": "高雄市",
+      "venue": "衛武營音樂廳",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "19:30–21:20",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://npac-weiwuying.org/programs/6a992064a243ae0007eb5b9e?lang=zh",
+      "description": "結束時間依公告約略全長推算，實際依演出。",
+      "price": "NT$300–2,500",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:30–21:20",
+          "endsAt": "2027-01-09T21:20:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1710-02",
+      "title": "樂韻飛揚—郭勇德 & TCO",
+      "city": "台北市",
+      "venue": "臺北中山堂中正廳",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "19:30 開演",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=5364532BD49FD13E&sms=778856C209BCE527",
+      "description": "票況及入場規則依場館節目頁。",
+      "price": "NT$300／500／800／1,000",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1710-03",
+      "title": "跟著琴鍵去旅行｜雙鋼琴",
+      "city": "高雄市",
+      "venue": "衛武營表演廳",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "19:30–21:10",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://membercenter.npac-weiwuying.org/programs/6ae40523555c1b000868e489",
+      "description": "結束時間依公告約略全長推算，實際依演出。",
+      "price": "NT$500／800／1,000",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:30–21:10",
+          "endsAt": "2027-01-09T21:10:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1740-01",
+      "title": "行過山河．遇見星空",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "time": "19:30 開演",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6a991dbaa243ae0007eb5b22",
+      "description": "票況及入場規則依場館節目頁。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-07",
+          "end": "2027-01-07",
+          "time": "19:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1740-02",
+      "title": "NTSO榮光與信念—水藍，蔣啟真與國臺交",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "time": "19:30 開演",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.npac-weiwuying.org/programs/6a72d3cfb9145f0007d60128",
+      "description": "票況及入場規則依場館節目頁。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "time": "19:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261220-1740-03",
+      "title": "狂美《璀璨經典百老匯》交響音樂會",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "time": "14:30 開演",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://aiap.npac-weiwuying.org/programs/6ac4b7947a63f600077248d9?lang=zh",
+      "description": "票況及入場規則依場館節目頁。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": "14:30 開演"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-19T15:45:00+08:00",
+  "generatedAt": "2026-12-20T08:50:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -17770,6 +17770,200 @@
           "start": "2027-01-18",
           "end": "2027-01-18",
           "time": "10:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "taichung-lantern-2027",
+      "title": "2027中臺灣燈會",
+      "city": "台中市",
+      "venue": "西屯中央公園",
+      "start": "2027-02-06",
+      "end": "2027-02-21",
+      "time": "",
+      "categories": [
+        "燈光秀"
+      ],
+      "source": "https://travel.taichung.gov.tw/zh-tw/event/activitydetail/10459",
+      "description": "主燈及燈區時段、入場費用待公告。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-21",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "luodong-newlook-2027",
+      "title": "羅東 NEW LOOK 2027 跨年晚會",
+      "city": "宜蘭縣",
+      "venue": "羅東中山公園廣場",
+      "start": "2026-12-31",
+      "end": "2027-01-01",
+      "time": "21:00–翌日00:20",
+      "categories": [
+        "地方節慶"
+      ],
+      "source": "https://travel.yilan.gov.tw/zh-tw/event/384/",
+      "description": "12/31 21:00開場，翌日00:20結束，依中華日報引述羅東鎮公所消息：https://www.cdns.com.tw/articles/1506929",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "time": "21:00–翌日00:20",
+          "endsAt": "2027-01-01T00:20:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "beigan-sunrise-2027",
+      "title": "北竿壁山元旦迎曙光",
+      "city": "連江縣",
+      "venue": "壁山觀景平台",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:30–07:25",
+      "categories": [
+        "休閒"
+      ],
+      "source": "https://admin.taiwan.net.tw/matsu-nsa/NewsMatsu/News?a=567&id=36998",
+      "description": "06:00起自北竿鄉公所對面接駁，06:30壁山活動，預計07:25下山健行；塘岐升旗另場。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:30–07:25",
+          "endsAt": "2027-01-01T07:25:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "newtaipei-checkin-2027",
+      "title": "上山下海 E宿新北打卡趣",
+      "city": "新北市",
+      "venue": "金山、萬里、貢寮、淡水、烏來及三峽指定點位",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "time": "",
+      "categories": [
+        "休閒"
+      ],
+      "source": "https://newtaipei.travel/zh-tw/news/detail/4154",
+      "description": "於我的新北市APP依公告到指定點位打卡取得抽獎機會。多場地，詳官方。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-31",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "tainan-fude-2027",
+      "title": "2027臺灣府福德祭",
+      "city": "台南市",
+      "venue": "臺灣銀行臺南分行府前路前廣場",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "見各場次",
+      "categories": [
+        "地方節慶"
+      ],
+      "source": "https://web.tainan.gov.tw/tnwcdo/News_Content.aspx?n=19946&s=8839637",
+      "description": "1/16上午踩街，兩日另有開金庫求福財；詳細路線及報名依公告。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "08:30–10:30"
+        },
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "11:00–17:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "09:00–17:00"
+        }
+      ]
+    },
+    {
+      "id": "hualien-newyear-market-2027",
+      "title": "2027花蓮年貨大街",
+      "city": "花蓮縣",
+      "venue": "花蓮日出大道（重慶路至南京街）",
+      "start": "2027-01-29",
+      "end": "2027-02-02",
+      "time": "見各場次",
+      "categories": [
+        "地方節慶"
+      ],
+      "source": "https://lam.hl.gov.tw/News_Content.aspx?n=11857&s=235472",
+      "description": "每日15:00–21:00；攤商招募期限與遊客開放日期分開。",
+      "price": "未確認",
+      "lat": null,
+      "lng": null,
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sessions": [
+        {
+          "start": "2027-01-29",
+          "end": "2027-01-29",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2027-01-31",
+          "end": "2027-01-31",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2027-02-01",
+          "end": "2027-02-01",
+          "time": "15:00–21:00"
+        },
+        {
+          "start": "2027-02-02",
+          "end": "2027-02-02",
+          "time": "15:00–21:00"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T04:45:00+08:00",
+  "generatedAt": "2026-12-21T06:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -20872,6 +20872,47 @@
         }
       ],
       "description": "高雄市文化局月刊列完整展期；高雄旅遊網場館頁列免費與一般開館時間。 日期篩選目前列 12/22–31 一般開館日，12/25 與其後跨年場次待核。"
+    },
+    {
+      "id": "dongxingzhen-handmade-market-20261225",
+      "title": "2026東興圳光藝節｜好好手感聖誕市集",
+      "city": "新竹縣",
+      "venue": "竹北東興圳水岸",
+      "start": "2026-12-25",
+      "end": "2026-12-27",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "15:00–20:00",
+          "endsAt": "2026-12-25T20:00:00+08:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "15:00–20:00",
+          "endsAt": "2026-12-26T20:00:00+08:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "13:00–18:00",
+          "endsAt": "2026-12-27T18:00:00+08:00"
+        }
+      ],
+      "time": "12/25–26 15:00–20:00；12/27 13:00–18:00",
+      "categories": [
+        "市集"
+      ],
+      "source": "https://dongxinglight.hchcc.gov.tw/market.html",
+      "description": "光藝節第四週手作與設計品牌市集；各日攤位名單依主辦公告。",
+      "price": "費用未公布",
+      "status": "scheduled",
+      "official": true,
+      "sourceKind": "government",
+      "priority": 0,
+      "lat": null,
+      "lng": null
     }
   ],
   "coverage": {

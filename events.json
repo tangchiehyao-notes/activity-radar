@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T23:45:00+08:00",
+  "generatedAt": "2026-12-22T04:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -22231,6 +22231,60 @@
       "priority": 0,
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "work-20261222-dapeng-christmas",
+      "title": "新店大鵬圖書閱覽室書展：聖誕 be Happy",
+      "city": "新北市",
+      "venue": "新店大鵬圖書閱覽室（中正路700巷26號2樓）",
+      "start": "2026-12-21",
+      "end": "2026-12-31",
+      "time": "開館時段見場次表",
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "08:30–17:00",
+          "endsAt": "2026-12-23T17:00:00+08:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "08:30–17:00",
+          "endsAt": "2026-12-24T17:00:00+08:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "08:30–17:00",
+          "endsAt": "2026-12-26T17:00:00+08:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "08:30–17:00",
+          "endsAt": "2026-12-27T17:00:00+08:00"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "08:30–17:00",
+          "endsAt": "2026-12-30T17:00:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "source": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=ca23fda544594d85b4fa0f31d1a59263",
+      "sourceKind": "government",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "price": "費用未確認",
+      "lat": null,
+      "lng": null,
+      "description": "12/25、12/31 休館，展出圖書可外借。"
     }
   ],
   "coverage": {

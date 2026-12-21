@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T17:45:00+08:00",
+  "generatedAt": "2026-12-21T18:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -21945,6 +21945,93 @@
         }
       ],
       "description": "週一休館；1/1 特別開館時段待確認，本批未列該日。"
+    },
+    {
+      "id": "hunt-20261221-1810-02",
+      "title": "ACG次元共鳴：當動漫與音樂相遇",
+      "city": "高雄市",
+      "venue": "高雄市文化中心至善廳",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:00–20:40",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:00–20:40",
+          "endsAt": "2026-12-26T20:40:00+08:00"
+        }
+      ],
+      "description": "票況以正式售票資訊為準。",
+      "categories": [
+        "表演"
+      ],
+      "price": "NT$800／1,000／1,200",
+      "source": "https://khcc.kcg.gov.tw/rwd_home03.aspx?AP=%24M203_DATE-115%2F12%2F26&DATA=-40221&EXEC=D&ID=%24M203&IDK=2",
+      "sourceKind": "government",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-1810-04",
+      "title": "新星扎根新秀鋼琴獨奏發表會",
+      "city": "高雄市",
+      "venue": "高雄市音樂館演奏廳",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:30–21:00",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:30–21:00",
+          "endsAt": "2026-12-26T21:00:00+08:00"
+        }
+      ],
+      "description": "票況以正式售票資訊為準。",
+      "categories": [
+        "表演"
+      ],
+      "price": "NT$200",
+      "source": "https://kaohsiungmusichall.kcg.gov.tw/home02.aspx?AP=%245201_DATE-115%2F12%2F26%5E%245201_START-1930%5E%245201_END-2100&DATA=40364&EXEC=D&ID=%245201&IDK=2",
+      "sourceKind": "government",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-1840-01",
+      "title": "KCWO Brass－銅管的魅力",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心表演廳",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "15:00–16:50",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "15:00–16:50",
+          "endsAt": "2026-12-26T16:50:00+08:00"
+        }
+      ],
+      "description": "銅管場結束時間按館方約110分鐘推算。",
+      "categories": [
+        "表演"
+      ],
+      "price": "NT$600／800／1,000／1,500",
+      "source": "https://www.opentix.life/event/2102682494419701761",
+      "sourceKind": "ticketing",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
     }
   ],
   "coverage": {

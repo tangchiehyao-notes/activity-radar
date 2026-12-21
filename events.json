@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T04:45:00+08:00",
+  "generatedAt": "2026-12-22T06:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -22285,6 +22285,72 @@
       "lat": null,
       "lng": null,
       "description": "12/25、12/31 休館，展出圖書可外借。"
+    },
+    {
+      "id": "work-20261222-hele-carols",
+      "title": "河樂廣場平安夜報佳音",
+      "city": "台南市",
+      "venue": "河樂廣場",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "time": "19:00–21:00",
+      "categories": [
+        "表演",
+        "地方節慶"
+      ],
+      "source": "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8852595",
+      "sourceKind": "government",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "price": "費用未確認",
+      "lat": null,
+      "lng": null,
+      "description": "臺南聖誕燈節的平安夜報佳音活動。"
+    },
+    {
+      "id": "work-20261222-xinying-christmas",
+      "title": "新營聖誕園遊會暨甜蜜市集及報佳音",
+      "city": "台南市",
+      "venue": "新營文化中心",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "time": "園遊會 14:00–17:00，市集 14:00–20:00，晚會 17:30–20:00",
+      "categories": [
+        "市集",
+        "親子",
+        "表演"
+      ],
+      "source": "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8852595",
+      "sourceKind": "government",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "price": "費用未確認",
+      "lat": null,
+      "lng": null,
+      "description": "同日分三個時段，詳見各項活動時間。"
+    },
+    {
+      "id": "work-20261222-shueijiaoshe-market",
+      "title": "水交社森誕小村",
+      "city": "台南市",
+      "venue": "水交社文化園區",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "time": "每日營業時段待確認",
+      "categories": [
+        "市集"
+      ],
+      "source": "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8852595",
+      "sourceKind": "government",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "price": "費用未確認",
+      "lat": null,
+      "lng": null,
+      "description": "臺南市觀旅局公告連假活動日期。"
     }
   ],
   "coverage": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T12:45:00+08:00",
+  "generatedAt": "2026-12-21T13:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -21203,6 +21203,33 @@
       ],
       "price": "NT$600／800／1,000",
       "source": "https://aiap.npac-weiwuying.org/programs/6abc748586975700088beec6?lang=zh",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-0940-01",
+      "title": "樂趣音樂盒II－夢幻的魔法時刻",
+      "city": "苗栗縣",
+      "venue": "苗北藝文中心實驗劇場",
+      "address": "苗栗縣竹南鎮公園路206號B1",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "14:30",
+      "sessions": [
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "14:30"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "NT$100",
+      "source": "https://www.opentix.life/event/2102320948069896193",
       "official": true,
       "status": "scheduled",
       "priority": 0,

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T06:45:00+08:00",
+  "generatedAt": "2026-12-21T07:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -20913,6 +20913,28 @@
       "priority": 0,
       "lat": null,
       "lng": null
+    },
+    {
+      "id": "hualien-christmas-open-table-20261223",
+      "title": "2026花蓮幸福聖誕城｜愛的辦桌系列活動",
+      "city": "花蓮縣",
+      "venue": "花蓮縣政府前石雕公園",
+      "start": "2026-12-23",
+      "end": "2026-12-27",
+      "time": "各節目時段請以縣府公告為準",
+      "categories": [
+        "地方節慶",
+        "市集"
+      ],
+      "source": "https://www.hl.gov.tw/News_Content.aspx?n=32725&s=235638",
+      "description": "此筆只列縣府前石雕公園 12/23–27 系列活動，含聖誕市集、沉浸式戲劇及上菜秀。各活動時間及參加條件依縣府公告。",
+      "official": true,
+      "sourceKind": "government",
+      "priority": 0,
+      "status": "scheduled",
+      "lat": null,
+      "lng": null,
+      "price": "費用依主辦公告"
     }
   ],
   "coverage": {

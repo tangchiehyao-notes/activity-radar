@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T13:45:00+08:00",
+  "generatedAt": "2026-12-21T14:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -21231,6 +21231,59 @@
       "price": "NT$100",
       "source": "https://www.opentix.life/event/2102320948069896193",
       "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-1410-01",
+      "title": "「墨映忘年」雙人展",
+      "city": "高雄市",
+      "venue": "岡山文化中心",
+      "start": "2026-12-16",
+      "end": "2026-12-27",
+      "time": "逐日開放時間見場次表",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "10:30–17:30",
+          "endsAt": "2026-12-22T17:30:00+08:00"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "10:30–17:30",
+          "endsAt": "2026-12-23T17:30:00+08:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "10:30–17:30",
+          "endsAt": "2026-12-24T17:30:00+08:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "10:30–20:00",
+          "endsAt": "2026-12-26T20:00:00+08:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "10:30–17:30",
+          "endsAt": "2026-12-27T17:30:00+08:00"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "description": "只列查核日以後的一般開館日，12/25 假日時段待公告。",
+      "price": "費用未確認",
+      "source": "https://gangshan-center.kcg.gov.tw/home02.aspx?AP=%241001_HISTORY-0&DATA=3922&EXEC=D&ID=%241001&IDK=2",
+      "official": true,
+      "sourceKind": "government",
       "status": "scheduled",
       "priority": 0,
       "lat": null,

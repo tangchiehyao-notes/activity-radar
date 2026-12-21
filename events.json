@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T09:45:00+08:00",
+  "generatedAt": "2026-12-21T10:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -21010,6 +21010,115 @@
       "price": "NT$300／500／1,000",
       "source": "https://www.npac-weiwuying.org/programs/6ab0f8718697570008854426?lang=zh",
       "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-1010-03",
+      "title": "燕尾蝶 4K全新修復版",
+      "city": "高雄市",
+      "venue": "高雄市電影館三樓",
+      "start": "2026-12-22",
+      "end": "2026-12-27",
+      "time": "各場開演時間見場次表",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "14:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "14:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "一般票 NT$260；其他票種依官方票務",
+      "source": "https://kfa.kcg.gov.tw/tw/movies-content/ADeF3624f778",
+      "description": "僅列 12/21 查核當日之後的放映。",
+      "official": true,
+      "sourceKind": "government",
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-1010-04",
+      "title": "34街的奇蹟",
+      "city": "高雄市",
+      "venue": "高雄市電影館三樓",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "time": "各場開演時間見場次表",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "19:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "一般票 NT$260；其他票種依官方票務",
+      "source": "https://kfa.kcg.gov.tw/tw/movies-content/091b103a3dA1",
+      "description": "僅列 12/21 查核當日之後的放映。",
+      "official": true,
+      "sourceKind": "government",
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-1040-04",
+      "title": "南國再見，南國",
+      "city": "高雄市",
+      "venue": "高雄市電影館三樓",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
+      "time": "各場開演時間見場次表",
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "19:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "14:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "16:30"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "19:10"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "19:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "一般票 NT$260；其他票種依官方票務",
+      "source": "https://kfa.kcg.gov.tw/tw/movies-content/427056b31C45",
+      "description": "僅列 12/21 查核當日之後的放映。",
+      "official": true,
+      "sourceKind": "government",
       "status": "scheduled",
       "priority": 0,
       "lat": null,

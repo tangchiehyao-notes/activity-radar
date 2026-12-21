@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T10:45:00+08:00",
+  "generatedAt": "2026-12-21T11:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -21116,6 +21116,39 @@
       ],
       "price": "一般票 NT$260；其他票種依官方票務",
       "source": "https://kfa.kcg.gov.tw/tw/movies-content/427056b31C45",
+      "description": "僅列 12/21 查核當日之後的放映。",
+      "official": true,
+      "sourceKind": "government",
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-1110-01",
+      "title": "就是柳柳的他",
+      "city": "高雄市",
+      "venue": "高雄市電影館三樓",
+      "start": "2026-12-22",
+      "end": "2026-12-29",
+      "time": "各場開演時間見場次表",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "19:10"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "14:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "一般票 NT$260；其他票種依官方票務",
+      "source": "https://kfa.kcg.gov.tw/tw/movies-content/D3F6005C54d6",
       "description": "僅列 12/21 查核當日之後的放映。",
       "official": true,
       "sourceKind": "government",

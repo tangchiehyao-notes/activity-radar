@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T07:45:00+08:00",
+  "generatedAt": "2026-12-21T09:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -20935,6 +20935,85 @@
       "lat": null,
       "lng": null,
       "price": "費用依主辦公告"
+    },
+    {
+      "id": "hunt-20261221-0840-01",
+      "title": "音緣－吳大江作品音樂會",
+      "city": "台北市",
+      "venue": "臺北市中山堂中正廳",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "19:30",
+      "sessions": [
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "19:30"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "NT$300／500／800／1,000",
+      "source": "https://www.opentix.life/event/2077603220684337153",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-0910-01",
+      "title": "樂脈光流",
+      "city": "高雄市",
+      "venue": "衛武營音樂廳",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "14:30",
+      "sessions": [
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "14:30"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "NT$300／500／700／900／1,200",
+      "source": "https://www.opentix.life/event/2087486919881486337",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261221-0840-06",
+      "title": "2026許志瑜鋼琴獨奏會",
+      "city": "高雄市",
+      "venue": "衛武營表演廳",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "time": "19:30–約21:05",
+      "sessions": [
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "time": "19:30–約21:05",
+          "endsAt": "2026-12-28T21:05:00+08:00"
+        }
+      ],
+      "categories": [
+        "表演"
+      ],
+      "price": "NT$300／500／1,000",
+      "source": "https://www.npac-weiwuying.org/programs/6ab0f8718697570008854426?lang=zh",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "lat": null,
+      "lng": null
     }
   ],
   "coverage": {

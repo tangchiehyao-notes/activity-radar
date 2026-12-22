@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T11:45:00+08:00",
+  "generatedAt": "2026-12-22T12:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -22986,6 +22986,130 @@
       "categories": [
         "展覽"
       ],
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1240-01",
+      "title": "中和大同圖書閱覽室：發現拼布新樂趣",
+      "city": "新北市",
+      "venue": "中和大同圖書閱覽室（圓通路121巷5號）",
+      "source": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=ed0e04eba1104e0cab682615cdacc58e",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "依館方開館時間",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "依館方開館時間"
+        }
+      ],
+      "price": "免費",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "categories": [
+        "展覽"
+      ],
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1240-02",
+      "title": "永和保生分館：發現拼布新樂趣",
+      "city": "新北市",
+      "venue": "永和保生分館（新生路218號5樓）",
+      "source": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=5aba35ab84d341bfa67c4d6c9c208aaa",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "依館方開館時間",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "依館方開館時間"
+        }
+      ],
+      "price": "免費",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "categories": [
+        "展覽"
+      ],
+      "priority": 0,
       "lat": null,
       "lng": null
     }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T07:45:00+08:00",
+  "generatedAt": "2026-12-22T08:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -22351,6 +22351,206 @@
       "lat": null,
       "lng": null,
       "description": "臺南市觀旅局公告連假活動日期。"
+    },
+    {
+      "id": "hunt-20261222-0840-01",
+      "title": "銀河谷音劇團《屁屁偵探》南方島嶼的神秘遺跡",
+      "city": "彰化縣",
+      "venue": "員林演藝廳表演廳",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "time": "14:30–16:00",
+      "categories": [
+        "表演",
+        "親子"
+      ],
+      "source": "https://www.bocach.gov.tw/News_Content.aspx?n=1241&s=54738",
+      "price": "NT$500–1,800",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "14:30–16:00"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-0840-02",
+      "title": "廣慈分館主題書展：走進聖誕的奇幻書國",
+      "city": "台北市",
+      "venue": "臺北市立圖書館廣慈分館4樓（信義區福德街86號）",
+      "start": "2026-10-02",
+      "end": "2026-12-31",
+      "time": "依館方開館時間",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "source": "https://tpml.gov.taipei/News_Content.aspx?n=3951678DEC0A8461&s=B1766EFFAC72F8FD&sms=9D72E82EC16F3E64",
+      "price": "免報名，可自由借閱",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-0840-03",
+      "title": "拉阿魯哇族：再回到那日昇之地",
+      "city": "屏東縣",
+      "venue": "臺灣原住民族文化園區歌舞館",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "time": "逐日場次見場次表",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://www.tacp.gov.tw/performance/dance-programs",
+      "price": "園區票價依官方公告",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "10:30"
+        },
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "14:30"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "10:30"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "14:30"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "10:30"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "14:30"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "10:30"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "14:30"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "10:30"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "10:30"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-0840-04",
+      "title": "高雄市電影館《見晴世代》內惟場",
+      "city": "高雄市",
+      "venue": "內惟藝術中心",
+      "start": "2026-12-25",
+      "end": "2026-12-30",
+      "time": "逐日場次見場次表",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://ticket.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1IVCH2S",
+      "price": "全票 NT$260",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "17:40",
+          "venue": "Reel one 1廳"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "11:30",
+          "venue": "Reel two 2廳"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "20:00",
+          "venue": "Reel two 2廳"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "17:00",
+          "venue": "Reel one 1廳"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "17:30",
+          "venue": "Reel two 2廳"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-0840-04-film-archive",
+      "title": "高雄市電影館《見晴世代》電影館場",
+      "city": "高雄市",
+      "venue": "高雄市電影館3樓",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time": "19:00",
+      "categories": [
+        "表演"
+      ],
+      "source": "https://ticket.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1IVCH2S",
+      "price": "全票 NT$260",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "19:00"
+        }
+      ],
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "sourceKind": "host",
+      "lat": null,
+      "lng": null
     }
   ],
   "sourceFreshness": {

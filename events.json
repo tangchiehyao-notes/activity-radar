@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T10:45:00+08:00",
+  "generatedAt": "2026-12-22T11:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -22801,6 +22801,191 @@
       "status": "scheduled",
       "sourceKind": "host",
       "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1110-01",
+      "title": "線西圖書館繪本說故事暨DIY",
+      "city": "彰化縣",
+      "venue": "線西鄉立圖書館1樓兒童閱覽室",
+      "source": "https://www.chcg.gov.tw/TSO/xianxi/04bulletin/bulletin02_con.aspx?bull_id=442340",
+      "time": "09:30–11:00",
+      "price": "費用未確認",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "description": "電話或現場報名，30人額滿截止。",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categories": [
+        "親子"
+      ],
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1110-02",
+      "title": "臺中李科永紀念圖書分館：繪本世界任意門",
+      "city": "台中市",
+      "venue": "李科永紀念圖書分館",
+      "source": "https://www.library.taichung.gov.tw/active/details?Parser=9%2C3%2C39%2C27%2C%2C%2C27495",
+      "time": "10:30–11:10",
+      "price": "不售票",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categories": [
+        "親子"
+      ],
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1110-03",
+      "title": "江子翠彩虹故事屋：和耶誕老人一起跳舞、魔法抱抱",
+      "city": "新北市",
+      "venue": "板橋江子翠分館2樓兒童閱覽區（莊敬路62號）",
+      "source": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=7a982021d3b8404eb9a2ee988e3e4b19",
+      "time": "14:00 起",
+      "price": "自由入場",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categories": [
+        "親子"
+      ],
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1140-01",
+      "title": "林口李科永紀念圖書館書展：你今天是什麼顏色？",
+      "city": "新北市",
+      "venue": "林口李科永紀念圖書館2樓展示區（公園路192號）",
+      "source": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=968d653fe661433cbf5535f5deb0bde9",
+      "time": "依館方開館時間",
+      "price": "不售票",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "08:30–21:00"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "08:30–21:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "08:30–21:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "08:30–21:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "08:30–17:00"
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "time": "08:30–17:00"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "08:30–21:00"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "08:30–21:00"
+        }
+      ],
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categories": [
+        "展覽"
+      ],
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1140-02",
+      "title": "鶯歌二甲閱覽室主題書展：閱向世界",
+      "city": "新北市",
+      "venue": "鶯歌二甲圖書閱覽室（二甲路288號2樓）",
+      "source": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=ca8232da7ddc4814b6fd110c91f3e777",
+      "time": "依館方開館時間",
+      "price": "不售票",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "依館方開館時間"
+        }
+      ],
+      "official": true,
+      "sourceKind": "host",
+      "status": "scheduled",
+      "priority": 0,
+      "categories": [
+        "展覽"
+      ],
       "lat": null,
       "lng": null
     }

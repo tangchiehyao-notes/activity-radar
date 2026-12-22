@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T09:45:00+08:00",
+  "generatedAt": "2026-12-22T10:45:00+08:00",
   "events": [
     {
       "id": "market-banqiao-flowers-20261212",
@@ -22696,6 +22696,113 @@
           "time": "10:30–18:30"
         }
       ]
+    },
+    {
+      "id": "hunt-20261222-1040-01",
+      "title": "精武圖書館小太陽故事屋《100個耶誕老公公》",
+      "city": "台中市",
+      "venue": "精武圖書館1樓兒童閱讀區",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "10:00–11:00",
+      "source": "https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=160652",
+      "price": "不售票",
+      "categories": [
+        "親子"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1040-02",
+      "title": "新社分館故事棒棒糖客語說故事",
+      "city": "台中市",
+      "venue": "新社分館1樓兒童閱覽區",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "15:00–16:00",
+      "source": "https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=160655",
+      "price": "不售票",
+      "categories": [
+        "親子"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1040-03",
+      "title": "閱讀好食光《一個不能沒有禮物的日子》",
+      "city": "桃園市",
+      "venue": "桃園文學館閱食小屋（忠孝街11號）",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "10:30–11:30",
+      "source": "https://tylm.tycg.gov.tw/tylm/wSite/ct?ctNode=38190&detail=2c94830da1a08a8301a262f0b501006b&mp=1&xItem=CAL_2c94830da1a08a8301a262f0b501006b",
+      "price": "費用未確認",
+      "categories": [
+        "親子"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "priority": 0,
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "hunt-20261222-1010-03",
+      "title": "新店龜山圖書閱覽室：聖誕佳節",
+      "city": "新北市",
+      "venue": "新店龜山圖書閱覽室（新烏路三段136號）",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "time": "依館方開館時間",
+      "source": "https://www.library.ntpc.gov.tw/singlehtml/ActvInfo?cntId=b90ca61415c441f48b7f5b953aa06cbd",
+      "price": "免費",
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "依館方開館時間"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "依館方開館時間"
+        }
+      ],
+      "categories": [
+        "展覽"
+      ],
+      "official": true,
+      "status": "scheduled",
+      "sourceKind": "host",
+      "priority": 0,
+      "lat": null,
+      "lng": null
     }
   ],
   "sourceFreshness": {

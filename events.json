@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T02:45:00+08:00",
+  "generatedAt": "2026-12-27T08:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -19198,7 +19198,7 @@
         "歌手演出",
         "地方節慶"
       ],
-      "source": "https://supertaste.tvbs.com.tw/travel/362846",
+      "source": "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6294",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
@@ -19209,10 +19209,10 @@
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "government",
       "priority": 0,
-      "verifiedAt": "2026-12-12T13:05:00+08:00",
+      "verifiedAt": "2026-12-27T07:45:00+08:00",
       "categoryVerified": true,
       "time": "17:30至翌日01:00",
       "description": "告五人、蔡健雅、徐佳瑩、彭佳慧、韋禮安Full Band演出，免費自由入場。（Muse 13:00 獵集核實）",
@@ -19364,7 +19364,7 @@
         "市集",
         "美食"
       ],
-      "source": "https://www.businessweekly.com.tw/style/blog/3023712",
+      "source": "https://travel.tycg.gov.tw/zh-tw/event/calendardetail/6685",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
@@ -19375,10 +19375,10 @@
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "government",
       "priority": 0,
-      "verifiedAt": "2026-12-12T13:35:00+08:00",
+      "verifiedAt": "2026-12-27T07:45:00+08:00",
       "categoryVerified": true,
       "time": "19:00起，00:00跨年煙火",
       "description": "蕭煌奇、蘇慧倫、玖壹壹、八三夭、楊乃文等11組卡司，60+攤美食市集，機捷41小時不收班。免費入場。（Muse 13:30 獵集核實）",
@@ -57367,6 +57367,31 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-26T19:40:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-0810-02",
+      "title": "花花好日市集（中原文創園區13倉，2027/3/6–3/7）",
+      "city": "桃園市",
+      "venue": "中原文創園區 13倉",
+      "address": "桃園市中壢區忠仁路33號",
+      "lat": 24.96259171,
+      "lng": 121.24232372,
+      "start": "2027-03-06",
+      "end": "2027-03-07",
+      "time": "12:00–18:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://circle-market.com/markets/central-plains-flower-market-2027",
+      "description": "主辦圈圈市集官網原文（來源標準第1腿）：花花好日市集2027/3/6–3/7每日12:00–18:00於中原文創園區13倉（桃園市中壢區忠仁路33號），為園區2027上半年主題市集。入場費未確認，座標依既有中原文創園區場館精確匹配。異動以主辦公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T08:10:00+08:00"
     }
   ],
   "sourceFreshness": {

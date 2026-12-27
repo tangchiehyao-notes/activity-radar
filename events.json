@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T16:45:00+08:00",
+  "generatedAt": "2026-12-27T17:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -24040,7 +24040,7 @@
       "start": "2026-12-19",
       "end": "2027-02-14",
       "time": "18:00–22:00（依開展日期）",
-      "description": "第八屆龍崎光節於虎形山公園舉行。週四至週日開展，21:00 最後入場。除夕休展，初一至初五開展。",
+      "description": "晚間開展日 20:30 停止售票，21:00 最後驗票入場，22:00 熄燈。文衡殿往會場末班 20:40，回文衡殿末班 22:00。單日票與免票資格依 OPENTIX 公告，除夕休展。",
       "price": "單日票與免票資格依 OPENTIX 公告",
       "official": true,
       "sourceKind": "official",
@@ -58446,7 +58446,7 @@
       "start": "2027-02-14",
       "end": "2027-02-14",
       "time": "18:00 開演",
-      "price": "依拓元售票公告",
+      "price": "一般票 NT$3,988–7,988；另計售票系統費，結帳顯示總額。",
       "source": "https://tixcraft.com/activity/detail/27_katseye",
       "description": "桃園會展中心。場次、售票與異動依來源公告。",
       "categories": [
@@ -58478,7 +58478,7 @@
       "start": "2027-02-20",
       "end": "2027-02-20",
       "time": "19:00 開演",
-      "price": "依拓元售票公告",
+      "price": "一般票 NT$2,880–5,880；另計售票系統費，結帳顯示總額。",
       "source": "https://tixcraft.com/activity/detail/27_nexz",
       "description": "Zepp New Taipei。場次、售票與異動依來源公告。",
       "categories": [
@@ -58547,7 +58547,7 @@
       "start": "2027-03-05",
       "end": "2027-03-05",
       "time": "20:00 開演（19:00 入場）",
-      "price": "依 KKTIX 售票公告",
+      "price": "KKTIX 預售 1 樓站席 NT$1,800、2 樓坐席 NT$2,200、愛心票 NT$1,100。",
       "source": "https://romanticoffice.kktix.cc/events/wednesdaycampanella2027",
       "description": "Zepp New Taipei。場次、售票與異動依來源公告。",
       "categories": [
@@ -58598,6 +58598,619 @@
           "start": "2027-03-07",
           "end": "2027-03-07",
           "time": "各組起跑時間依大會公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1710-01",
+      "title": "HYUKOH [33] TOUR in Taipei（台北流行音樂中心，2027/2/20–2/21）",
+      "city": "台北市",
+      "venue": "台北流行音樂中心表演廳",
+      "address": "台北市南港區市民大道八段99號",
+      "lat": 25.0498,
+      "lng": 121.6011,
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "time": "2/20 19:00、2/21 17:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "NT$1,800–4,800",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://sunsetmusic.kktix.cc/events/620883ae",
+      "description": "依 KKTIX 公告入場。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "19:00（18:00 入場）"
+        },
+        {
+          "start": "2027-02-21",
+          "end": "2027-02-21",
+          "time": "17:00（16:00 入場）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1710-02",
+      "title": "2027真武山翡翠水庫超級馬拉松（真武山受玄宮，2027/2/10）",
+      "city": "新北市",
+      "venue": "真武山受玄宮",
+      "address": "新北市新店區廣興路156號",
+      "lat": 24.909123,
+      "lng": 121.536664,
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "time": "各組依大會競賽規程",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依報名簡章",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.focusline.com.tw/270210JS",
+      "description": "真武山受玄宮出發，報名與名額依大會頁。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-10",
+          "end": "2027-02-10",
+          "time": "各組依大會競賽規程"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1710-03",
+      "title": "2027臺南保生盃全國馬拉松（歸仁區大武路一段，2027/2/14）",
+      "city": "台南市",
+      "venue": "歸仁區大武路一段",
+      "address": "台南市歸仁區大武路一段",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "time": "活動 05:30–13:30，各組 06:00 起依序出發",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依報名簡章",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://irunner.biji.co/BaoSheng2027?page=5563",
+      "description": "全馬 06:00、半馬 06:10、9.5K 06:20、5K 06:30、3K 06:40。簡章原報名至 12/31 23:59，名額依大會。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-14",
+          "time": "活動 05:30–13:30，各組 06:00 起依序出發"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1710-04",
+      "title": "2027高美濕地馬拉松（清水北淤沙區海堤，2027/3/14）",
+      "city": "台中市",
+      "venue": "清水區北淤沙區海堤（臺中區漁會第二停車場旁）",
+      "address": "台中市清水區北淤沙區海堤",
+      "lat": null,
+      "lng": null,
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "time": "各組依大會競賽規程",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依報名簡章",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://lohasnet.tw/Taichung_Harbor2027/",
+      "description": "報名頁顯示截止。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-14",
+          "end": "2027-03-14",
+          "time": "各組依大會競賽規程"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1710-05",
+      "title": "2027集集濁水溪半程國際馬拉松（集集火車站，2027/3/21）",
+      "city": "南投縣",
+      "venue": "集集火車站",
+      "address": "南投縣集集鎮民生路75號",
+      "lat": 23.826451,
+      "lng": 120.78489,
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "time": "各組依大會競賽規程",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依報名簡章",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://irunner.biji.co/JijiTownship2027?page=5749",
+      "description": "大會交通資訊列集集火車站，報名時限列 1/15 23:59，名額依報名頁。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-21",
+          "end": "2027-03-21",
+          "time": "各組依大會競賽規程"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1710-06",
+      "title": "2027神岡馬－神豐國際同濟會全國公益馬拉松（神岡國小，2027/3/28）",
+      "city": "台中市",
+      "venue": "神岡區神岡國小",
+      "address": "台中市神岡區神岡國小",
+      "lat": null,
+      "lng": null,
+      "start": "2027-03-28",
+      "end": "2027-03-28",
+      "time": "各組 06:00–06:30 依序起跑",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依報名簡章",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://lohasnet.tw/Shengang-marathon2027/",
+      "description": "全馬 06:00、半馬 06:10、10.5K 06:20、4.5K 06:30。報名頁顯示截止。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-28",
+          "end": "2027-03-28",
+          "time": "各組 06:00–06:30 依序起跑"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1710-07",
+      "title": "2027杏輝宜蘭馬拉松（宜蘭運動公園，2027/4/10）",
+      "city": "宜蘭縣",
+      "venue": "宜蘭運動公園",
+      "address": "宜蘭縣宜蘭市中山路一段755號",
+      "lat": 24.740111,
+      "lng": 121.755197,
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "time": "各組依大會競賽規程",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依報名簡章",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://travel.yilan.gov.tw/zh-tw/event/371/",
+      "description": "由宜蘭運動公園出發，42K、21K、11K、5K。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-04-10",
+          "end": "2027-04-10",
+          "time": "各組依大會競賽規程"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-02",
+      "title": "《老男孩》音樂劇（臺中國家歌劇院中劇院，2027/1/9–1/10）",
+      "city": "台中市",
+      "venue": "臺中國家歌劇院中劇院",
+      "address": "台中市西屯區惠來路二段101號",
+      "lat": 24.16264346,
+      "lng": 120.64045565,
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "1/9 14:30、19:30，1/10 14:30",
+      "categories": [
+        "表演",
+        "音樂劇"
+      ],
+      "categoryVerified": true,
+      "price": "依 OPENTIX 公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.opentix.life/event/1881618375330443264",
+      "description": "臺中國家歌劇院中劇院三場。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "14:30"
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:30"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "14:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-03",
+      "title": "台灣獨奏家交響樂團2027新年音樂會（國家音樂廳，2027/1/4）",
+      "city": "台北市",
+      "venue": "國家音樂廳",
+      "address": "台北市中正區中山南路21-1號",
+      "lat": 25.03468,
+      "lng": 121.52163,
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "time": "19:30 開演",
+      "categories": [
+        "表演",
+        "音樂"
+      ],
+      "categoryVerified": true,
+      "price": "依 OPENTIX 公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.opentix.life/event/2101892767593082880",
+      "description": "臺北場於國家音樂廳演出。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-04",
+          "end": "2027-01-04",
+          "time": "19:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-04",
+      "title": "台灣獨奏家交響樂團2027新年音樂會（臺中國家歌劇院大劇院，2027/1/10）",
+      "city": "台中市",
+      "venue": "臺中國家歌劇院大劇院",
+      "address": "台中市西屯區惠來路二段101號",
+      "lat": 24.16264346,
+      "lng": 120.64045565,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "14:30 開演",
+      "categories": [
+        "表演",
+        "音樂"
+      ],
+      "categoryVerified": true,
+      "price": "依 OPENTIX 公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.opentix.life/event/2101892767593082880",
+      "description": "臺中場於臺中國家歌劇院大劇院演出。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "14:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-05",
+      "title": "2027年第35屆台北國際書展（台北世貿一館，2027/2/16–2/21）",
+      "city": "台北市",
+      "venue": "台北世貿一館",
+      "address": "台北市信義區信義路五段5號",
+      "lat": 25.03333,
+      "lng": 121.56245,
+      "start": "2027-02-16",
+      "end": "2027-02-21",
+      "time": "2/16–18 至18:00、2/19–20 至22:00、2/21 至20:00",
+      "categories": [
+        "展覽",
+        "書展"
+      ],
+      "categoryVerified": true,
+      "price": "依書展主辦公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.tibe.org.tw/en/info/9",
+      "description": "各日 10:00 開放，地點為台北世貿一館。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-16",
+          "end": "2027-02-16",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-02-17",
+          "end": "2027-02-17",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-02-18",
+          "end": "2027-02-18",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-02-19",
+          "end": "2027-02-19",
+          "time": "10:00–22:00"
+        },
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "10:00–22:00"
+        },
+        {
+          "start": "2027-02-21",
+          "end": "2027-02-21",
+          "time": "10:00–20:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-06",
+      "title": "CWT-75台灣同人誌販售會台北場（臺大綜合體育館，2027/2/13–2/14）",
+      "city": "台北市",
+      "venue": "國立臺灣大學綜合體育館",
+      "address": "台北市大安區羅斯福路四段1號",
+      "lat": 25.02139,
+      "lng": 121.535,
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "time": "依 CWT 官方公告",
+      "categories": [
+        "展覽",
+        "動漫"
+      ],
+      "categoryVerified": true,
+      "price": "依 CWT 官方公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.comicworld.com.tw/Act1/174",
+      "description": "CWT-75 台北場於 2/13–14 舉行。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-14",
+          "time": "依 CWT 官方公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-07",
+      "title": "2027第11屆台北寵物用品保健品展＆台北國際喵節（南港展覽館1館，2027/2/19–2/22）",
+      "city": "台北市",
+      "venue": "台北南港展覽館1館",
+      "address": "台北市南港區經貿二路1號",
+      "lat": 25.056613,
+      "lng": 121.618161,
+      "start": "2027-02-19",
+      "end": "2027-02-22",
+      "time": "10:00–18:00",
+      "categories": [
+        "展覽",
+        "寵物"
+      ],
+      "categoryVerified": true,
+      "price": "依主辦入場公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://catexpo.kje-event.com.tw/",
+      "description": "第11屆台北寵物用品保健品展與台北國際喵節。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-19",
+          "end": "2027-02-22",
+          "time": "10:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-08",
+      "title": "第40屆台北國際婦幼用品展春季／台北兒童博覽會（南港展覽館1館，2027/2/19–2/22）",
+      "city": "台北市",
+      "venue": "台北南港展覽館1館",
+      "address": "台北市南港區經貿二路1號",
+      "lat": 25.056613,
+      "lng": 121.618161,
+      "start": "2027-02-19",
+      "end": "2027-02-22",
+      "time": "10:00–18:00",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "依主辦入場公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://mommybaby-tpe.kje-event.com.tw/about/",
+      "description": "台北婦幼用品展，主辦頁列南港展覽館一館。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-19",
+          "end": "2027-02-22",
+          "time": "10:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-09",
+      "title": "《戀戀40－陳明章現場作品四十年》新年音樂會（衛武營音樂廳，2027/1/1）",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心 音樂廳",
+      "address": "高雄市鳳山區三多一路1號",
+      "lat": 22.621111,
+      "lng": 120.339444,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "14:30 開演",
+      "categories": [
+        "表演",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依衛武營公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://npac-weiwuying.org/programs/69ddaff6a8a5b20008a9c53f?lang=zh",
+      "description": "陳明章作品四十年新年音樂會。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "14:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-10",
+      "title": "2027維也納愛樂新年音樂會全球衛星直播（衛武營戶外劇場，2027/1/1）",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心戶外劇場",
+      "address": "高雄市鳳山區三多一路1號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "16:00 暖場，18:00 衛星直播",
+      "categories": [
+        "表演",
+        "音樂"
+      ],
+      "categoryVerified": true,
+      "price": "依衛武營公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.npac-weiwuying.org/programs/69ddb412a8a5b20008a9c5fc",
+      "description": "在衛武營戶外劇場現場觀看全球衛星直播。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "16:00 暖場，18:00 衛星直播"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1740-11",
+      "title": "開拓動漫祭FF48（花博爭艷館，2027/2/19–2/21）",
+      "city": "台北市",
+      "venue": "花博爭艷館",
+      "address": "台北市中山區玉門街1號",
+      "lat": 25.07035,
+      "lng": 121.52049,
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "time": "2/19–20 10:30–17:00、2/21 10:30–16:30",
+      "categories": [
+        "展覽",
+        "動漫"
+      ],
+      "categoryVerified": true,
+      "price": "依開拓動漫公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.ffm.com.tw/?q=ff/169840",
+      "description": "開拓動漫祭 FF48 於花博爭艷館舉行。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T17:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-19",
+          "end": "2027-02-19",
+          "time": "10:30–17:00"
+        },
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "10:30–17:00"
+        },
+        {
+          "start": "2027-02-21",
+          "end": "2027-02-21",
+          "time": "10:30–16:30"
         }
       ]
     }

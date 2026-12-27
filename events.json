@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T10:45:00+08:00",
+  "generatedAt": "2026-12-27T11:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -57485,6 +57485,90 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-27T10:10:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-1110-01",
+      "title": "太平山迎2027年第一道曙光（2027/1/1凌晨3點提前開園）",
+      "city": "宜蘭縣",
+      "venue": "太平山國家森林遊樂區",
+      "address": "宜蘭縣大同鄉太平巷58之1號",
+      "lat": 24.497719,
+      "lng": 121.535019,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "03:00 提前開園，日出約 06:30–06:50",
+      "categories": [
+        "休閒",
+        "地方節慶",
+        "節慶",
+        "自然"
+      ],
+      "categoryVerified": true,
+      "price": "未確認（官方公告未載門票金額；入園贈2027紀念編號書籤）",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.forest.gov.tw/news/0079774",
+      "description": "元旦提早開園。日出時間為估計，觀賞視天候而定。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T11:10:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-1110-02",
+      "title": "2027桃園燈會（中壢A20興南站旁親溪公園，2/12–2/21）",
+      "city": "桃園市",
+      "venue": "桃園捷運A20興南站旁親溪公園",
+      "address": "桃園市中壢區（官方頁未載門牌；近機捷A20興南站）",
+      "lat": 24.978341,
+      "lng": 121.2154,
+      "start": "2027-02-12",
+      "end": "2027-02-21",
+      "time": "開放時段依市府公告",
+      "categories": [
+        "燈光秀",
+        "地方節慶",
+        "節慶",
+        "燈會"
+      ],
+      "categoryVerified": true,
+      "price": "未確認（官方頁未載入場方式）",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://travel.tycg.gov.tw/zh-tw/event/calendardetail/7159",
+      "description": "2/12–2/21 在中壢 A20 興南站旁親溪公園舉辦。每日舞台演出與移動展演時段以市府公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T11:10:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-1110-03",
+      "title": "2027台北燈節（西門町周邊，2/13–3/1）",
+      "city": "台北市",
+      "venue": "西門町周邊（第二場域待定）",
+      "address": "台北市萬華區西門町周邊（官方頁未載詳細地址）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-13",
+      "end": "2027-03-01",
+      "time": "亮燈時段待公告",
+      "categories": [
+        "燈光秀",
+        "地方節慶",
+        "節慶",
+        "燈會"
+      ],
+      "categoryVerified": true,
+      "price": "未確認（官方頁未載入場方式）",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.travel.taipei/zh-tw/event-calendar/details/68530",
+      "description": "2/13–3/1，西門町周邊。第二場域及亮燈時段待觀傳局補充。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T11:10:00+08:00"
     }
   ],
   "sourceFreshness": {

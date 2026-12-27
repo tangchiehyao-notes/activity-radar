@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T17:45:00+08:00",
+  "generatedAt": "2026-12-27T18:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -58446,7 +58446,7 @@
       "start": "2027-02-14",
       "end": "2027-02-14",
       "time": "18:00 開演",
-      "price": "一般票 NT$3,988–7,988；另計售票系統費，結帳顯示總額。",
+      "price": "一般票 NT$3,988–7,988，每張另收 NT$200 售票系統費。",
       "source": "https://tixcraft.com/activity/detail/27_katseye",
       "description": "桃園會展中心。場次、售票與異動依來源公告。",
       "categories": [
@@ -58749,7 +58749,7 @@
       "lng": 120.78489,
       "start": "2027-03-21",
       "end": "2027-03-21",
-      "time": "各組依大會競賽規程",
+      "time": "首組 07:00 起跑，其他組別依簡章",
       "categories": [
         "休閒",
         "運動"
@@ -58759,7 +58759,7 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://irunner.biji.co/JijiTownship2027?page=5749",
-      "description": "大會交通資訊列集集火車站，報名時限列 1/15 23:59，名額依報名頁。",
+      "description": "集集火車站。正式報名頁列 2027/1/15 23:59 截止；名額以大會系統為準。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -58768,7 +58768,7 @@
         {
           "start": "2027-03-21",
           "end": "2027-03-21",
-          "time": "各組依大會競賽規程"
+          "time": "首組 07:00 起跑，其他組別依簡章"
         }
       ]
     },
@@ -58815,7 +58815,7 @@
       "lng": 121.755197,
       "start": "2027-04-10",
       "end": "2027-04-10",
-      "time": "各組依大會競賽規程",
+      "time": "活動 05:00–11:30，各組依大會規程",
       "categories": [
         "休閒",
         "運動"
@@ -58825,7 +58825,7 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://travel.yilan.gov.tw/zh-tw/event/371/",
-      "description": "由宜蘭運動公園出發，42K、21K、11K、5K。",
+      "description": "由宜蘭運動公園出發。原報名截止日 2026/12/15 已過。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -58834,7 +58834,7 @@
         {
           "start": "2027-04-10",
           "end": "2027-04-10",
-          "time": "各組依大會競賽規程"
+          "time": "活動 05:00–11:30，各組依大會規程"
         }
       ]
     },
@@ -59090,7 +59090,7 @@
       "price": "依主辦入場公告",
       "sourceKind": "official",
       "official": true,
-      "source": "https://mommybaby-tpe.kje-event.com.tw/about/",
+      "source": "https://kje-event.com.tw/exhibition/ins.php?index_id=422",
       "description": "台北婦幼用品展，主辦頁列南港展覽館一館。",
       "poster": null,
       "priority": 0,
@@ -59211,6 +59211,344 @@
           "start": "2027-02-21",
           "end": "2027-02-21",
           "time": "10:30–16:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1810-01",
+      "title": "《流光藝境》沉浸式光影特展（松山文創園區1號倉庫，2027/1/30–4/18）",
+      "city": "台北市",
+      "venue": "松山文創園區1號倉庫",
+      "address": "台北市信義區光復南路133號",
+      "lat": 25.04483551,
+      "lng": 121.56007001,
+      "start": "2027-01-30",
+      "end": "2027-04-18",
+      "time": "10:00–21:00，4/18 至18:00",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "依 OPENTIX 票種公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.opentix.life/event/2112542232877936641",
+      "description": "除夕休館。末日 17:20 停止售票，18:00 閉館。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-02-04",
+          "time": "10:00–21:00"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-04-17",
+          "time": "10:00–21:00"
+        },
+        {
+          "start": "2027-04-18",
+          "end": "2027-04-18",
+          "time": "10:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1810-02",
+      "title": "THE ZODIAC｜十二生肖展（松山文創園區，2026/11/26–2027/1/31）",
+      "city": "台北市",
+      "venue": "松山文創園區",
+      "address": "台北市信義區光復南路133號",
+      "lat": 25.04483551,
+      "lng": 121.56007001,
+      "start": "2026-11-26",
+      "end": "2027-01-31",
+      "time": "10:00–19:00",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費參觀",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d",
+      "description": "松山文創園區場館公告，週末照常開放。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-11-26",
+          "end": "2027-01-31",
+          "time": "10:00–19:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1810-03",
+      "title": "ufotableWEBSHOP POP-UP展 2026（新光三越台北信義新天地A11 6F，至2027/1/24）",
+      "city": "台北市",
+      "venue": "新光三越台北信義新天地A11 6F信義劇場",
+      "address": "台北市信義區松壽路11號6樓",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-11",
+      "end": "2027-01-24",
+      "time": "依主辦及百貨營業公告",
+      "categories": [
+        "展覽",
+        "動漫"
+      ],
+      "categoryVerified": true,
+      "price": "依主辦公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://manyougravity.com/events/ufotable-webshop-popup-2026?lang=en",
+      "description": "新光三越台北信義新天地 A11 六樓。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-11",
+          "end": "2027-01-24",
+          "time": "依主辦及百貨營業公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1810-04",
+      "title": "文山劇場2027年《親子玩藝》活動系列（文山劇場，2027/1/9–3/20）",
+      "city": "台北市",
+      "venue": "文山劇場",
+      "address": "臺北市文山區景文街32號",
+      "lat": 24.992002,
+      "lng": 121.541158,
+      "start": "2027-01-09",
+      "end": "2027-03-20",
+      "time": "指定週六 10:00",
+      "categories": [
+        "親子",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "依 OPENTIX 活動公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.opentix.life/event/2120402465031839745",
+      "description": "文山劇場系列活動，參加資格、報名與各單元依票務頁。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "10:00"
+        },
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "10:00"
+        },
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "10:00"
+        },
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "10:00"
+        },
+        {
+          "start": "2027-03-06",
+          "end": "2027-03-06",
+          "time": "10:00"
+        },
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-20",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1810-05",
+      "title": "NCT 10TH ANNIVERSARY《NCT 2026》EXHIBITION : NEO DIMENSION IN TAIPEI（松山文創園區4號倉庫，2027/1/9–2/4）",
+      "city": "台北市",
+      "venue": "松山文創園區4號倉庫",
+      "address": "台北市信義區光復南路133號",
+      "lat": 25.04483551,
+      "lng": 121.56007001,
+      "start": "2027-01-09",
+      "end": "2027-02-04",
+      "time": "時段預約，1/9 14:00 開展",
+      "categories": [
+        "展覽",
+        "音樂"
+      ],
+      "categoryVerified": true,
+      "price": "一般票 NT$700，愛心票 NT$350",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.klook.com/zh-TW/activity/251815-251750/",
+      "description": "松山文創園區四號倉庫。販售與可預約時段依官方票頁。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-02-04",
+          "time": "時段預約，1/9 14:00 開展"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1810-06",
+      "title": "《莊子兵法》沉浸式VR劇場（松山文創園區東向製菸工廠2F藝境空間，2026/12/24–2027/2/21）",
+      "city": "台北市",
+      "venue": "松山文創園區東向製菸工廠2F藝境空間",
+      "address": "台北市信義區光復南路133號",
+      "lat": 25.04483551,
+      "lng": 121.56007001,
+      "start": "2026-12-24",
+      "end": "2027-02-21",
+      "time": "10:00–18:00，實際場次依預約",
+      "categories": [
+        "表演",
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "依票務頁",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.songshanculturalpark.org/exhibition/activity/fba46c64-a460-41fe-bcec-c0910c62708d",
+      "description": "場館公告除夕公休，其他開場日及時段以售票頁為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2027-02-04",
+          "time": "10:00–18:00，實際場次依預約"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-21",
+          "time": "10:00–18:00，實際場次依預約"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1840-01",
+      "title": "2027 VERIVERY CONCERT “GIVE ME FIVE, KEEP THAT VIBE” TAIPEI（三創CLAPPER STUDIO，2027/1/10）",
+      "city": "台北市",
+      "venue": "三創生活園區 CLAPPER STUDIO",
+      "address": "臺北市中正區市民大道三段2號5樓",
+      "lat": 25.04544992,
+      "lng": 121.53148241,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "18:00 開演",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依 Ticket Plus 公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://ticketplus.com.tw/activity/e924f0f8702df064e6ec49cac4b07079",
+      "description": "VERIVERY 台北場於三創生活園區 CLAPPER STUDIO 舉行。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "18:00 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1840-02",
+      "title": "葛瑞蓋斯 Gareth Gates 25週年演唱會臺北站（Zepp New Taipei，2027/1/24）",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "address": "新北市新莊區新北大道四段3號8樓（宏匯廣場8樓）",
+      "lat": 25.05986332,
+      "lng": 121.44938279,
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "time": "18:00 開演",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依 KKTIX 公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://createwonderfullife.kktix.cc/events/3398d22a",
+      "description": "Gareth Gates 25 週年臺北站於 Zepp New Taipei 舉行。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": "18:00 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1840-03",
+      "title": "ONE OR EIGHT Special SHOW CASE 2026-2027 in ASIA -V8- in Taipei（CLAPPER STUDIO，2027/1/24）",
+      "city": "台北市",
+      "venue": "三創生活園區 CLAPPER STUDIO",
+      "address": "臺北市中正區市民大道三段2號5樓",
+      "lat": 25.04544992,
+      "lng": 121.53148241,
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "time": "17:00 開演",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依藝人官網與 KKTIX 公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://oneoreight.com/zh-CHT/news/detail.php?id=1137415",
+      "description": "ONE OR EIGHT 台北站於三創生活園區 CLAPPER STUDIO 舉行。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": "17:00 開演"
         }
       ]
     }

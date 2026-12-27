@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T02:45:00+08:00",
+  "generatedAt": "2026-12-28T06:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -55691,16 +55691,16 @@
       "categories": [
         "展覽"
       ],
-      "price": "全票150元、優惠票100元（會員限量免費索票）",
-      "sourceKind": "editorial",
-      "official": false,
-      "source": "https://www.winnews.com.tw/289485/",
-      "description": "威傳媒列第17屆台北國際冬季旅展12/25–28世貿一館10:00–18:00、全票150元優惠票100元；住展雜誌明示資料來源為揆眾展覽新聞稿且刊完整展期地點票價（來源標準第2、3腿）。座標依觀光署台北世界貿易中心信義路五段5號經緯度121.56238/25.033765。",
+      "price": "全票 NT$150，優待票 NT$100（學生憑證、身障陪同者）",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://wte.kje-event.com.tw/about/index.php?index_id=30",
+      "description": "12/25–28 每日 10:00–18:00，台北世貿一館。揆眾會員可於開放期間預約免費票。身障者出示證明、12 歲以下兒童、65 歲以上長者出示身分證明可免費入場。12/25、12/28 旅遊同業及導遊領隊可憑兩張名片和身分證件換證，世貿員工憑員工證免費入場。持國民旅遊卡或一卡通者依主辦規則核對身分後入場。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-25T19:40:00+08:00"
+      "verifiedAt": "2026-12-28T06:45:00+08:00"
     },
     {
       "id": "hunt-20261225-1940-03",
@@ -55717,15 +55717,15 @@
         "地方節慶"
       ],
       "price": "未確認",
-      "sourceKind": "editorial",
-      "official": false,
-      "source": "https://yunlin-events.puffermeme.com.tw/v5_township.php?township=beigang",
-      "description": "雲林20地方首頁列北港水道頭文化園區12/28開幕、剪綵導覽茶會、民生路1號；台灣活動地圖列12/28 10:45–12:30北港水道頭文化園區開幕典禮，雙來源確認（來源標準第3腿）。票價未載明標未確認。座標依北港水道頭文化園區民生路1號GPS 23.564384,120.305556。",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://tour.yunlin.gov.tw/main/modules/MySpace/index.php?xmlid=1053565",
+      "description": "雲林縣政府文化觀光處公告，12/28 10:45–12:30 在北港水道頭文化園區舉行，含開場表演、剪綵、導覽與茶會。入場費未確認。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-25T19:40:00+08:00"
+      "verifiedAt": "2026-12-28T05:45:00+08:00"
     },
     {
       "id": "hunt-20261226-0810-01",

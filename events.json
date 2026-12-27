@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T08:45:00+08:00",
+  "generatedAt": "2026-12-27T10:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -9346,7 +9346,7 @@
         "地方節慶"
       ],
       "price": "未確認",
-      "source": "https://www.ca.ntpc.gov.tw/new/home.jsp?id=74c16ae5eac8e9b6",
+      "source": "https://www.ntpc.gov.tw/ch/home.jsp?id=31&dataserno=2676397a9d3845dab87fe70588d1a2b6",
       "description": "08:30開場，09:00升旗，10:00結束。中山路一段161號。",
       "lat": null,
       "lng": null,
@@ -9359,7 +9359,8 @@
           "end": "2027-01-01",
           "time": "08:30–10:00"
         }
-      ]
+      ],
+      "sourceKind": "government"
     },
     {
       "id": "hunt-20261219-1110-03",
@@ -10763,13 +10764,15 @@
       "end": "2027-02-02",
       "time": "見各場次",
       "categories": [
-        "地方節慶"
+        "市集",
+        "地方節慶",
+        "美食"
       ],
       "source": "https://lam.hl.gov.tw/News_Content.aspx?n=11857&s=235472",
-      "description": "每日15:00–21:00；攤商招募期限與遊客開放日期分開。",
+      "description": "每日15:00–21:00；攤商招募期限與遊客開放日期分開。 地圖標記為活動路段約略位置。",
       "price": "未確認",
-      "lat": null,
-      "lng": null,
+      "lat": 23.974814,
+      "lng": 121.607094,
       "official": true,
       "status": "scheduled",
       "priority": 0,
@@ -10799,7 +10802,8 @@
           "end": "2027-02-02",
           "time": "15:00–21:00"
         }
-      ]
+      ],
+      "address": "花蓮縣花蓮市日出大道（重慶路至南京街）"
     },
     {
       "id": "hunt-20261220-0910-01",
@@ -42341,40 +42345,6 @@
       ]
     },
     {
-      "id": "hunt-20261219-1640-02",
-      "title": "2027花蓮年貨大街",
-      "city": "花蓮縣",
-      "venue": "花蓮日出大道（重慶路-南京街）",
-      "address": "花蓮縣花蓮市日出大道（重慶路至南京街）",
-      "lat": 23.974814,
-      "lng": 121.607094,
-      "start": "2027-01-29",
-      "end": "2027-02-02",
-      "time": "15:00–21:00",
-      "categories": [
-        "市集",
-        "地方節慶",
-        "美食"
-      ],
-      "price": "未確認（縣府招商公告未載入場費）",
-      "sourceKind": "official",
-      "official": true,
-      "source": "http://lam.hl.gov.tw/News_Content.aspx?n=11857&s=235472",
-      "description": "花蓮縣政府官方招商公告：2027/1/29–2/2每日15:00–21:00、花蓮日出大道（重慶路-南京街）、復古懷舊主題。座標依花蓮日出大道地點查證。",
-      "categoryVerified": true,
-      "poster": null,
-      "priority": 0,
-      "status": "scheduled",
-      "verifiedAt": "2026-12-19T16:40:00+08:00",
-      "sessions": [
-        {
-          "start": "2027-01-29",
-          "end": "2027-02-02",
-          "time": "15:00–21:00"
-        }
-      ]
-    },
-    {
       "id": "hunt-20261219-1640-03",
       "title": "雕像來了！法國凱布朗利博物館珍藏傑作",
       "city": "屏東縣",
@@ -57392,6 +57362,129 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-27T08:10:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-0940-01",
+      "title": "2027九族櫻花祭（九族文化村，2027/1/30–3/7；夜櫻2/6–3/1）",
+      "city": "南投縣",
+      "venue": "九族文化村",
+      "address": "南投縣魚池鄉大林村金天巷45號",
+      "lat": 23.87109,
+      "lng": 120.94453,
+      "start": "2027-01-30",
+      "end": "2027-03-07",
+      "time": "各日營業時間依園方公告",
+      "categories": [
+        "地方節慶",
+        "休閒",
+        "節慶",
+        "賞花"
+      ],
+      "categoryVerified": true,
+      "price": "門票原價1,100元；櫻花祭早鳥票880元（預售至2027/1/15，含日月潭纜車來回，票券效期1/30–4/6）",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.nine.com.tw/page/news/show.aspx?lang=TW&num=2712",
+      "description": "櫻花祭 1/30–3/7，夜櫻 2/6–3/1。880 元早鳥預售至 1/15，含日月潭纜車來回，票券使用期限至 4/6。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T09:40:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-1010-02",
+      "title": "2027南投燈會（南投縣會展中心及貓羅溪畔，1/30–2/21）",
+      "city": "南投縣",
+      "venue": "南投縣會展中心及貓羅溪畔",
+      "address": "南投市祖祠東路26號（會展中心）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-30",
+      "end": "2027-02-21",
+      "time": "每日開放時間未公布；2/5除夕不開放",
+      "categories": [
+        "地方節慶",
+        "燈光秀",
+        "燈會",
+        "節慶"
+      ],
+      "categoryVerified": true,
+      "price": "未確認（入場方式待縣府正式公告）",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&id=169993",
+      "description": "南投縣會展中心及貓羅溪高灘地。1/30–2/21，2/5 除夕不開放。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T10:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-02-04",
+          "time": "開放時段依縣府公告"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-21",
+          "time": "開放時段依縣府公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1010-03",
+      "title": "2027武陵農場櫻花季（交通管制2/13–3/1）",
+      "city": "台中市",
+      "venue": "武陵農場",
+      "address": "台中市和平區武陵路3號",
+      "lat": 24.35338,
+      "lng": 121.30999,
+      "start": "2027-02-13",
+      "end": "2027-03-01",
+      "time": "交通管制期間；專車班次與售票日期待農場公告",
+      "categories": [
+        "地方節慶",
+        "休閒",
+        "節慶",
+        "賞花"
+      ],
+      "categoryVerified": true,
+      "price": "未確認（入園票價與賞櫻專車票價待農場公告；管制期無通行證不得自行開車入園）",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://whotel.wuling-farm.com.tw/sakura/",
+      "description": "2/13–3/1 為武陵農場公告的櫻花季交通管制期間。花況、入園方式及票價請查園方。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T10:10:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-1010-04",
+      "title": "2027三層崎花海（北投社三層崎公園，1/27–2/28）",
+      "city": "台北市",
+      "venue": "北投社三層崎公園",
+      "address": "台北市北投區秀山路50號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-27",
+      "end": "2027-02-28",
+      "time": "未公布",
+      "categories": [
+        "展覽",
+        "休閒",
+        "賞花"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.travel.taipei/zh-tw/event-calendar/details/68527",
+      "description": "北投社三層崎公園花海，展期 1/27–2/28，實際花況依現場。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T10:10:00+08:00"
     }
   ],
   "sourceFreshness": {

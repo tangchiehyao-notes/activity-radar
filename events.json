@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T13:45:00+08:00",
+  "generatedAt": "2026-12-27T14:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -37864,10 +37864,10 @@
         "演唱會",
         "音樂"
       ],
-      "price": "3,880–6,680元全座席（拓元；12/26會員優先購、12/27全面開賣）",
-      "sourceKind": "media",
-      "official": false,
-      "source": "https://news.tvbs.com.tw/entertainment/jk-pop/4052922",
+      "price": "一般座席 NT$3,880–6,680；身障席 NT$2,440 或 2,940",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://tixcraft.com/activity/detail/27_taeyeon",
       "description": "TVBS＋NOWnews雙來源一致（主辦遠雄創藝公布）：2027/4/3 18:00台北大巨蛋。座標沿用池內大巨蛋點位。",
       "categoryVerified": true,
       "poster": null,
@@ -57355,7 +57355,7 @@
       "price": "門票原價1,100元；櫻花祭早鳥票880元（預售至2027/1/15，含日月潭纜車來回，票券效期1/30–4/6）",
       "sourceKind": "official",
       "official": true,
-      "source": "https://www.nine.com.tw/page/news/show.aspx?lang=TW&num=2712",
+      "source": "https://nine.com.tw/page/news/show.aspx?lang=TW&num=2712&page=1",
       "description": "櫻花祭 1/30–3/7，夜櫻 2/6–3/1。880 元早鳥預售至 1/15，含日月潭纜車來回，票券使用期限至 4/6。",
       "poster": null,
       "priority": 0,
@@ -57935,12 +57935,184 @@
       "price": "入園票價依園方；880 元櫻花祭早鳥票預售至 1/15，票券效期至 4/6",
       "sourceKind": "official",
       "official": true,
-      "source": "https://www.nine.com.tw/page/news/show.aspx?lang=TW&num=2712",
+      "source": "https://nine.com.tw/page/news/show.aspx?lang=TW&num=2712&page=1",
       "description": "九族文化村紫戀薰衣草季為 3/8–4/6。早鳥票為園方櫻花祭票種，使用期限涵蓋花季，實際花況及營運以園方公告為準。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-27T13:40:00+08:00"
+    },
+    {
+      "id": "hunt-20261227-1410-01",
+      "title": "116年度春節遊藝活動（介壽廣場，2027/2/6大年初一）",
+      "city": "連江縣",
+      "venue": "介壽廣場（南竿鄉介壽村，雨備樂活體育館）",
+      "address": "連江縣南竿鄉介壽村",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "time": "10:00 起",
+      "categories": [
+        "地方節慶",
+        "表演",
+        "節慶"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.matsu-news.gov.tw/news/article/246786",
+      "description": "2/6 上午 10:00 在介壽廣場舉行，遇雨移至樂活體育館。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T14:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-06",
+          "time": "10:00 起"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1410-02",
+      "title": "2027迎新春浯島媽祖平安鹽祭（天后宮廣場，2027/2/6–2/8）",
+      "city": "金門縣",
+      "venue": "天后宮廣場",
+      "address": "金門縣（天后宮廣場）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-06",
+      "end": "2027-02-08",
+      "time": "每日時段依主辦公告",
+      "categories": [
+        "地方節慶",
+        "市集",
+        "節慶"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://kinmen.travel/zh-tw/event-calendar/details/4518",
+      "description": "2/6–2/8 在金門天后宮廣場舉行。活動日期和攤商報名日期分開。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T14:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-08",
+          "time": "每日時段依主辦公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1440-02",
+      "title": "2027富邦人壽高雄馬拉松（1/9–1/10）",
+      "city": "高雄市",
+      "venue": "高雄國家體育場／高雄時代大道",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "1/9 07:00–10:00；1/10 05:00–12:30",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "報名已截止",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://irunner.biji.co/2027KHM",
+      "description": "1/9 休閒組起終點均在高雄國家體育場。1/10 全馬、半馬從時代大道出發，終點為高雄國家體育場。已截止報名。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T14:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "07:00–10:00（高雄國家體育場）"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "05:00–12:30（時代大道出發）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1440-03",
+      "title": "2027渣打臺北公益馬拉松（1/10）",
+      "city": "台北市",
+      "venue": "總統府前廣場／大佳河濱公園",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "各組起跑時間依大會規程",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "報名已截止",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.scbmarathon.com/race-category.html",
+      "description": "1/10 賽事。各組集合場地與起跑時間依大會規程，一般報名已截止。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T14:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "各組起跑時間依大會規程"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1440-04",
+      "title": "5566《NEVER DIE 永不落幕》巡迴演唱會－台北站（台北小巨蛋，2027/2/20）",
+      "city": "台北市",
+      "venue": "台北小巨蛋",
+      "address": "臺北市松山區南京東路四段2號",
+      "lat": 25.0513,
+      "lng": 121.549562,
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "time": "17:56 開演，16:30 開放入場",
+      "categories": [
+        "歌手演出",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "票價依場館及售票頁",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=3C118735C1817040&sms=F9A95D3F5A5C2C68",
+      "description": "2/20 台北小巨蛋演出，售票及座位資訊依場館公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T14:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "17:56 開演，16:30 開放入場"
+        }
+      ]
     }
   ],
   "sourceFreshness": {

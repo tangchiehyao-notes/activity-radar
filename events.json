@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T19:45:00+08:00",
+  "generatedAt": "2026-12-27T20:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -59569,7 +59569,7 @@
         "演唱會"
       ],
       "categoryVerified": true,
-      "price": "依正式公告",
+      "price": "預售 NT$1,000、現場 NT$1,200、身障票 NT$500（線上售票）",
       "sourceKind": "official",
       "official": true,
       "source": "https://www.indievox.com/activity/detail/27_iv04283e7",
@@ -59739,7 +59739,7 @@
         "演唱會"
       ],
       "categoryVerified": true,
-      "price": "依正式公告",
+      "price": "對號座 NT$1,800",
       "sourceKind": "official",
       "official": true,
       "source": "https://www.legacy.com.tw/article/page/taipei/3364",
@@ -59773,7 +59773,7 @@
         "演唱會"
       ],
       "categoryVerified": true,
-      "price": "依正式公告",
+      "price": "預售 NT$2,000、現場 NT$2,300、身障票 NT$1,000",
       "sourceKind": "official",
       "official": true,
       "source": "https://www.indievox.com/activity/detail/27_iv04343e7",
@@ -59807,7 +59807,7 @@
         "演唱會"
       ],
       "categoryVerified": true,
-      "price": "依正式公告",
+      "price": "預售 NT$2,000、現場 NT$2,300、身障票 NT$1,000",
       "sourceKind": "official",
       "official": true,
       "source": "https://www.legacy.com.tw/article/page/taipei/3386",
@@ -60084,7 +60084,7 @@
         "演唱會"
       ],
       "categoryVerified": true,
-      "price": "依正式公告",
+      "price": "年代售票公告 NT$1,800／2,400／3,000／3,600／4,200／4,800／5,400，實際可選票區依售票系統",
       "sourceKind": "official",
       "official": true,
       "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
@@ -60118,7 +60118,7 @@
         "演唱會"
       ],
       "categoryVerified": true,
-      "price": "依正式公告",
+      "price": "年代售票公告 NT$1,800／2,400／3,000／3,600／4,200／4,800，實際可選票區依售票系統",
       "sourceKind": "official",
       "official": true,
       "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
@@ -60179,7 +60179,7 @@
       "lng": 120.281574,
       "start": "2026-12-23",
       "end": "2027-03-09",
-      "time": "週一至五10:00–19:00、週六至日10:00–20:00（除夕10:00–17:00）",
+      "time": "平日 10:00–19:00、週六日 10:00–20:00；春節 10:00–20:00，除夕 10:00–17:00",
       "categories": [
         "展覽",
         "親子"
@@ -60189,7 +60189,7 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://www.jp.pier2.org/exhibition/info/2033/",
-      "description": "駁二大勇區 P3 倉庫。平日 10:00–19:00，週六日 10:00–20:00；除夕 10:00–17:00，春節營業以場館公告為準。",
+      "description": "駁二大勇區 P3 倉庫。除夕縮短營業，春節期間以場館當日公告為準。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -60198,7 +60198,88 @@
         {
           "start": "2026-12-23",
           "end": "2027-03-09",
-          "time": "週一至五10:00–19:00、週六至日10:00–20:00（除夕10:00–17:00）"
+          "time": "平日 10:00–19:00、週六日 10:00–20:00；春節 10:00–20:00，除夕 10:00–17:00"
+        }
+      ]
+    },
+    {
+      "id": "opentix-2100923426582679553",
+      "title": "《西門町一番地》2026年末歡樂場",
+      "city": "台北市",
+      "venue": "西門紅樓二樓劇場",
+      "address": "臺北市萬華區成都路10號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-24",
+      "end": "2027-01-10",
+      "time": "開演時間與加演依 OPENTIX 各場次",
+      "categories": [
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "依 OPENTIX 正式場次",
+      "source": "https://www.opentix.life/event/2100923426582679553",
+      "sourceKind": "official",
+      "official": true,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T20:45:00+08:00",
+      "description": "依 OPENTIX 演出與演員表列活動日，最末表列日期為 1/10。實際開演時間、可售票與異動依各場次。",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "19:30"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "依 OPENTIX 當日場次"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "依 OPENTIX 當日場次"
         }
       ]
     }

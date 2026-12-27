@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T18:45:00+08:00",
+  "generatedAt": "2026-12-27T19:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -59144,8 +59144,8 @@
       "city": "高雄市",
       "venue": "衛武營國家藝術文化中心戶外劇場",
       "address": "高雄市鳳山區三多一路1號",
-      "lat": null,
-      "lng": null,
+      "lat": 22.62333,
+      "lng": 120.34278,
       "start": "2027-01-01",
       "end": "2027-01-01",
       "time": "16:00 暖場，18:00 衛星直播",
@@ -59260,7 +59260,7 @@
       "id": "hunt-20261227-1810-02",
       "title": "THE ZODIAC｜十二生肖展（松山文創園區，2026/11/26–2027/1/31）",
       "city": "台北市",
-      "venue": "松山文創園區",
+      "venue": "松山文創園區 S101 藝思空間",
       "address": "台北市信義區光復南路133號",
       "lat": 25.04483551,
       "lng": 121.56007001,
@@ -59304,11 +59304,11 @@
         "動漫"
       ],
       "categoryVerified": true,
-      "price": "依主辦公告",
+      "price": "展區入場須持消費特典票卡：商售區同筆滿 NT$500 贈 1 張，每筆最多 2 張。",
       "sourceKind": "official",
       "official": true,
       "source": "https://manyougravity.com/events/ufotable-webshop-popup-2026?lang=en",
-      "description": "新光三越台北信義新天地 A11 六樓。",
+      "description": "商售區採預約，展區另驗入場特典票卡；同筆消費每滿 NT$500 贈 1 張，最多 2 張。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -59341,7 +59341,7 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://www.opentix.life/event/2120402465031839745",
-      "description": "文山劇場系列活動，參加資格、報名與各單元依票務頁。",
+      "description": "4–8 歲親子系列工作坊，活動 10:00–11:40，課程、資格及售票依 OPENTIX 各單元。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -59549,6 +59549,656 @@
           "start": "2027-01-24",
           "end": "2027-01-24",
           "time": "17:00 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-01",
+      "title": "Legacy Presents【2026都市女聲】戴曉君 Sauljaljui《尋∞走》VAIVAIK 台北場（Legacy Taipei，2027/1/9）",
+      "city": "台北市",
+      "venue": "Legacy Taipei 音樂展演空間（華山1914中5A館）",
+      "address": "台北市中正區八德路一段1號",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "19:30",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.indievox.com/activity/detail/27_iv04283e7",
+      "description": "Legacy Taipei 音樂展演空間（華山1914中5A館）。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-02",
+      "title": "Legacy Presents【2026都市女聲】戴曉君 Sauljaljui《尋∞走》VAIVAIK 台中場（Legacy Taichung，2027/1/23）",
+      "city": "台中市",
+      "venue": "Legacy Taichung 音樂展演空間",
+      "address": "台中市西屯區安和路117號",
+      "lat": 24.176545,
+      "lng": 120.623256,
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "19:30",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "預售 NT$1,000，現場 NT$1,200，身障票 NT$500",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.indievox.com/activity/detail/27_iv0428421",
+      "description": "Legacy Taichung 音樂展演空間。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "19:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-03",
+      "title": "BEAMS 50TH ANNIVERSARY PRESENTS「BEAMS SOUND HAUS」STUTS×9m88（Legacy Taipei，2027/1/10）",
+      "city": "台北市",
+      "venue": "Legacy Taipei 音樂展演空間（華山1914中5A館）",
+      "address": "台北市中正區八德路一段1號",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "19:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.beams.tw/news/261130/",
+      "description": "Legacy Taipei 音樂展演空間（華山1914中5A館）。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-04",
+      "title": "莉莉周她說《致走到這裡的》冬季專場（Legacy Taipei，2027/1/23）",
+      "city": "台北市",
+      "venue": "Legacy Taipei 音樂展演空間（華山1914中5A館）",
+      "address": "台北市中正區八德路一段1號",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "20:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "單人預售 NT$1,000，現場 NT$1,200，身障票 NT$500；套票依 iNDIEVOX",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.indievox.com/activity/detail/27_iv0425495",
+      "description": "Legacy Taipei 音樂展演空間（華山1914中5A館）。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-05",
+      "title": "MAX CHANGMIN LIVE SESSION：RESONANCE in TAIPEI（Legacy TERA，2027/1/23）",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "address": "台北市南港區市民大道八段99號",
+      "lat": 25.051504,
+      "lng": 121.598071,
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "18:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://weverse.io/tvxq/notice/40472?hl=zh-tw",
+      "description": "Legacy TERA。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-06",
+      "title": "吳申梅《BE WiTH YOU》演唱會（Legacy Taipei，2027/1/22）",
+      "city": "台北市",
+      "venue": "Legacy Taipei 音樂展演空間（華山1914中5A館）",
+      "address": "台北市中正區八德路一段1號",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "time": "20:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.legacy.com.tw/article/page/taipei/3364",
+      "description": "Legacy Taipei 音樂展演空間（華山1914中5A館）。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-22",
+          "end": "2027-01-22",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-07",
+      "title": "Legacy Presents【2026都市女聲】鄭怡《坦白說，我的過去有幾分很像你》台中場（Legacy Taichung，2027/2/12）",
+      "city": "台中市",
+      "venue": "Legacy Taichung 音樂展演空間",
+      "address": "台中市西屯區安和路117號",
+      "lat": 24.176545,
+      "lng": 120.623256,
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "time": "20:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.indievox.com/activity/detail/27_iv04343e7",
+      "description": "Legacy Taichung 音樂展演空間。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-12",
+          "end": "2027-02-12",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-08",
+      "title": "Legacy Presents【2026都市女聲】鄭怡《坦白說，我的過去有幾分很像你》台北場（Legacy Taipei，2027/2/14）",
+      "city": "台北市",
+      "venue": "Legacy Taipei 音樂展演空間（華山1914中5A館）",
+      "address": "台北市中正區八德路一段1號",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "time": "19:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.legacy.com.tw/article/page/taipei/3386",
+      "description": "Legacy Taipei 音樂展演空間（華山1914中5A館）。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-14",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1910-09",
+      "title": "EmiBonnie & Any Fan Meeting in Taipei（Legacy TERA，2027/1/24）",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "address": "台北市南港區市民大道八段99號",
+      "lat": 25.051504,
+      "lng": 121.598071,
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "time": "18:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://ticketplus.com.tw/activity/981779573550ae273b775f48de9a38d8",
+      "description": "Legacy TERA。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-01",
+      "title": "Novelbright ASIA TOUR 2026 ~PYRAMID~ IN TAIPEI（新北市五股工商展覽中心，2027/2/13）",
+      "city": "新北市",
+      "venue": "新北市五股工商展覽中心",
+      "address": "新北市五股區五權路1號",
+      "lat": 25.064944,
+      "lng": 121.447639,
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "time": "18:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://ticket.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P19QK265",
+      "description": "改期後的場次。舊票及退換票規定依正式售票公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-02",
+      "title": "2027 RBW Family Concert in Taipei（林口體育館，2027/2/13）",
+      "city": "桃園市",
+      "venue": "國立體育大學綜合體育館（林口體育館）",
+      "address": "桃園市龜山區文化一路250號",
+      "lat": 25.034869,
+      "lng": 121.383694,
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "time": "17:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://kham.com.tw/application/UTK02/UTK0201_00.aspx?PRODUCT_ID=P1IPU91I",
+      "description": "國立體育大學綜合體育館（林口體育館）。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-03",
+      "title": "HACHI 5th ONE-MAN Live Tour “NOCTILICA” in Taipei（Legacy TERA，2027/2/19–2/20）",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "address": "台北市南港區市民大道八段99號",
+      "lat": 25.051504,
+      "lng": 121.598071,
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "time": "兩場均 19:00 入場、20:00 開演",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://fucooptw.kktix.cc/events/dk8l3iu",
+      "description": "2/19 與 2/20 兩場均於 Legacy TERA。2/20 售票 https://fucooptw.kktix.cc/events/f9l3usw",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-19",
+          "end": "2027-02-19",
+          "time": "兩場均 19:00 入場、20:00 開演"
+        },
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "兩場均 19:00 入場、20:00 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-04",
+      "title": "JESSICA CONCERT TOUR “Reflections” IN TAIPEI（國立臺灣大學綜合體育館，2027/2/20）",
+      "city": "台北市",
+      "venue": "國立臺灣大學綜合體育館",
+      "address": "台北市大安區羅斯福路四段1號",
+      "lat": 25.02139,
+      "lng": 121.535,
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "time": "18:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://asiamedia-2.kktix.cc/events/vretar01?locale=zh-TW",
+      "description": "改期後的場次。舊票及退換票規定依正式售票公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-05",
+      "title": "Freya Skye - Stars Align Tour in Taipei（Zepp New Taipei，2027/2/22）",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "address": "新北市新莊區新北大道四段3號8樓（宏匯廣場8樓）",
+      "lat": 25.05986332,
+      "lng": 121.44938279,
+      "start": "2027-02-22",
+      "end": "2027-02-22",
+      "time": "20:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://tixcraft.com/activity/detail/27_freyaskye",
+      "description": "Zepp New Taipei。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-22",
+          "end": "2027-02-22",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-06",
+      "title": "2027 好想好好愛周蕙 高雄巨蛋演唱會（高雄巨蛋，2027/2/27）",
+      "city": "高雄市",
+      "venue": "高雄巨蛋",
+      "address": "高雄市左營區博愛二路757號",
+      "lat": 22.668893,
+      "lng": 120.30279,
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time": "17:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://kham.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HHC9R0",
+      "description": "高雄巨蛋。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-07",
+      "title": "《現在那邊是幾點》黃小琥2027巡迴演唱會 台北場（臺北流行音樂中心表演廳，2027/2/27）",
+      "city": "台北市",
+      "venue": "台北流行音樂中心表演廳",
+      "address": "台北市南港區市民大道八段99號",
+      "lat": 25.0498,
+      "lng": 121.6011,
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time": "18:30",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
+      "description": "台北流行音樂中心表演廳。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-08",
+      "title": "《現在那邊是幾點》黃小琥2027巡迴演唱會 高雄場（高雄流行音樂中心海音館，2027/3/13）",
+      "city": "高雄市",
+      "venue": "高雄流行音樂中心海音館",
+      "address": "高雄市鹽埕區真愛路1號",
+      "lat": 22.618148,
+      "lng": 120.288585,
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "time": "18:30",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
+      "description": "高雄流行音樂中心海音館。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-13",
+          "end": "2027-03-13",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-09",
+      "title": "2027 EVAN FAN LIVE ‘EVERLASTING’ IN TAIPEI（林口體育館，2027/2/27）",
+      "city": "桃園市",
+      "venue": "國立體育大學綜合體育館（林口體育館）",
+      "address": "桃園市龜山區文化一路250號",
+      "lat": 25.034869,
+      "lng": 121.383694,
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time": "18:00",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://tixcraft.com/activity/detail/27_evan",
+      "description": "國立體育大學綜合體育館（林口體育館）。日期、可購票種與異動以原始公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T19:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1840-04",
+      "title": "Miffy 夢想返航 DREAM VOYAGE HOME 快閃店（駁二大勇區P3倉庫，2026/12/23–2027/3/9）",
+      "city": "高雄市",
+      "venue": "駁二藝術特區大勇區P3倉庫",
+      "address": "高雄市鹽埕區大勇路1號",
+      "lat": 22.619903,
+      "lng": 120.281574,
+      "start": "2026-12-23",
+      "end": "2027-03-09",
+      "time": "週一至五10:00–19:00、週六至日10:00–20:00（除夕10:00–17:00）",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "入場費未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.jp.pier2.org/exhibition/info/2033/",
+      "description": "駁二大勇區 P3 倉庫。平日 10:00–19:00，週六日 10:00–20:00；除夕 10:00–17:00，春節營業以場館公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T18:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2027-03-09",
+          "time": "週一至五10:00–19:00、週六至日10:00–20:00（除夕10:00–17:00）"
         }
       ]
     }

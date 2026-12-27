@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T20:45:00+08:00",
+  "generatedAt": "2026-12-27T21:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -60088,7 +60088,7 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
-      "description": "台北流行音樂中心表演廳。日期、可購票種與異動以原始公告為準。",
+      "description": "台北流行音樂中心表演廳。日期、可購票種與異動以原始公告為準。 依年代售票公告，110 公分以下兒童不得入場。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -60122,7 +60122,7 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IQG00T",
-      "description": "高雄流行音樂中心海音館。日期、可購票種與異動以原始公告為準。",
+      "description": "高雄流行音樂中心海音館。日期、可購票種與異動以原始公告為準。 依年代售票公告，110 公分以下兒童不得入場。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -60211,8 +60211,8 @@
       "lat": null,
       "lng": null,
       "start": "2026-12-24",
-      "end": "2027-01-10",
-      "time": "開演時間與加演依 OPENTIX 各場次",
+      "end": "2027-01-08",
+      "time": "各場次開演前 30 分鐘停止售票",
       "categories": [
         "表演"
       ],
@@ -60224,7 +60224,7 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-27T20:45:00+08:00",
-      "description": "依 OPENTIX 演出與演員表列活動日，最末表列日期為 1/10。實際開演時間、可售票與異動依各場次。",
+      "description": "OPENTIX 正式售票場次目前列到 1/8。演員表另列 1/9、1/10，尚待售票場次確認。",
       "sessions": [
         {
           "start": "2026-12-24",
@@ -60249,37 +60249,38 @@
         {
           "start": "2026-12-31",
           "end": "2026-12-31",
-          "time": "依 OPENTIX 當日場次"
+          "time": "22:30 開演（售票至 22:00）",
+          "endsAt": "2026-12-31T23:59:00+08:00"
         },
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "依 OPENTIX 當日場次"
+          "time": "18:00 開演（售票至 17:30）",
+          "endsAt": "2027-01-01T19:40:00+08:00"
         },
         {
           "start": "2027-01-02",
           "end": "2027-01-02",
-          "time": "依 OPENTIX 當日場次"
+          "time": "12:30 開演（售票至 12:00）",
+          "endsAt": "2027-01-02T14:10:00+08:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "18:00 開演（售票至 17:30）",
+          "endsAt": "2027-01-02T19:40:00+08:00"
         },
         {
           "start": "2027-01-03",
           "end": "2027-01-03",
-          "time": "依 OPENTIX 當日場次"
+          "time": "12:30 開演（售票至 12:00）",
+          "endsAt": "2027-01-03T14:10:00+08:00"
         },
         {
           "start": "2027-01-08",
           "end": "2027-01-08",
-          "time": "依 OPENTIX 當日場次"
-        },
-        {
-          "start": "2027-01-09",
-          "end": "2027-01-09",
-          "time": "依 OPENTIX 當日場次"
-        },
-        {
-          "start": "2027-01-10",
-          "end": "2027-01-10",
-          "time": "依 OPENTIX 當日場次"
+          "time": "19:30 開演（售票至 19:00）",
+          "endsAt": "2027-01-08T21:10:00+08:00"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T21:45:00+08:00",
+  "generatedAt": "2026-12-27T22:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -60281,6 +60281,78 @@
           "end": "2027-01-08",
           "time": "19:30 開演（售票至 19:00）",
           "endsAt": "2027-01-08T21:10:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1940-10",
+      "title": "屏本市：潮海書田 書市集（屏東市海豐國小，2027/1/30–1/31）",
+      "city": "屏東縣",
+      "venue": "屏東市海豐國小",
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "time": "11:00–17:30",
+      "categories": [
+        "市集",
+        "文化",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場（講座／走讀／手作須線上報名，名額有限）",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://pppbookmarket.web.app/#events",
+      "description": "主辦報名頁確認屏本市潮海書田海豐場 1/30–31。市集 11:00–17:30，免費入場；講座、走讀或手作依主辦報名資訊。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T22:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": "11:00–17:30"
+        },
+        {
+          "start": "2027-01-31",
+          "end": "2027-01-31",
+          "time": "11:00–17:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1840-05",
+      "title": "2026 臺北文創記憶中心《旅：Recover ⭤ Discover》",
+      "city": "台北市",
+      "venue": "臺北文創大樓前廣場",
+      "address": "臺北市信義區菸廠路88號",
+      "lat": 25.044836,
+      "lng": 121.56007,
+      "start": "2026-12-24",
+      "end": "2027-01-17",
+      "time": "11:00–19:00",
+      "categories": [
+        "展覽",
+        "文化"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.tnhcc.com.tw/news/23",
+      "description": "臺北文創基金會公告 12/24–1/17，每日 11:00–19:00，免費入場。體驗遊程另依主辦報名。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T22:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2027-01-17",
+          "time": "11:00–19:00"
         }
       ]
     }

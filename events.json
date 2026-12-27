@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T12:45:00+08:00",
+  "generatedAt": "2026-12-27T13:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -57913,6 +57913,34 @@
           "time": "10:00–18:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261227-1340-01",
+      "title": "2027九族紫戀薰衣草季（九族文化村，2027/3/8–4/6）",
+      "city": "南投縣",
+      "venue": "九族文化村",
+      "address": "南投縣魚池鄉大林村金天巷45號",
+      "lat": 23.87109,
+      "lng": 120.94453,
+      "start": "2027-03-08",
+      "end": "2027-04-06",
+      "time": "每日營業時間依園方公告",
+      "categories": [
+        "休閒",
+        "地方節慶",
+        "節慶",
+        "賞花"
+      ],
+      "categoryVerified": true,
+      "price": "入園票價依園方；880 元櫻花祭早鳥票預售至 1/15，票券效期至 4/6",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.nine.com.tw/page/news/show.aspx?lang=TW&num=2712",
+      "description": "九族文化村紫戀薰衣草季為 3/8–4/6。早鳥票為園方櫻花祭票種，使用期限涵蓋花季，實際花況及營運以園方公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T13:40:00+08:00"
     }
   ],
   "sourceFreshness": {

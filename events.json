@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T02:45:00+08:00",
+  "generatedAt": "2026-12-27T07:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -19198,7 +19198,7 @@
         "歌手演出",
         "地方節慶"
       ],
-      "source": "https://supertaste.tvbs.com.tw/travel/362846",
+      "source": "https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6294",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
@@ -19209,10 +19209,10 @@
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "government",
       "priority": 0,
-      "verifiedAt": "2026-12-12T13:05:00+08:00",
+      "verifiedAt": "2026-12-27T07:45:00+08:00",
       "categoryVerified": true,
       "time": "17:30至翌日01:00",
       "description": "告五人、蔡健雅、徐佳瑩、彭佳慧、韋禮安Full Band演出，免費自由入場。（Muse 13:00 獵集核實）",
@@ -19364,7 +19364,7 @@
         "市集",
         "美食"
       ],
-      "source": "https://www.businessweekly.com.tw/style/blog/3023712",
+      "source": "https://travel.tycg.gov.tw/zh-tw/event/calendardetail/6685",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
@@ -19375,10 +19375,10 @@
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "government",
       "priority": 0,
-      "verifiedAt": "2026-12-12T13:35:00+08:00",
+      "verifiedAt": "2026-12-27T07:45:00+08:00",
       "categoryVerified": true,
       "time": "19:00起，00:00跨年煙火",
       "description": "蕭煌奇、蘇慧倫、玖壹壹、八三夭、楊乃文等11組卡司，60+攤美食市集，機捷41小時不收班。免費入場。（Muse 13:30 獵集核實）",

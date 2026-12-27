@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T14:45:00+08:00",
+  "generatedAt": "2026-12-27T15:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -58091,13 +58091,13 @@
       "lng": 121.549562,
       "start": "2027-02-20",
       "end": "2027-02-20",
-      "time": "17:56 開演，16:30 開放入場",
+      "time": "17:56 開演（16:30 入場，預計 21:30 結束）",
       "categories": [
         "歌手演出",
         "表演"
       ],
       "categoryVerified": true,
-      "price": "票價依場館及售票頁",
+      "price": "NT$756／1,856／2,856／3,856／4,656／5,566",
       "sourceKind": "official",
       "official": true,
       "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=3C118735C1817040&sms=F9A95D3F5A5C2C68",
@@ -58110,7 +58110,312 @@
         {
           "start": "2027-02-20",
           "end": "2027-02-20",
-          "time": "17:56 開演，16:30 開放入場"
+          "time": "17:56 開演（16:30 入場，預計 21:30 結束）"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-27T15:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261227-1510-01",
+      "title": "徐佳瑩《人為什麼要唱歌》巡迴演唱會台北場（台北小巨蛋，2027/4/24–4/25）",
+      "city": "台北市",
+      "venue": "台北小巨蛋",
+      "address": "臺北市松山區南京東路四段2號",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=7FF9FB2C7E7DD12E&sms=F9A95D3F5A5C2C68",
+      "start": "2027-04-24",
+      "end": "2027-04-25",
+      "time": "4/24 19:00、4/25 17:00 開演",
+      "sourceKind": "official",
+      "price": "NT$800–4,580",
+      "description": "臺北小巨蛋公告兩場演出，4/24 18:00 開放入場，4/25 16:00 開放入場，ibon 售票。",
+      "lat": 25.0513,
+      "lng": 121.549562,
+      "sessions": [
+        {
+          "start": "2027-04-24",
+          "end": "2027-04-24",
+          "time": "19:00（18:00 入場）"
+        },
+        {
+          "start": "2027-04-25",
+          "end": "2027-04-25",
+          "time": "17:00（16:00 入場）"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-27T15:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261227-1510-02",
+      "title": "milet ASIA TOUR 2027 in TAIPEI（台北小巨蛋，2027/4/10–4/11）",
+      "city": "台北市",
+      "venue": "台北小巨蛋",
+      "address": "臺北市松山區南京東路四段2號",
+      "categories": [
+        "歌手演出"
+      ],
+      "source": "https://www.sonymusic.co.jp/artist/milet_music/info/586778",
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "time": "各場時間依主辦公告",
+      "sourceKind": "official",
+      "price": "依主辦公告",
+      "description": "milet 藝人官方公告確認 4/10、4/11 在臺北小巨蛋演出。",
+      "lat": 25.0513,
+      "lng": 121.549562,
+      "sessions": [
+        {
+          "start": "2027-04-10",
+          "end": "2027-04-10",
+          "time": "依主辦公告"
+        },
+        {
+          "start": "2027-04-11",
+          "end": "2027-04-11",
+          "time": "依主辦公告"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-27T15:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261227-1510-03",
+      "title": "2027陽明山花季（陽明公園，2027/2/3–3/14）",
+      "city": "台北市",
+      "venue": "陽明公園",
+      "address": "臺北市北投區湖山路二段26號（陽明公園；另含前山公園、花卉試驗中心）",
+      "categories": [
+        "地方節慶",
+        "休閒"
+      ],
+      "source": "https://travel.taipei/zh-tw/event-calendar/details/68529",
+      "start": "2027-02-03",
+      "end": "2027-03-14",
+      "time": "依官方公告",
+      "sourceKind": "official",
+      "price": "未確認",
+      "description": "臺北旅遊網公告 2/3–3/14 舉行，範圍含陽明公園、前山公園和花卉試驗中心。",
+      "lat": 25.15773791,
+      "lng": 121.54004985,
+      "sessions": [
+        {
+          "start": "2027-02-03",
+          "end": "2027-03-14",
+          "time": "依官方公告"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-27T15:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261227-1510-04",
+      "title": "2027樂活夜櫻季（內湖樂活公園，2027/2/2–2/28）",
+      "city": "台北市",
+      "venue": "內湖樂活公園",
+      "address": "臺北市內湖區樂康里康樂街61巷（內湖樂活公園）",
+      "categories": [
+        "地方節慶",
+        "休閒",
+        "燈光秀"
+      ],
+      "source": "https://www.travel.taipei/zh-tw/event-calendar/details/68528",
+      "start": "2027-02-02",
+      "end": "2027-02-28",
+      "time": "依官方公告",
+      "sourceKind": "official",
+      "price": "未確認",
+      "description": "臺北旅遊網公告 2/2–2/28 在內湖樂活公園舉行。",
+      "lat": 25.06792141,
+      "lng": 121.61805759,
+      "sessions": [
+        {
+          "start": "2027-02-02",
+          "end": "2027-02-28",
+          "time": "依官方公告"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-27T15:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261227-1510-05",
+      "title": "2027宜蘭四季絕代雙礁馬拉松（宜蘭窯烤山寨村，2027/1/10）",
+      "city": "宜蘭縣",
+      "venue": "宜蘭窯烤山寨村",
+      "address": "宜蘭縣宜蘭市梅洲二路140號",
+      "categories": [
+        "休閒"
+      ],
+      "source": "https://irunner.biji.co/Yilan2027?page=5518",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "各組依大會簡章",
+      "sourceKind": "official",
+      "price": "依大會簡章",
+      "description": "大會報名頁確認 1/10 在宜蘭窯烤山寨村舉行。",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "各組依大會簡章"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "official": true,
+      "priority": 0,
+      "verifiedAt": "2026-12-27T15:10:00+08:00",
+      "categoryVerified": true,
+      "poster": null,
+      "id": "hunt-20261227-1510-06",
+      "title": "2027第九屆臺中資訊盃公益馬拉松（烏日國中，2027/1/24）",
+      "city": "台中市",
+      "venue": "臺中市立烏日國民中學",
+      "address": "臺中市烏日區新興路457號",
+      "categories": [
+        "休閒"
+      ],
+      "source": "https://irunner.biji.co/2027TCCA",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "time": "06:00–13:30（全馬 06:30 起跑）",
+      "sourceKind": "official",
+      "price": "依大會簡章",
+      "description": "1/24 在烏日國中舉行，各組起跑時間見大會簡章。",
+      "lat": null,
+      "lng": null,
+      "sessions": [
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": "06:00–13:30（全馬 06:30 起跑）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1540-02",
+      "title": "TIZZY BAC《我想你會變成20這樣都是我害的》演唱會（台北流行音樂中心，2027/1/23）",
+      "city": "台北市",
+      "venue": "台北流行音樂中心表演廳",
+      "address": "台北市南港區市民大道八段99號",
+      "lat": 25.0498,
+      "lng": 121.6011,
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "19:30 開演",
+      "categories": [
+        "歌手演出",
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "依正式售票公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.bin-music.com.tw/news/2560",
+      "description": "相信音樂公告 1/23 在臺北流行音樂中心表演廳舉行專輯 20 週年演出。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T15:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "19:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1540-03",
+      "title": "2027新北市萬金石馬拉松（萬里翡翠灣，2027/3/21）",
+      "city": "新北市",
+      "venue": "萬里區翡翠灣（太平洋溫泉會館綠灣／太平洋建設第二停車場）",
+      "address": "新北市萬里區翡翠灣",
+      "lat": null,
+      "lng": null,
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "time": "05:30–12:30（全馬 06:00、挑戰馬 06:20）",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依大會公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://wanjinshi-marathon.com.tw/faq/",
+      "description": "大會公告 3/21 在新北萬里翡翠灣舉行。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T15:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-21",
+          "end": "2027-03-21",
+          "time": "05:30–12:30（全馬 06:00、挑戰馬 06:20）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1540-04",
+      "title": "2027南山人壽臺北國道馬拉松（中山高五股–汐止高架段，2027/3/7）",
+      "city": "台北市",
+      "venue": "中山高速公路五股至汐止高架段",
+      "address": "中山高速公路五股至汐止高架段",
+      "lat": null,
+      "lng": null,
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "time": "各組依大會競賽規程",
+      "categories": [
+        "休閒",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "price": "依大會競賽規程",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.taipeifreewaymarathon.com/pages.php?id=2&mcid=14",
+      "description": "3/7 賽道為中山高速公路五股至汐止高架段。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T15:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-07",
+          "end": "2027-03-07",
+          "time": "各組依大會競賽規程"
         }
       ]
     }

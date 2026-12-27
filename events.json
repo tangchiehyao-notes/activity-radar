@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T23:45:00+08:00",
+  "generatedAt": "2026-12-28T02:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -60185,15 +60185,15 @@
         "親子"
       ],
       "categoryVerified": true,
-      "price": "入場費未確認",
+      "price": "免費入場",
       "sourceKind": "official",
       "official": true,
-      "source": "https://www.jp.pier2.org/exhibition/info/2033/",
+      "source": "https://www.en.pier2.org/exhibition/info/2033/",
       "description": "駁二大勇區 P3 倉庫。除夕縮短營業，春節期間以場館當日公告為準。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-27T18:40:00+08:00",
+      "verifiedAt": "2026-12-28T02:45:00+08:00",
       "sessions": [
         {
           "start": "2026-12-23",
@@ -60366,24 +60366,24 @@
       "lng": null,
       "start": "2026-12-23",
       "end": "2027-03-09",
-      "time": "展場開放時段依場館公告",
+      "time": "週一至週五 10:00–19:00，週六至週日 10:00–20:00，春節 10:00–20:00，除夕 10:00–17:00。其他國定假日依主辦公告。",
       "description": "以冬日追星為主題的姆明快閃。",
       "categories": [
         "展覽"
       ],
       "categoryVerified": true,
-      "price": "入場費待確認",
-      "source": "https://www.en.pier2.org/exhibition/info/2034/",
+      "price": "免費入場",
+      "source": "https://pier2.khcc.gov.tw/jp/exhibition/info/2034",
       "sourceKind": "official",
       "official": true,
       "status": "scheduled",
       "priority": 0,
-      "verifiedAt": "2026-12-27T23:45:00+08:00",
+      "verifiedAt": "2026-12-28T02:45:00+08:00",
       "sessions": [
         {
           "start": "2026-12-23",
           "end": "2027-03-09",
-          "time": "展場開放時段依場館公告"
+          "time": "週一至週五 10:00–19:00，週六至週日 10:00–20:00，春節 10:00–20:00，除夕 10:00–17:00。其他國定假日依主辦公告。"
         }
       ]
     },
@@ -60397,24 +60397,55 @@
       "lng": null,
       "start": "2026-12-23",
       "end": "2027-03-09",
-      "time": "展場開放時段依場館公告",
+      "time": "週一至週五 10:00–19:00，週六至週日 10:00–20:00，春節 10:00–20:00，除夕 10:00–17:00。其他國定假日依主辦公告。",
       "description": "以企鵝 Pingu 日常為主題的快閃店。",
       "categories": [
         "展覽"
       ],
       "categoryVerified": true,
-      "price": "入場費待確認",
-      "source": "https://www.en.pier2.org/exhibition/info/2038/",
+      "price": "免費入場",
+      "source": "https://pier2.khcc.gov.tw/jp/exhibition/info/2038",
       "sourceKind": "official",
       "official": true,
       "status": "scheduled",
       "priority": 0,
-      "verifiedAt": "2026-12-27T23:45:00+08:00",
+      "verifiedAt": "2026-12-28T02:45:00+08:00",
       "sessions": [
         {
           "start": "2026-12-23",
           "end": "2027-03-09",
-          "time": "展場開放時段依場館公告"
+          "time": "週一至週五 10:00–19:00，週六至週日 10:00–20:00，春節 10:00–20:00，除夕 10:00–17:00。其他國定假日依主辦公告。"
+        }
+      ]
+    },
+    {
+      "id": "pier2-exhibition-2032",
+      "title": "BRUNCH CAFE 放空所（高雄駁二）",
+      "city": "高雄市",
+      "venue": "駁二藝術特區大勇區 P3 倉庫",
+      "address": "高雄市鹽埕區大勇路1號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-23",
+      "end": "2027-03-09",
+      "time": "週一至週五 10:00–19:00，週六至週日 10:00–20:00，春節 10:00–20:00，除夕 10:00–17:00。其他國定假日依主辦公告。",
+      "description": "以 Brunch Brother 為主題的快閃店，現場有周邊、手作區與拍貼機。",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場",
+      "source": "https://pier2.khcc.gov.tw/exhibition/info/2032",
+      "sourceKind": "official",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-28T02:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2027-03-09",
+          "time": "週一至週五 10:00–19:00，週六至週日 10:00–20:00，春節 10:00–20:00，除夕 10:00–17:00。其他國定假日依主辦公告。"
         }
       ]
     }

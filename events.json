@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T15:45:00+08:00",
+  "generatedAt": "2026-12-27T16:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -6689,18 +6689,30 @@
       "city": "台北市",
       "venue": "臺北小巨蛋",
       "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C3E11509C9FDB6BA&sms=F9A95D3F5A5C2C68",
-      "price": "依場館公告",
+      "price": "NT$800–6,980，寬宏售票，全場實名制",
       "start": "2027-02-09",
       "end": "2027-02-09",
       "categories": [
-        "歌手演出"
+        "歌手演出",
+        "演唱會",
+        "音樂"
       ],
       "status": "scheduled",
       "official": true,
       "verifiedAt": "2026-12-17T15:43:00+08:00",
-      "lat": null,
-      "lng": null,
-      "priority": 0
+      "lat": 25.0513,
+      "lng": 121.549562,
+      "priority": 0,
+      "address": "臺北市松山區南京東路四段2號",
+      "sessions": [
+        {
+          "start": "2027-02-09",
+          "end": "2027-02-09",
+          "time": "18:00"
+        }
+      ],
+      "time": "18:00 開演（17:00 入場）",
+      "sourceKind": "official"
     },
     {
       "id": "bigbang-20270226",
@@ -9440,208 +9452,6 @@
           "start": "2027-02-20",
           "end": "2027-03-07",
           "time": ""
-        }
-      ]
-    },
-    {
-      "id": "hunt-20261219-1240-01",
-      "title": "2027龍崎光節空山祭《山息共鳴》",
-      "city": "台南市",
-      "venue": "虎形山公園",
-      "start": "2026-12-19",
-      "end": "2027-02-14",
-      "time": "18:00–22:00（依開展日期）",
-      "categories": [
-        "燈光秀"
-      ],
-      "price": "購票入場，票價依正式售票頁",
-      "source": "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8852247",
-      "description": "每週四至日開展，21:00最後入場；除夕休展、初一至初五開展。",
-      "lat": null,
-      "lng": null,
-      "official": true,
-      "priority": 0,
-      "status": "scheduled",
-      "sessions": [
-        {
-          "start": "2026-12-19",
-          "end": "2026-12-19",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2026-12-20",
-          "end": "2026-12-20",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2026-12-24",
-          "end": "2026-12-24",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2026-12-25",
-          "end": "2026-12-25",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2026-12-26",
-          "end": "2026-12-26",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2026-12-27",
-          "end": "2026-12-27",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2026-12-31",
-          "end": "2026-12-31",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-01",
-          "end": "2027-01-01",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-02",
-          "end": "2027-01-02",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-03",
-          "end": "2027-01-03",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-07",
-          "end": "2027-01-07",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-08",
-          "end": "2027-01-08",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-09",
-          "end": "2027-01-09",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-10",
-          "end": "2027-01-10",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-14",
-          "end": "2027-01-14",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-15",
-          "end": "2027-01-15",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-16",
-          "end": "2027-01-16",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-17",
-          "end": "2027-01-17",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-21",
-          "end": "2027-01-21",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-22",
-          "end": "2027-01-22",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-23",
-          "end": "2027-01-23",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-24",
-          "end": "2027-01-24",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-28",
-          "end": "2027-01-28",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-29",
-          "end": "2027-01-29",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-30",
-          "end": "2027-01-30",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-01-31",
-          "end": "2027-01-31",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-04",
-          "end": "2027-02-04",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-06",
-          "end": "2027-02-06",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-07",
-          "end": "2027-02-07",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-08",
-          "end": "2027-02-08",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-09",
-          "end": "2027-02-09",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-10",
-          "end": "2027-02-10",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-11",
-          "end": "2027-02-11",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-12",
-          "end": "2027-02-12",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-13",
-          "end": "2027-02-13",
-          "time": "18:00–22:00"
-        },
-        {
-          "start": "2027-02-14",
-          "end": "2027-02-14",
-          "time": "18:00–22:00"
         }
       ]
     },
@@ -24217,28 +24027,203 @@
     },
     {
       "id": "hunt-20261212-1830-01",
-      "title": "2026龍崎光節：空山祭《山息共鳴》",
+      "title": "2027龍崎光節：空山祭《山息共鳴》",
       "city": "台南市",
       "venue": "龍崎區虎形山公園（首度串聯龍崎國小校園）",
-      "address": "台南市龍崎區",
+      "address": "臺南市龍崎區崎頂里新市子49號",
       "categories": [
         "燈光秀",
         "展覽",
         "文化"
       ],
-      "source": "https://udn.com/news/story/7326/9929278?from=udn-catelistnews_ch2",
+      "source": "https://www.opentix.life/event/2119633545334366208",
       "start": "2026-12-19",
       "end": "2027-02-14",
-      "time": "每週四至週日18:00-22:00（最後入場21:00，除夕休展）",
-      "description": "第8屆空山祭以「山息共鳴」為主題，6件大型藝術裝置串聯泥岩、竹林與山徑，首度將龍崎國小納入展區。門票於OPENTIX開賣，票價未確認。雙來源確認（聯合新聞網＋中華日報，皆引臺南市政府文化局提供資料）。",
-      "price": "未確認",
-      "official": false,
-      "sourceKind": "media",
+      "time": "18:00–22:00（依開展日期）",
+      "description": "第八屆龍崎光節於虎形山公園舉行。週四至週日開展，21:00 最後入場。除夕休展，初一至初五開展。",
+      "price": "單日票與免票資格依 OPENTIX 公告",
+      "official": true,
+      "sourceKind": "official",
       "sessions": [
         {
           "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-07",
+          "end": "2027-01-07",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-14",
+          "end": "2027-01-14",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-15",
+          "end": "2027-01-15",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-21",
+          "end": "2027-01-21",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-22",
+          "end": "2027-01-22",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-28",
+          "end": "2027-01-28",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-29",
+          "end": "2027-01-29",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-01-31",
+          "end": "2027-01-31",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-04",
+          "end": "2027-02-04",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-06",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-07",
+          "end": "2027-02-07",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-08",
+          "end": "2027-02-08",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-09",
+          "end": "2027-02-09",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-10",
+          "end": "2027-02-10",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-11",
+          "end": "2027-02-11",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-12",
+          "end": "2027-02-12",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "18:00–22:00"
+        },
+        {
+          "start": "2027-02-14",
           "end": "2027-02-14",
-          "time": "每週四至週日18:00-22:00（最後入場21:00，除夕休展）"
+          "time": "18:00–22:00"
         }
       ],
       "status": "scheduled",
@@ -37359,39 +37344,6 @@
           "start": "2027-04-18",
           "end": "2027-04-18",
           "time": null
-        }
-      ]
-    },
-    {
-      "id": "hunt-20261217-1510-03",
-      "title": "2026-27 TAEMIN WORLD TOUR〈LiMiNaL〉in TAIPEI",
-      "city": "台北市",
-      "venue": "台北小巨蛋",
-      "address": "臺北市松山區南京東路四段2號",
-      "lat": 25.0513,
-      "lng": 121.549562,
-      "start": "2027-02-09",
-      "end": "2027-02-09",
-      "time": "18:00",
-      "categories": [
-        "演唱會",
-        "音樂"
-      ],
-      "price": "800–6,980元（寬宏，全場實名制；12/17會員預售、12/18全面開賣）",
-      "sourceKind": "media",
-      "official": false,
-      "source": "https://www.arena.taipei/News_Content.aspx?n=2E1489AFE4B1BEA1&s=C3E11509C9FDB6BA",
-      "description": "台北小巨蛋官方活動頁（主辦寬宏藝術）＋TVBS雙來源：2027/2/9 18:00。座標沿用池內小巨蛋點位。",
-      "categoryVerified": true,
-      "poster": null,
-      "priority": 0,
-      "status": "scheduled",
-      "verifiedAt": "2026-12-17T15:10:00+08:00",
-      "sessions": [
-        {
-          "start": "2027-02-09",
-          "end": "2027-02-09",
-          "time": "18:00"
         }
       ]
     },
@@ -58276,7 +58228,7 @@
       "time": "各組依大會簡章",
       "sourceKind": "official",
       "price": "依大會簡章",
-      "description": "大會報名頁確認 1/10 在宜蘭窯烤山寨村舉行。",
+      "description": "大會報名頁確認 1/10 在宜蘭窯烤山寨村舉行。 原報名期限 2026/11/27 已過，最新公告請見來源。",
       "lat": null,
       "lng": null,
       "sessions": [
@@ -58308,7 +58260,7 @@
       "time": "06:00–13:30（全馬 06:30 起跑）",
       "sourceKind": "official",
       "price": "依大會簡章",
-      "description": "1/24 在烏日國中舉行，各組起跑時間見大會簡章。",
+      "description": "1/24 在烏日國中舉行，各組起跑時間見大會簡章。 原報名期限 2026/11/30 已過，最新公告請見來源。",
       "lat": null,
       "lng": null,
       "sessions": [
@@ -58329,14 +58281,14 @@
       "lng": 121.6011,
       "start": "2027-01-23",
       "end": "2027-01-23",
-      "time": "19:30 開演",
+      "time": "19:30 開演（18:30 入場）",
       "categories": [
         "歌手演出",
         "音樂",
         "演唱會"
       ],
       "categoryVerified": true,
-      "price": "依正式售票公告",
+      "price": "一般票 NT$1,600–3,800；身障席 NT$1,600 或 1,900",
       "sourceKind": "official",
       "official": true,
       "source": "https://www.bin-music.com.tw/news/2560",
@@ -58349,7 +58301,7 @@
         {
           "start": "2027-01-23",
           "end": "2027-01-23",
-          "time": "19:30 開演"
+          "time": "19:30 開演（18:30 入場）"
         }
       ]
     },
@@ -58373,7 +58325,7 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://wanjinshi-marathon.com.tw/faq/",
-      "description": "大會公告 3/21 在新北萬里翡翠灣舉行。",
+      "description": "大會公告 3/21 在新北萬里翡翠灣舉行。 抽籤登記 2026/10/30 已過，最新公告請見來源。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -58396,7 +58348,7 @@
       "lng": null,
       "start": "2027-03-07",
       "end": "2027-03-07",
-      "time": "各組依大會競賽規程",
+      "time": "全馬 05:30、半馬 05:40 起跑",
       "categories": [
         "休閒",
         "運動"
@@ -58405,8 +58357,8 @@
       "price": "依大會競賽規程",
       "sourceKind": "official",
       "official": true,
-      "source": "https://www.taipeifreewaymarathon.com/pages.php?id=2&mcid=14",
-      "description": "3/7 賽道為中山高速公路五股至汐止高架段。",
+      "source": "https://www.taipeifreewaymarathon.com/pages.php?id=2&mcid=2",
+      "description": "個人全馬與半馬依大會競賽規程。四人接力另有獨立組別規程。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
@@ -58415,18 +58367,248 @@
         {
           "start": "2027-03-07",
           "end": "2027-03-07",
-          "time": "各組依大會競賽規程"
+          "time": "全馬 05:30、半馬 05:40 起跑"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1610-01",
+      "title": "T-ARA ENCORE FAN-CON TOUR IN TAIPEI（桃園巨蛋，2027/1/16）",
+      "city": "桃園市",
+      "venue": "桃園市立綜合體育館（桃園巨蛋）",
+      "address": "桃園市桃園區三民路一段1號",
+      "lat": 24.995,
+      "lng": 121.32278,
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time": "17:00 開演（16:00 入場）",
+      "price": "一般票 NT$3,680–6,280，身障席 NT$2,990",
+      "source": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IWY82L",
+      "description": "桃園市立綜合體育館（桃園巨蛋）。場次、售票與異動依來源公告。",
+      "categories": [
+        "歌手演出"
+      ],
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T16:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "17:00 開演（16:00 入場）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1610-02",
+      "title": "2027 SEO EUNKWANG CONCERT <LIGHTS ON> in Taipei（Legacy TERA，2027/1/16）",
+      "city": "台北市",
+      "venue": "Legacy TERA",
+      "address": "台北市南港區市民大道八段99號",
+      "lat": 25.051504,
+      "lng": 121.598071,
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time": "18:00 開演",
+      "price": "一般票 NT$3,980–5,980，愛心席 NT$2,490",
+      "source": "https://oaklight.kktix.cc/events/e8dd2b02",
+      "description": "Legacy TERA。場次、售票與異動依來源公告。",
+      "categories": [
+        "歌手演出"
+      ],
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T16:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "18:00 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1610-04",
+      "title": "KATSEYE: THE WILDWORLD TOUR（桃園會展中心，2027/2/14）",
+      "city": "桃園市",
+      "venue": "桃園會展中心",
+      "address": "桃園市中壢區領航北路一段99號",
+      "lat": 25.0033,
+      "lng": 121.2008,
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "time": "18:00 開演",
+      "price": "依拓元售票公告",
+      "source": "https://tixcraft.com/activity/detail/27_katseye",
+      "description": "桃園會展中心。場次、售票與異動依來源公告。",
+      "categories": [
+        "歌手演出"
+      ],
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T16:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-14",
+          "time": "18:00 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1610-05",
+      "title": "NEXZ 1ST ASIA TOUR <SAUCIN' THE WORLD> IN TAIPEI（Zepp New Taipei，2027/2/20）",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "address": "新北市新莊區新北大道四段3號8樓",
+      "lat": 25.05986332,
+      "lng": 121.44938279,
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "time": "19:00 開演",
+      "price": "依拓元售票公告",
+      "source": "https://tixcraft.com/activity/detail/27_nexz",
+      "description": "Zepp New Taipei。場次、售票與異動依來源公告。",
+      "categories": [
+        "歌手演出"
+      ],
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T16:10:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "19:00 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1640-02",
+      "title": "2027 IU WORLD TOUR CONCERT <A Known Person> IN KAOHSIUNG（高雄國家體育場，2027/2/13–2/14）",
+      "city": "高雄市",
+      "venue": "高雄國家體育場（世運主場館）",
+      "address": "高雄市左營區世運大道100號",
+      "lat": 22.7023314,
+      "lng": 120.2946956,
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "time": "兩場均 18:30 開演",
+      "price": "一般票 NT$2,980–7,980，身障席 NT$3,990；全場實名制",
+      "source": "https://tixcraft.com/activity/detail/27_iu",
+      "description": "高雄國家體育場（世運主場館）。場次、售票與異動依來源公告。",
+      "categories": [
+        "歌手演出"
+      ],
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T16:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "兩場均 18:30 開演"
+        },
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-14",
+          "time": "兩場均 18:30 開演"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1640-04",
+      "title": "水曜日のカンパネラ live in Taipei 2027（Zepp New Taipei，2027/3/5）",
+      "city": "新北市",
+      "venue": "Zepp New Taipei",
+      "address": "新北市新莊區新北大道四段3號8樓",
+      "lat": 25.05986332,
+      "lng": 121.44938279,
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "time": "20:00 開演（19:00 入場）",
+      "price": "依 KKTIX 售票公告",
+      "source": "https://romanticoffice.kktix.cc/events/wednesdaycampanella2027",
+      "description": "Zepp New Taipei。場次、售票與異動依來源公告。",
+      "categories": [
+        "歌手演出"
+      ],
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T16:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-05",
+          "end": "2027-03-05",
+          "time": "20:00 開演（19:00 入場）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261227-1640-05",
+      "title": "2027臺南古都國際半程馬拉松（永華市政中心，2027/3/7）",
+      "city": "台南市",
+      "venue": "永華市政中心南島路",
+      "address": "台南市安平區永華路二段6號",
+      "lat": 22.99226402,
+      "lng": 120.18347473,
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "time": "各組起跑時間依大會公告",
+      "price": "依大會公告",
+      "source": "https://www.tainan.gov.tw/news_content.aspx?n=13370&s=8835203&sms=9748",
+      "description": "永華市政中心南島路。場次、售票與異動依來源公告。",
+      "categories": [
+        "休閒",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-27T16:40:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-07",
+          "end": "2027-03-07",
+          "time": "各組起跑時間依大會公告"
         }
       ]
     }
   ],
   "sourceFreshness": {
     "tourism": {
-      "status": "ok",
+      "status": "stale",
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     },
     "culture": {
-      "status": "ok",
+      "status": "stale",
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },

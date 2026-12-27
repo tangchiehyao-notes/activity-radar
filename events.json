@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T22:45:00+08:00",
+  "generatedAt": "2026-12-27T23:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -60353,6 +60353,68 @@
           "start": "2026-12-24",
           "end": "2027-01-17",
           "time": "11:00–19:00"
+        }
+      ]
+    },
+    {
+      "id": "pier2-exhibition-2034",
+      "title": "MOOMIN冬日星空（Winter Star）",
+      "city": "高雄市",
+      "venue": "駁二藝術特區大勇區 P3 倉庫",
+      "address": "高雄市鹽埕區大勇路1號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-23",
+      "end": "2027-03-09",
+      "time": "展場開放時段依場館公告",
+      "description": "以冬日追星為主題的姆明快閃。",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "入場費待確認",
+      "source": "https://www.en.pier2.org/exhibition/info/2034/",
+      "sourceKind": "official",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-27T23:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2027-03-09",
+          "time": "展場開放時段依場館公告"
+        }
+      ]
+    },
+    {
+      "id": "pier2-exhibition-2038",
+      "title": "Life with Pingu 快閃店",
+      "city": "高雄市",
+      "venue": "駁二藝術特區大勇區 P3 倉庫",
+      "address": "高雄市鹽埕區大勇路1號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-23",
+      "end": "2027-03-09",
+      "time": "展場開放時段依場館公告",
+      "description": "以企鵝 Pingu 日常為主題的快閃店。",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "入場費待確認",
+      "source": "https://www.en.pier2.org/exhibition/info/2038/",
+      "sourceKind": "official",
+      "official": true,
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-27T23:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-23",
+          "end": "2027-03-09",
+          "time": "展場開放時段依場館公告"
         }
       ]
     }

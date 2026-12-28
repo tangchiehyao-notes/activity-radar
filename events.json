@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T18:45:00+08:00",
+  "generatedAt": "2026-12-28T19:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -61412,6 +61412,106 @@
           "start": "2027-01-16",
           "end": "2027-01-17",
           "time": "10:30-17:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261228-1940-03",
+      "title": "2027耀動高樹・六堆騰飛馬拉松（高樹新豐親水公園，2027/2/27）",
+      "city": "屏東縣",
+      "venue": "高樹鄉新豐親水公園",
+      "address": "屏東縣高樹鄉新豐親水公園",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time": "05:00–14:00",
+      "categories": [
+        "戶外",
+        "休閒"
+      ],
+      "categoryVerified": true,
+      "price": "5K NT$600／10K NT$900／22K NT$1,000／全馬 NT$1,200；10K、22K、全馬另收可退晶片押金 NT$100",
+      "sourceKind": "ticket",
+      "official": true,
+      "source": "https://www.joinnow.com.tw/about.php?cnt_id=154&type=1",
+      "description": "高樹鄉公所主辦，12/31 網路報名截止。全馬與 22K 06:00、10K 06:05、5K 06:15 起跑；郵寄費與資格依簡章。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T19:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-27",
+          "end": "2027-02-27",
+          "time": "05:00–14:00"
+        }
+      ]
+    },
+    {
+      "id": "host-ctrun-366",
+      "title": "2027 咖波歡樂跑跑派對・新北場",
+      "city": "新北市",
+      "venue": "蘆洲微風運河廣場",
+      "address": "新北市蘆洲區微風運河廣場",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "06:30–10:00",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "06:30–10:00"
+        }
+      ],
+      "categories": [
+        "親子",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "price": "報名費 NT$1,280／1,980；物資郵寄另計",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.ctrun.com.tw/Activity?EventMain_ID=366",
+      "description": "全統主辦 3.5K。報名已於 2026/10/22 提前截止。07:30–08:30 分梯起跑，09:30 賽道關閉。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T19:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1940-02",
+      "title": "玉溪好彩頭・蘿蔔開趴趣",
+      "city": "花蓮縣",
+      "venue": "玉里長良里離家出走民宿前方田區",
+      "address": "花蓮縣玉里鎮長良里（長良國小往北）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "09:00 開始報到",
+      "categories": [
+        "親子",
+        "地方節慶",
+        "美食"
+      ],
+      "categoryVerified": true,
+      "price": "報名費每人 NT$100，含餐券，限額 300 人",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.beclass.com/rid=315295f6b2100914ad4d",
+      "description": "玉溪地區農會主辦，大人小孩均須報名。線上報名者到田區報到繳費；加開食農手作另行報名付費，名額依農會公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T19:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "09:00起"
         }
       ]
     }

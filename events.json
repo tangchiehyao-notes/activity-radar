@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T11:45:00+08:00",
+  "generatedAt": "2026-12-28T13:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -19767,34 +19767,37 @@
     },
     {
       "id": "hunt-20261212-1400-11",
-      "title": "2027臺中最強跨年夜",
+      "title": "2027台中最強跨年夜（水湳中央公園）",
       "city": "台中市",
       "venue": "水湳中央公園",
-      "address": "台中市水湳中央公園",
+      "address": "台中市西屯區中科路2966號",
       "categories": [
-        "歌手演出"
+        "歌手演出",
+        "表演",
+        "跨年"
       ],
-      "source": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=652140",
+      "source": "https://www.taichung.gov.tw/8868/8872/9962/3436047",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
         {
           "start": "2026-12-31",
           "end": "2027-01-01",
-          "time": "18:00-01:00"
+          "time": "18:00–01:00"
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "official",
       "priority": 0,
-      "verifiedAt": "2026-12-12T14:05:00+08:00",
+      "verifiedAt": "2026-12-28T13:45:00+08:00",
       "categoryVerified": true,
-      "time": "18:00-隔日01:00",
-      "description": "周湯豪、理想混蛋、美秀集團、icyball冰球樂團等接力演出7小時，免費戶外晚會並同步直播。（Muse 14:00 獵集核實）",
+      "time": "12/31 18:00–2027/1/1 01:00",
+      "description": "水湳中央公園 12/31 18:00 至翌日 01:00。臺中市觀光旅遊網未載入場費；觀光署資料欄與媒體報導互異，費用依主辦公告。",
       "lat": 24.1879889,
       "lng": 120.6532694,
-      "poster": null
+      "poster": null,
+      "price": "入場費待確認"
     },
     {
       "id": "hunt-20261212-1400-12",
@@ -37273,7 +37276,7 @@
     },
     {
       "id": "hunt-20261217-1510-01",
-      "title": "2027 IU WORLD TOUR CONCERT IN KAOHSIUNG",
+      "title": "2027 IU WORLD TOUR CONCERT <A Known Person> IN KAOHSIUNG（高雄國家體育場，2027/2/13–2/14）",
       "city": "高雄市",
       "venue": "高雄國家體育場（世運主場館）",
       "address": "高雄市左營區世運大道100號",
@@ -37281,31 +37284,32 @@
       "lng": 120.2946956,
       "start": "2027-02-13",
       "end": "2027-02-14",
-      "time": "18:30",
+      "time": "兩場均 18:30 開演",
       "categories": [
         "演唱會",
-        "音樂"
+        "音樂",
+        "歌手演出"
       ],
-      "price": "未確認（主辦iMe TW尚未公布票價；12/25會員優先購、12/26拓元全面開賣）",
-      "sourceKind": "media",
-      "official": false,
-      "source": "https://www.nownews.com/news/6900237",
-      "description": "NOWnews＋TVBS／台視雙來源一致（EDAM官方巡演公告）：2027/2/13–14 18:30高雄世運，主辦iMe TW。座標查證世運主場館點位。",
+      "price": "一般票 NT$2,980–7,980；輪椅席 NT$3,990；已驗證的非輪椅身障票按開售區票面半價；每張另加 NT$200 系統服務費。",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://tixcraft.com/activity/detail/27_iu",
+      "description": "拓元公告兩場同為 18:30 開演、全場實名制。1F-E06–E10 暫不販售；實際可售區及身障資格依拓元公告。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-17T15:10:00+08:00",
+      "verifiedAt": "2026-12-28T13:45:00+08:00",
       "sessions": [
         {
           "start": "2027-02-13",
           "end": "2027-02-13",
-          "time": "18:30"
+          "time": "兩場均 18:30 開演"
         },
         {
           "start": "2027-02-14",
           "end": "2027-02-14",
-          "time": "18:30"
+          "time": "兩場均 18:30 開演"
         }
       ]
     },
@@ -54562,39 +54566,6 @@
       ]
     },
     {
-      "id": "hunt-20261224-1740-01",
-      "title": "2027台中最強跨年夜（水湳中央公園）",
-      "city": "台中市",
-      "venue": "水湳中央公園",
-      "address": "台中市西屯區中科路2966號",
-      "lat": 24.1879889,
-      "lng": 120.6532694,
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "time": "12/31 18:00–2027/1/1 01:00",
-      "categories": [
-        "表演",
-        "跨年"
-      ],
-      "price": "免費入場（台中觀光旅遊網官方頁明示）",
-      "sourceKind": "official",
-      "official": true,
-      "source": "https://www.taichung.gov.tw/8868/8872/9962/3436047",
-      "description": "臺中市政府官方原文（來源標準第1腿）：12/31晚間水湳中央公園，20組卡司、180秒1888發煙火，18:00–01:00；免費入場依台中觀光旅遊網官方頁。座標沿用池內同場館水湳中央公園座標。",
-      "categoryVerified": true,
-      "poster": null,
-      "priority": 0,
-      "status": "scheduled",
-      "verifiedAt": "2026-12-24T17:40:00+08:00",
-      "sessions": [
-        {
-          "start": "2026-12-31",
-          "end": "2027-01-01",
-          "time": "18:00–01:00"
-        }
-      ]
-    },
-    {
       "id": "hunt-20261224-1740-02",
       "title": "FOREVER YOUNG 2627’ 樂團跨年演唱會（文心森林公園圓滿戶外劇場）",
       "city": "台中市",
@@ -58500,43 +58471,6 @@
       ]
     },
     {
-      "id": "hunt-20261227-1640-02",
-      "title": "2027 IU WORLD TOUR CONCERT <A Known Person> IN KAOHSIUNG（高雄國家體育場，2027/2/13–2/14）",
-      "city": "高雄市",
-      "venue": "高雄國家體育場（世運主場館）",
-      "address": "高雄市左營區世運大道100號",
-      "lat": 22.7023314,
-      "lng": 120.2946956,
-      "start": "2027-02-13",
-      "end": "2027-02-14",
-      "time": "兩場均 18:30 開演",
-      "price": "一般票 NT$2,980–7,980，身障席 NT$3,990；全場實名制",
-      "source": "https://tixcraft.com/activity/detail/27_iu",
-      "description": "高雄國家體育場（世運主場館）。場次、售票與異動依來源公告。",
-      "categories": [
-        "歌手演出"
-      ],
-      "categoryVerified": true,
-      "sourceKind": "official",
-      "official": true,
-      "poster": null,
-      "priority": 0,
-      "status": "scheduled",
-      "verifiedAt": "2026-12-27T16:40:00+08:00",
-      "sessions": [
-        {
-          "start": "2027-02-13",
-          "end": "2027-02-13",
-          "time": "兩場均 18:30 開演"
-        },
-        {
-          "start": "2027-02-14",
-          "end": "2027-02-14",
-          "time": "兩場均 18:30 開演"
-        }
-      ]
-    },
-    {
       "id": "hunt-20261227-1640-04",
       "title": "水曜日のカンパネラ live in Taipei 2027（Zepp New Taipei，2027/3/5）",
       "city": "新北市",
@@ -60632,6 +60566,84 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-28T11:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1240-02",
+      "title": "Legacy Presents【2026都市女聲】Haezee黃瑋昕《SOFT CHAOS 失序是種浪漫》台北場（2027/1/29）",
+      "city": "台北市",
+      "venue": "Legacy Taipei 音樂展演空間",
+      "address": "台北市中正區八德路一段1號（華山1914中五館）",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "time": "19:30開演",
+      "categories": [
+        "演唱會",
+        "音樂"
+      ],
+      "categoryVerified": true,
+      "price": "預售1,300元、雙人套票2,300元、VIP1,600元、現場1,500元、身障650元；iNDIEVOX售票",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.indievox.com/activity/detail/27_iv04329a5",
+      "description": "18:30 開放入場，19:30 開演。全區對號入座，票種與售票狀態依 iNDIEVOX 公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T13:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1240-03",
+      "title": "Legacy Presents【2026都市女聲】Haezee黃瑋昕《SOFT CHAOS 失序是種浪漫》台中場（2027/1/31）",
+      "city": "台中市",
+      "venue": "Legacy Taichung 音樂展演空間",
+      "address": "台中市西屯區安和路117號",
+      "lat": 24.176545,
+      "lng": 120.623256,
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "time": "19:00開演",
+      "categories": [
+        "演唱會",
+        "音樂"
+      ],
+      "categoryVerified": true,
+      "price": "預售1,300元、雙人套票2,300元、VIP1,600元、現場1,500元、身障650元；iNDIEVOX售票",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.indievox.com/activity/detail/27_iv0433021",
+      "description": "18:00 開放入場，19:00 開演。全區對號入座，票種與售票狀態依 iNDIEVOX 公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T13:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1340-01",
+      "title": "2027新北年貨市集（中和四號公園，2027/1/16–1/17）",
+      "city": "新北市",
+      "venue": "中和四號公園 國立臺灣圖書館勵學廣場",
+      "address": "新北市中和區中安街85號（國立臺灣圖書館）",
+      "lat": 25.001427,
+      "lng": 121.51268,
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "11:00–19:00",
+      "categories": [
+        "市集",
+        "年貨"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.economic.ntpc.gov.tw/Api/News/Page?id=9347",
+      "description": "新北市政府經濟發展局簡章第 1 頁列 1/16–17 每日 11:00–19:00，於國立臺灣圖書館四號公園勵學廣場；簡章費用為攤位費，訪客入場費未載。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T13:45:00+08:00"
     }
   ],
   "sourceFreshness": {

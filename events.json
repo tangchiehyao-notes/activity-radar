@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T22:45:00+08:00",
+  "generatedAt": "2026-12-28T23:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -19809,7 +19809,7 @@
         "歌手演出",
         "煙火"
       ],
-      "source": "https://www.businessweekly.com.tw/style/blog/3023712",
+      "source": "https://information.yunlin.gov.tw/News_Content.aspx?n=478&s=617180&sms=9257",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
@@ -19820,16 +19820,17 @@
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "government",
       "priority": 0,
-      "verifiedAt": "2026-12-12T14:05:00+08:00",
+      "verifiedAt": "2026-12-28T23:45:00+08:00",
       "categoryVerified": true,
       "time": "19:00-隔日00:40",
-      "description": "陳勢安、李千娜、卓文萱、蕭秉治、理想混蛋等9組演出，倒數施放210秒高空煙火，免費。（Muse 14:00 獵集核實）",
+      "description": "雲林縣政府舉辦，12/31 19:00 在斗六膨鼠森林公園開演。莿桐鄉公所轉知免費入場，至 1/1 00:40 結束。",
       "lat": 23.69699884,
       "lng": 120.53049213,
-      "poster": null
+      "poster": null,
+      "price": "免費入場"
     },
     {
       "id": "hunt-20261212-1400-13",

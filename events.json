@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T19:45:00+08:00",
+  "generatedAt": "2026-12-28T20:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -61514,6 +61514,65 @@
           "time": "09:00起"
         }
       ]
+    },
+    {
+      "id": "host-lohas-spil-2027",
+      "title": "2027 矽品半程馬拉松・迎風前行 科技領航",
+      "city": "彰化縣",
+      "venue": "矽品二林廠前",
+      "address": "彰化縣二林鎮中科二林大道二段177號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "05:00–10:30",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "05:00–10:30"
+        }
+      ],
+      "categories": [
+        "戶外",
+        "運動"
+      ],
+      "categoryVerified": true,
+      "official": true,
+      "sourceKind": "host",
+      "source": "https://lohasnet.tw/SPIL2027/",
+      "description": "樂活資訊服務主辦。05:00 報到；21K 06:30、10K 06:40、6K 06:50 起跑。10/2 已公告額滿提前截止，不接受現場報名。南彰化組另有設籍限制。",
+      "price": "一般組 NT$800–1,100，永續組 NT$690–990；南彰化限定組免報名費；各組晶片押金 NT$100",
+      "status": "scheduled",
+      "poster": null,
+      "priority": 0,
+      "verifiedAt": "2026-12-28T20:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1940-01",
+      "title": "2027 芬饗農食典・千人尋寶玉一起拔彩頭",
+      "city": "彰化縣",
+      "venue": "芬園寶藏寺",
+      "address": "彰化縣芬園鄉寶藏寺",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "",
+      "categories": [
+        "親子",
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "official": true,
+      "sourceKind": "government",
+      "source": "https://www.chcg.gov.tw/DTO/agriculture/03bulletin/bulletin04_con.aspx?bull_id=443756",
+      "description": "彰化縣農業處官方活動日曆列 1/9 於芬園寶藏寺。拔蘿蔔報名、入田資格與入場時段請以農會公告為準。",
+      "price": "未確認",
+      "poster": null,
+      "status": "scheduled",
+      "priority": 0,
+      "verifiedAt": "2026-12-28T20:45:00+08:00"
     }
   ],
   "sourceFreshness": {

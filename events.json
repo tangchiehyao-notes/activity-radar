@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T16:45:00+08:00",
+  "generatedAt": "2026-12-28T17:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -61240,6 +61240,121 @@
           "time": "11:00–17:30"
         }
       ]
+    },
+    {
+      "id": "hunt-20261228-1740-02",
+      "title": "花蓮文創園區釀市集（第7棟簷廊，2027/1/2–1/3）",
+      "city": "花蓮縣",
+      "venue": "花蓮文化創意產業園區第7棟簷廊",
+      "address": "花蓮縣花蓮市中華路144號",
+      "lat": 23.976242,
+      "lng": 121.60485,
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "time": "11:00-17:00",
+      "categories": [
+        "市集",
+        "文創"
+      ],
+      "categoryVerified": true,
+      "price": "免費參觀，商品消費另計",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://hualien1913.nat.gov.tw/2026/05/%e7%ac%ac7%e6%a3%9f%e7%b0%b7%e5%bb%8a%e3%80%8110%e5%8f%8a11%e6%a3%9f%e7%a9%bf%e5%bb%8a-%e9%87%80%e5%b8%82%e9%9b%86/",
+      "description": "園區固定週六、日 11:00–17:00 開放參觀，連假異動依園區公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T17:45:00+08:00"
+    },
+    {
+      "id": "host-pier2-2064-spring",
+      "title": "2027 駁二小夜埕・春節場",
+      "city": "高雄市",
+      "venue": "大勇區駁遊路及大義區紅磚廊道",
+      "address": "高雄市鹽埕區駁二藝術特區",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-06",
+      "end": "2027-02-10",
+      "time": "14:00–22:00，末日 20:00 結束",
+      "sessions": [
+        {
+          "start": "2027-02-06",
+          "end": "2027-02-06",
+          "time": "14:00–22:00"
+        },
+        {
+          "start": "2027-02-07",
+          "end": "2027-02-07",
+          "time": "14:00–22:00"
+        },
+        {
+          "start": "2027-02-08",
+          "end": "2027-02-08",
+          "time": "14:00–22:00"
+        },
+        {
+          "start": "2027-02-09",
+          "end": "2027-02-09",
+          "time": "14:00–22:00"
+        },
+        {
+          "start": "2027-02-10",
+          "end": "2027-02-10",
+          "time": "14:00–20:00"
+        }
+      ],
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://pier2.khcc.gov.tw/activity/info/2064/",
+      "description": "大勇區駁遊路及大義區紅磚廊道。市集、音樂及露天電影細項以場館公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T17:45:00+08:00"
+    },
+    {
+      "id": "host-pier2-2064-valentine",
+      "title": "2027 駁二小夜埕・情人節場",
+      "city": "高雄市",
+      "venue": "大義區紅磚廊道",
+      "address": "高雄市鹽埕區駁二藝術特區",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "time": "14:00–22:00，末日 20:00 結束",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "14:00–22:00"
+        },
+        {
+          "start": "2027-02-14",
+          "end": "2027-02-14",
+          "time": "14:00–20:00"
+        }
+      ],
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://pier2.khcc.gov.tw/activity/info/2064/",
+      "description": "大義區紅磚廊道。市集、音樂及露天電影細項以場館公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T17:45:00+08:00"
     }
   ],
   "sourceFreshness": {

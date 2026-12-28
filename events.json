@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T20:45:00+08:00",
+  "generatedAt": "2026-12-28T21:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -61541,12 +61541,12 @@
       "official": true,
       "sourceKind": "host",
       "source": "https://lohasnet.tw/SPIL2027/",
-      "description": "樂活資訊服務主辦。05:00 報到；21K 06:30、10K 06:40、6K 06:50 起跑。10/2 已公告額滿提前截止，不接受現場報名。南彰化組另有設籍限制。",
-      "price": "一般組 NT$800–1,100，永續組 NT$690–990；南彰化限定組免報名費；各組晶片押金 NT$100",
+      "description": "樂活資訊服務主辦。05:00 起為大會流程與寄物時段；國內跑者收到郵寄物資即完成報到，當日無須另行檢錄。21K 06:30、10K 06:40、6K 06:50 起跑。10/2 已公告額滿提前截止，不接受現場報名。南彰化組有設籍限制。",
+      "price": "一般組 NT$800–1,100，永續組 NT$690–990；南彰化限定組免報名費。各組晶片押金 NT$100、每筆訂單行政費 NT$30、郵資依人數另計。",
       "status": "scheduled",
       "poster": null,
       "priority": 0,
-      "verifiedAt": "2026-12-28T20:45:00+08:00"
+      "verifiedAt": "2026-12-28T21:45:00+08:00"
     },
     {
       "id": "hunt-20261228-1940-01",
@@ -61573,6 +61573,58 @@
       "status": "scheduled",
       "priority": 0,
       "verifiedAt": "2026-12-28T20:45:00+08:00"
+    },
+    {
+      "id": "gov-chcg-443756-jinling",
+      "title": "116年金陵花海節活動",
+      "city": "彰化縣",
+      "venue": "秀水鄉金陵村",
+      "address": "彰化縣秀水鄉金陵村",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "",
+      "price": "未確認",
+      "categories": [
+        "戶外",
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "official": true,
+      "sourceKind": "government",
+      "source": "https://www.chcg.gov.tw/DTO/agriculture/03bulletin/bulletin04_con.aspx?bull_id=443756",
+      "description": "彰化縣農業處活動日曆確認日期及場地，時段與費用依當期主辦公告。",
+      "status": "scheduled",
+      "poster": null,
+      "priority": 0,
+      "verifiedAt": "2026-12-28T21:45:00+08:00"
+    },
+    {
+      "id": "gov-chcg-443756-yang",
+      "title": "2027花漾彰化・羊羊得意",
+      "city": "彰化縣",
+      "venue": "彰草路123巷旁農田",
+      "address": "彰化縣彰化市彰草路123巷旁農田",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time": "",
+      "price": "未確認",
+      "categories": [
+        "戶外",
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "official": true,
+      "sourceKind": "government",
+      "source": "https://www.chcg.gov.tw/DTO/agriculture/03bulletin/bulletin04_con.aspx?bull_id=443756",
+      "description": "彰化縣農業處活動日曆確認日期及場地，時段與費用依當期主辦公告。",
+      "status": "scheduled",
+      "poster": null,
+      "priority": 0,
+      "verifiedAt": "2026-12-28T21:45:00+08:00"
     }
   ],
   "sourceFreshness": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T00:45:00+08:00",
+  "generatedAt": "2026-12-29T02:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -18945,33 +18945,34 @@
       "title": "歌舞昇屏High歌之夜（屏東跨年晚會）",
       "city": "屏東縣",
       "venue": "屏東縣立體育館前草地",
-      "address": "",
+      "address": "屏東縣屏東市仁愛路",
       "categories": [
         "歌手演出",
         "市集",
         "地方節慶"
       ],
-      "source": "https://www.gvm.com.tw/article/135255",
+      "source": "https://www.cultural.pthg.gov.tw/News_Content.aspx?n=9C6E8D7A342226DD&s=167E5F808A260779&sms=5396A4BABF66F441",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
         {
           "start": "2026-12-31",
           "end": "2027-01-01",
-          "time": "19:00-00:30；18:00起仁愛路美食與文創市集"
+          "time": "19:00–00:30"
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "government",
       "priority": 0,
-      "verifiedAt": "2026-12-12T13:05:00+08:00",
+      "verifiedAt": "2026-12-29T02:45:00+08:00",
       "categoryVerified": true,
-      "time": "19:00-00:30；18:00起仁愛路美食與文創市集",
-      "description": "屏東縣府跨年晚會，李聖傑、曹雅雯等16組演出，18:00起上百攤美食文創市集。新聞頁未載入場費，市集消費另計。（Muse 13:00 獵集核實）",
+      "time": "19:00–00:30；18:00起仁愛路美食與文創市集",
+      "description": "12月31日18:00起仁愛路美食與文創市集，19:00在屏東縣立體育館前草地開演，至翌日00:30。李聖傑、曹雅雯等16組演出。入場費未確認，市集消費依攤位。",
       "lat": 22.676061,
       "lng": 120.492847,
-      "poster": null
+      "poster": null,
+      "price": "未確認"
     },
     {
       "id": "hunt-20261212-1300-08",

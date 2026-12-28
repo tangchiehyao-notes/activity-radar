@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T08:45:00+08:00",
+  "generatedAt": "2026-12-28T10:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -56015,14 +56015,14 @@
       ],
       "categoryVerified": true,
       "price": "免費入場",
-      "sourceKind": "editorial",
-      "official": false,
-      "source": "https://event.aire.tw/e/cyeim6vrpf-%E5%BC%97%E9%87%91-%E6%A3%AE-%E5%B8%82%E9%9B%86-%E6%B8%AF%E9%83%BD%E6%8B%BE%E7%89%A9",
-      "description": "天天找好玩摘自駁二官網（pier2.khcc.gov.tw）列弗金.森市集｜港都拾物2027/1/1–1/3 14:00–20:00於駁二蓬萊區戶外廣場、免費參加；集時通2027年1月懶人包亦列同場，雙獨立來源確認（來源標準第3腿）。座標依駁二蓬萊區既有精確匹配。異動以主辦公告為準。",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.jp.pier2.org/activity/info/2057/",
+      "description": "駁二活動專頁列 1/1–1/3 每日 14:00–20:00，蓬萊區戶外廣場，免票。開放時間以駁二活動專頁及現場公告為準。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-26T11:10:00+08:00"
+      "verifiedAt": "2026-12-28T10:45:00+08:00"
     },
     {
       "id": "hunt-20261226-1110-03",
@@ -60557,6 +60557,31 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-28T08:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-0940-02",
+      "title": "弗金.森 市集｜港都拾物（駁二蓬萊區，2027/1/9–1/10）",
+      "city": "高雄市",
+      "venue": "駁二藝術特區蓬萊區戶外廣場",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "14:00–20:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.jp.pier2.org/activity/info/2058/",
+      "description": "駁二活動專頁列 1/9–1/10 每日 14:00–20:00，蓬萊區戶外廣場，免票。主辦招商行事曆列 13:00 起，訪客請以駁二活動專頁及現場公告為準。精確座標待核。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T10:45:00+08:00"
     }
   ],
   "sourceFreshness": {

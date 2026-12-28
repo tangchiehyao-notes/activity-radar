@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T06:45:00+08:00",
+  "generatedAt": "2026-12-28T08:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -54776,15 +54776,15 @@
         "表演"
       ],
       "price": "未確認",
-      "sourceKind": "media",
-      "official": false,
-      "source": "https://ttt.hsnews.com.tw/tourism-and-cuisine/ba-zu-le-wu-tuan-wen-quan-xiang-jie-li-zhi-ben-xi-pan-kua-nian-wan-hui-12-31-deng-chang.html",
-      "description": "台東最速報＋瘋台灣（旅奇傳媒）雙來源確認同一活動（來源標準第3腿）：交通部觀光署指導、臺東縣知本溫泉觀光發展促進協會主辦，12/31知本溪畔廣場（忠義堂廣場）特色市集16:00起、八組樂舞團音樂會20:00–翌日00:30，跨年煙火。票價／入場方式未確認，不寫免費；場館無名稱＋地址雙吻合座標來源，座標留null不猜。",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.taiwanhotspring.net/News-Content.aspx?a=4336&fromCnt=0&l=1&listid=4&p=2",
+      "description": "交通部觀光署公告：12/31 在知本溪畔廣場舉辦，市集 16:00、音樂會 20:00 開始，兩者皆至 1/1 00:30。八組樂舞團演出，並有跨年煙火。入場費與精確座標待確認。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-24T19:40:00+08:00",
+      "verifiedAt": "2026-12-28T08:45:00+08:00",
       "sessions": [
         {
           "start": "2026-12-31",
@@ -60448,6 +60448,115 @@
           "time": "週一至週五 10:00–19:00，週六至週日 10:00–20:00，春節 10:00–20:00，除夕 10:00–17:00。其他國定假日依主辦公告。"
         }
       ]
+    },
+    {
+      "id": "hunt-20261228-0810-01",
+      "title": "COLOR CODE《THE FIRST PALETTE WINTER IN TAIPEI》（杰克音樂 Jack's Studio，2026/12/24–2027/1/6）",
+      "city": "台北市",
+      "venue": "杰克音樂 Jack's Studio",
+      "address": "臺北市萬華區昆明街76號B1",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-24",
+      "end": "2027-01-06",
+      "time": "分日場次，開演時間見售票頁",
+      "categories": [
+        "音樂",
+        "演唱會"
+      ],
+      "categoryVerified": true,
+      "price": "預售 NT$1,000、現場 NT$1,100；12/24 首場免費，12/25–1/5 首次觀賞限免費一次",
+      "sourceKind": "ticket",
+      "official": true,
+      "source": "https://jackartzone.kktix.cc/events/colorcodetaipei2026?locale=zh-TW",
+      "description": "韓國團體 COLOR CODE 台北演出。首次觀賞資格含過往免費公演與海外場次，實際入場及票況以售票頁為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "14:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "14:00／19:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "13:30／18:30"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "13:30／18:30"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "14:00／19:00"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "14:00／19:00"
+        },
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "14:00／19:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "13:30／18:30"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "13:30／18:30"
+        },
+        {
+          "start": "2027-01-05",
+          "end": "2027-01-05",
+          "time": "14:00／19:00"
+        },
+        {
+          "start": "2027-01-06",
+          "end": "2027-01-06",
+          "time": "14:00／19:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261228-0810-02",
+      "title": "2027新北都會國際半程馬拉松（新北大都會公園，2027/1/3）",
+      "city": "新北市",
+      "venue": "新北大都會公園（近熊猴森樂園草坪）",
+      "address": "新北市三重區疏洪東路一段",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "05:30 開放寄物；21K 06:30、4.5K 06:45、10.5K 06:55 起跑；10:00 賽道關閉",
+      "categories": [
+        "運動",
+        "路跑"
+      ],
+      "categoryVerified": true,
+      "price": "21K NT$1,180、10.5K NT$1,080、4.5K NT$980，另晶片押金 NT$100；報名已截止",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.ctrun.com.tw/Activity/?EventMain_ID=363",
+      "description": "全統運動主辦，1/3 在新北大都會公園近熊猴森樂園草坪舉行，2026/10/15 已提前截止報名。集合點精確座標待核。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T08:45:00+08:00"
     }
   ],
   "sourceFreshness": {

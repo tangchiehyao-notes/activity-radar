@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T02:45:00+08:00",
+  "generatedAt": "2026-12-29T03:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -54479,27 +54479,27 @@
       "lng": 120.480353,
       "start": "2026-12-31",
       "end": "2027-01-01",
-      "time": "12/31 17:30–1/1 00:30；煙火19:05（180秒）及00:00（360秒）",
+      "time": "12/31 15:00活動開始；17:30在地演出、19:00主舞台；節目至1/1 00:06",
       "categories": [
         "歌手演出",
         "煙火",
         "節慶"
       ],
-      "price": "未確認（來源未載票價）",
-      "sourceKind": "media",
-      "official": false,
-      "source": "https://www.chinatimes.com/realtimenews/20261223000007-260405",
-      "description": "中時新聞網＋商業周刊雙來源一致（來源標準第3腿）：12/31 17:30–1/1 00:30大鵬灣國際賽車場，羅時豐、黃美珍、熊仔等演出，19:05開幕煙火180秒、00:00跨年煙火360秒。座標經大鵬灣國際賽車場名稱＋東港鎮地址雙吻合查證。",
+      "price": "免費",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://donggang.foxpro.com.tw/",
+      "description": "東港鎮公所主辦。19:05開場煙火、20:45無人機展演，1/1 00:00–00:06跨年煙火。羅時豐、黃美珍、熊仔等演出。免費接駁17:30至翌日01:30。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-24T16:10:00+08:00",
+      "verifiedAt": "2026-12-29T03:45:00+08:00",
       "sessions": [
         {
           "start": "2026-12-31",
           "end": "2027-01-01",
-          "time": "17:30–00:30"
+          "time": "15:00–00:06"
         }
       ]
     },

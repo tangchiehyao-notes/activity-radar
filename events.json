@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T15:45:00+08:00",
+  "generatedAt": "2026-12-28T16:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -61202,6 +61202,44 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-28T15:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1640-02",
+      "title": "2027濕地日－坔市集（華山1914，2027/1/9–1/10）",
+      "city": "台北市",
+      "venue": "華山1914・華山劇場及忠孝三角",
+      "address": "臺北市中正區八德路一段1號（華山1914）",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "1/9 11:00–19:00；1/10 11:00–17:30",
+      "categories": [
+        "市集",
+        "文化"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.huashan1914.com/exhibition/2027濕地日坔市集－一方水土%20萬種生活",
+      "description": "內政部國家公園署主辦。華山劇場及忠孝三角免費入場；手作工作坊須另行報名，線上報名至1/4。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T16:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "11:00–19:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "11:00–17:30"
+        }
+      ]
     }
   ],
   "sourceFreshness": {

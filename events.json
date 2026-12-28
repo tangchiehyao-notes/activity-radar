@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T10:45:00+08:00",
+  "generatedAt": "2026-12-28T11:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -55990,14 +55990,14 @@
       ],
       "categoryVerified": true,
       "price": "未確認",
-      "sourceKind": "editorial",
-      "official": false,
-      "source": "https://circle-market.com/join",
-      "description": "圈圈市集（主辦招募頁）列初日拾光市集1/1起12:00–18:00於中原文創園區13倉（中壢區忠仁路33號）；集時通2027年1月懶人包列1/1–1/3同場，雙獨立來源確認（來源標準第3腿）。票價未載明標未確認；座標依中原文創園區既有精確匹配。異動以主辦公告為準。",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://circle-market.com/markets/central-plains-new-year-market-2027",
+      "description": "主辦圈圈市集公布 1/1–1/3 每日 12:00–18:00，於中原文創園區 13 倉（中壢區忠仁路 33 號）。訪客入場費未公布。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-26T11:10:00+08:00"
+      "verifiedAt": "2026-12-28T11:45:00+08:00"
     },
     {
       "id": "hunt-20261226-1110-02",
@@ -60582,6 +60582,56 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-28T10:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1110-01-extra-0116",
+      "title": "集光市 × 信義永春週末市集（1/16–1/17）",
+      "city": "台北市",
+      "venue": "永春市集（原愛買出入口旁、星巴克旁廣場）",
+      "address": "台北市信義區忠孝東路五段297號（星巴克旁廣場）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "13:00–20:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://jilightmarket.com/【集光市-x-信義永春｜2027-週末市集-一月場】品牌招/",
+      "description": "主辦集光市公告每日 13:00–20:00。場地為原愛買出入口旁、星巴克旁廣場；訪客入場費未公布。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T11:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1110-01",
+      "title": "集光市 × 信義永春週末市集（1/23–1/24）",
+      "city": "台北市",
+      "venue": "永春市集（原愛買出入口旁、星巴克旁廣場）",
+      "address": "台北市信義區忠孝東路五段297號（星巴克旁廣場）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "time": "13:00–20:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://jilightmarket.com/【集光市-x-信義永春｜2027-週末市集-一月場】品牌招/",
+      "description": "主辦集光市公告每日 13:00–20:00。場地為原愛買出入口旁、星巴克旁廣場；訪客入場費未公布。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T11:45:00+08:00"
     }
   ],
   "sourceFreshness": {

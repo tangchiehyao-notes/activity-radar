@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T17:45:00+08:00",
+  "generatedAt": "2026-12-28T18:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -25517,7 +25517,7 @@
     {
       "status": "scheduled",
       "priority": 0,
-      "verifiedAt": "2026-12-13T12:10:00+08:00",
+      "verifiedAt": "2026-12-28T18:45:00+08:00",
       "categoryVerified": true,
       "poster": null,
       "title": "2026光映淡水",
@@ -25527,21 +25527,21 @@
         "燈光秀",
         "市集"
       ],
-      "source": "https://udn.com/news/story/6963/9905779",
+      "source": "https://newtaipei.travel/zh-tw/calendar/detail/4155",
       "start": "2026-12-12",
-      "end": "2027-02-26",
+      "end": "2027-02-19",
       "time": "",
-      "description": "12/19–20有市集音樂會場次。聯合報文末明寫資料提供／新北市立淡水古蹟博物館。結束日另有整理站寫02-19，待主辦確認，先依聯合報02-26。票價未確認（依場館票價）。",
-      "price": "未確認",
-      "official": false,
-      "sourceKind": "media",
+      "description": "淡水紅毛城及小白宮的冬季活動，音樂會、工作坊及市集各依公告場次。展期至 2/19。",
+      "price": "場館一般票 NT$80，免票依館方資格",
+      "official": true,
+      "sourceKind": "government",
       "id": "hunt-20261213-1200-04",
       "lat": 25.17541438,
       "lng": 121.433,
       "sessions": [
         {
           "start": "2026-12-12",
-          "end": "2027-02-26",
+          "end": "2027-02-19",
           "time": ""
         }
       ],
@@ -61355,6 +61355,65 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2026-12-28T17:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1810-01",
+      "title": "花蓮文創園區釀市集（第7棟簷廊，2027/1/9–1/10）",
+      "city": "花蓮縣",
+      "venue": "花蓮文化創意產業園區第7棟簷廊",
+      "address": "花蓮縣花蓮市中華路144號",
+      "lat": 23.976242,
+      "lng": 121.60485,
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "11:00–17:00",
+      "categories": [
+        "市集",
+        "文創"
+      ],
+      "categoryVerified": true,
+      "price": "免費參觀，商品消費另計",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://hualien1913.nat.gov.tw/2026/05/%e7%ac%ac7%e6%a3%9f%e7%b0%b7%e5%bb%8a%e3%80%8110%e5%8f%8a11%e6%a3%9f%e7%a9%bf%e5%bb%8a-%e9%87%80%e5%b8%82%e9%9b%86/",
+      "description": "園區固定週六、日 11:00–17:00 開放參觀，異動依園區公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T18:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261228-1840-02",
+      "title": "2026光映淡水 × 光河集市・寵物友善市集（淡水小白宮，2027/1/16–1/17）",
+      "city": "新北市",
+      "venue": "前清淡水關稅務司官邸（小白宮）",
+      "address": "新北市淡水區真理街15號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "10:30-17:30",
+      "categories": [
+        "市集",
+        "文化"
+      ],
+      "categoryVerified": true,
+      "price": "場館一般票 NT$80，免票依館方資格",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://newtaipei.travel/zh-tw/calendar/detail/4155",
+      "description": "1/16–1/17 10:30–17:30，地點為小白宮。入場依淡水古蹟博物館票價與免票規定。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-28T18:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-17",
+          "time": "10:30-17:30"
+        }
+      ]
     }
   ],
   "sourceFreshness": {

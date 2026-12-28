@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-28T23:45:00+08:00",
+  "generatedAt": "2026-12-29T00:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -19042,32 +19042,33 @@
       "title": "迎接2027嘉義市跨年晚會",
       "city": "嘉義市",
       "venue": "嘉義市立體育場",
-      "address": "",
+      "address": "嘉義市體育路2號",
       "categories": [
         "歌手演出",
         "地方節慶"
       ],
-      "source": "https://udn.com/news/story/7326/9923272",
+      "source": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960973",
       "start": "2026-12-31",
       "end": "2027-01-01",
       "sessions": [
         {
           "start": "2026-12-31",
           "end": "2027-01-01",
-          "time": "18:00至翌日00:30"
+          "time": "18:00–00:30"
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "government",
       "priority": 0,
-      "verifiedAt": "2026-12-12T13:05:00+08:00",
+      "verifiedAt": "2026-12-29T00:45:00+08:00",
       "categoryVerified": true,
       "time": "18:00至翌日00:30",
-      "description": "嘉義市跨年晚會於市立體育場舉行，來源頁未載票價。（Muse 13:00 獵集核實）",
+      "description": "嘉義市政府主辦，12/31 18:00 在嘉義市立體育場開演，跨日至 1/1 00:30。",
       "lat": 23.47141095,
       "lng": 120.46186899,
-      "poster": null
+      "poster": null,
+      "price": "未確認"
     },
     {
       "id": "hunt-20261212-1330-01",

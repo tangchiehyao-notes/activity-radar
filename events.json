@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T13:45:00+08:00",
+  "generatedAt": "2026-12-29T14:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -62661,11 +62661,11 @@
       "sourceKind": "host",
       "official": true,
       "source": "https://emergelivehouse2.kktix.cc/events/73954364?locale=zh-TW",
-      "description": "清水鰲峰山雙日音樂祭。一般單日預售 NT$1,999，雙日預售 NT$3,333。票況以 KKTIX 為準。",
+      "description": "清水鰲峰山雙日音樂祭。一般單日預售 NT$1,999，雙日預售 NT$3,333。票況以 KKTIX 為準。 售票頁正文指定導航搜尋鰲海路70號，頁首場館地址列100號。十二歲以下須由購票家長陪同入場，孩童免票。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-29T13:45:00+08:00",
+      "verifiedAt": "2026-12-29T14:45:00+08:00",
       "sessions": [
         {
           "start": "2027-02-20",
@@ -62704,6 +62704,72 @@
           "start": "2027-03-20",
           "end": "2027-03-21",
           "time": "節目時段依主辦公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1410-01",
+      "title": "2027 7-ELEVEN時代櫻花季（高雄夢時代正對面廣場，2027/3/12–3/14）",
+      "city": "高雄市",
+      "venue": "高雄夢時代正對面廣場",
+      "address": "高雄市前鎮區中華五路789號",
+      "lat": 22.594806,
+      "lng": 120.307389,
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "time": "入場及節目時間依主辦場次公告",
+      "categories": [
+        "音樂",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "預售一般區999元、搖滾漫遊1,499元、搖滾座位A/B 2,999元、超級搖滾3,999元、超級搖滾VIP 4,999元（ibon售票，單日票）",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.uniopen.com/news/content/6b2a023ef8cb703452456081",
+      "description": "3/12–14 於高雄夢時代正對面廣場，結合音樂演出及市集。單日預售票 NT$999–4,999，票況以 ibon 售票為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T14:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-12",
+          "end": "2027-03-14",
+          "time": "入場及節目時間依主辦場次公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1440-01",
+      "title": "2027 卡卡音樂祭 KAKA MUSIC FEST（桃園國立中央大學戶外草坪，2027/3/13–3/14）",
+      "city": "桃園市",
+      "venue": "國立中央大學戶外草坪",
+      "address": "桃園市中壢區中大路300號",
+      "lat": 24.965701,
+      "lng": 121.195399,
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "time": "12:00–21:40（11:30 開始進場）",
+      "categories": [
+        "音樂",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "一般預售單日 NT$1,199、雙日 NT$1,899；資格票及適用條件依售票公告",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.klook.com/zh-TW/activity/99327-kaka-music-festival/",
+      "description": "國立中央大學戶外草坪兩日活動，11:30 開始進場，活動時段 12:00–21:40。售票及剩餘票量以 Klook 公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T14:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-13",
+          "end": "2027-03-14",
+          "time": "12:00–21:40"
         }
       ]
     }

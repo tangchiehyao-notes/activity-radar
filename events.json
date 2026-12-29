@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T14:45:00+08:00",
+  "generatedAt": "2026-12-29T15:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -62358,8 +62358,8 @@
       "city": "台中市",
       "venue": "霧峰以文分館（1樓服務台）",
       "address": "台中市霧峰區大同路8號",
-      "lat": null,
-      "lng": null,
+      "lat": 24.0615534,
+      "lng": 120.698997,
       "start": "2027-01-02",
       "end": "2027-01-31",
       "time": "依分館當日開館時段（週一休館）",
@@ -62376,7 +62376,7 @@
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-29T12:45:00+08:00",
+      "verifiedAt": "2026-12-29T15:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-02",
@@ -62770,6 +62770,39 @@
           "start": "2027-03-13",
           "end": "2027-03-14",
           "time": "12:00–21:40"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1540-01",
+      "title": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World（華山1914西7-2館，12/30–2027/2/21）",
+      "city": "台北市",
+      "venue": "華山1914文化創意產業園區 紅磚區西7-2館（多納藝術華山館）",
+      "address": "台北市中正區八德路一段1號",
+      "lat": 25.04363,
+      "lng": 121.52901,
+      "start": "2026-12-30",
+      "end": "2027-02-21",
+      "time": "11:00–19:00",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.donnaart.com.tw/fair_show.php?fair_id=717&lc=tc",
+      "description": "多納藝術主辦的大石曉規新春個展，在華山1914紅磚區西7-2館，展覽時段 11:00–19:00。1/2 15:00 開幕。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T15:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-30",
+          "end": "2027-02-21",
+          "time": "11:00–19:00"
         }
       ]
     }

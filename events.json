@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T16:45:00+08:00",
+  "generatedAt": "2026-12-29T17:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -62937,6 +62937,138 @@
           "time": "09:00-17:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261229-1710-01",
+      "title": "國立故宮博物院北部院區元旦免費參觀（第一展覽館，2027/1/1）",
+      "city": "台北市",
+      "venue": "國立故宮博物院北部院區 第一展覽館",
+      "address": "台北市士林區至善路二段221號",
+      "lat": 25.102355,
+      "lng": 121.54849,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "09:00–17:00",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "元旦第一展覽館免費參觀",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.npm.edu.tw/Articles.aspx?l=1&sno=02007004",
+      "description": "故宮公告元旦免費開放北部院區第一展覽館。開放時間 09:00–17:00。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "09:00–17:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1710-02",
+      "title": "國立故宮博物院南部院區元旦免費參觀（2027/1/1）",
+      "city": "嘉義縣",
+      "venue": "國立故宮博物院南部院區",
+      "address": "嘉義縣太保市故宮大道888號",
+      "lat": 23.473129,
+      "lng": 120.29271,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "09:00–18:00",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "元旦展廳免費參觀",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://south.npm.gov.tw/Visit/Ticket.htm",
+      "description": "故宮南院元旦展廳免費。依國定假日開放時間 09:00–18:00。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "09:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1740-01",
+      "title": "2027台北茶花展「花的頻率」（花卉試驗中心，2027/1/15–1/24）",
+      "city": "台北市",
+      "venue": "花卉試驗中心",
+      "address": "臺北市士林區仰德大道四段175巷32號",
+      "lat": 25.135077,
+      "lng": 121.544445,
+      "start": "2027-01-15",
+      "end": "2027-01-24",
+      "time": "08:00–17:00（園區開放）",
+      "categories": [
+        "展覽",
+        "休閒"
+      ],
+      "categoryVerified": true,
+      "price": "主辦未公布展覽票價",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=6834C87A3ED59CC4&sms=72544237BBE4C5F6",
+      "description": "台北茶花展在陽明山花卉試驗中心舉行，包含盆景、育種成果與水彩展。每日園區開放 08:00–17:00。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-15",
+          "end": "2027-01-24",
+          "time": "08:00–17:00（園區開放）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1740-02",
+      "title": "2027司馬庫斯櫻花季（尖石司馬庫斯部落，2027/2/13–3/10）",
+      "city": "新竹縣",
+      "venue": "司馬庫斯部落",
+      "address": "新竹縣尖石鄉玉峰村司馬庫斯部落",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-13",
+      "end": "2027-03-10",
+      "time": "依部落公告",
+      "categories": [
+        "休閒",
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "price": "入園及車輛通行費用待確認",
+      "sourceKind": "organizer",
+      "official": true,
+      "source": "https://smangus.org/news.php?fid=9898",
+      "description": "司馬庫斯部落公告花季為 2/13 至 3/10，實際花況依天候。出發前請查部落及縣府的通行公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-03-10",
+          "time": "依部落公告"
+        }
+      ]
     }
   ],
   "sourceFreshness": {
@@ -62949,5 +63081,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 348
+  "pendingCount": 351
 }

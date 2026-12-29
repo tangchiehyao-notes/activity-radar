@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T15:45:00+08:00",
+  "generatedAt": "2026-12-29T16:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -62805,6 +62805,138 @@
           "time": "11:00–19:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261229-1610-01",
+      "title": "2027梅嶺梅花季（楠西梅嶺風景區，2027/1/1–1/31）",
+      "city": "台南市",
+      "venue": "梅嶺風景區（伍龍步道、梅峰古道、福來百年老梅園等）",
+      "address": "台南市楠西區梅嶺風景區",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "time": "花況依天候與景區公告",
+      "categories": [
+        "賞花",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "price": "私人園區與停車費依現場公告",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.siraya-nsa.gov.tw/zh-tw/event/calendardetail/14560",
+      "description": "西拉雅管理處公告 1/1–31 為賞梅檔期。實際花況依天候，觀音步道部分路段整修；各賞花點開放與收費依現場。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T16:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-31",
+          "time": "花況依天候與景區公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1640-01",
+      "title": "921地震教育園區元旦免費入館（科博館41週年館慶，2027/1/1）",
+      "city": "台中市",
+      "venue": "921地震教育園區",
+      "address": "台中市霧峰區坑口里新生路192號",
+      "lat": 24.042622,
+      "lng": 120.699709,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "09:00-17:00",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "元旦免費入館；收費劇場及地震體驗平台除外",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.nmns.edu.tw/ch/information/news/News-002806/",
+      "description": "科博館 41 週年館慶，2027/1/1 單日免費入館，收費劇場及地震體驗平台除外。園區開放 09:00–17:00。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T16:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "09:00-17:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1640-02",
+      "title": "車籠埔斷層保存園區元旦免費入館（科博館41週年館慶，2027/1/1）",
+      "city": "南投縣",
+      "venue": "車籠埔斷層保存園區",
+      "address": "南投縣竹山鎮集山路二段345號",
+      "lat": 23.794597,
+      "lng": 120.71145,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "09:00-17:00",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "元旦免費入館；收費劇場及地震體驗平台除外",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.nmns.edu.tw/ch/information/news/News-002806/",
+      "description": "科博館 41 週年館慶，2027/1/1 單日免費入館，收費劇場及地震體驗平台除外。園區開放 09:00–17:00。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T16:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "09:00-17:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1640-03",
+      "title": "鳳凰谷鳥園生態園區元旦免費入館（科博館41週年館慶，2027/1/1）",
+      "city": "南投縣",
+      "venue": "鳳凰谷鳥園生態園區",
+      "address": "南投縣鹿谷鄉鳳凰村仁義路1-9號",
+      "lat": 23.729885,
+      "lng": 120.79213,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "09:00-17:00",
+      "categories": [
+        "展覽",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "元旦免費入館；收費劇場及地震體驗平台除外",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.nmns.edu.tw/ch/information/news/News-002806/",
+      "description": "科博館 41 週年館慶，2027/1/1 單日免費入館，收費劇場及地震體驗平台除外。園區開放 09:00–17:00。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T16:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "09:00-17:00"
+        }
+      ]
     }
   ],
   "sourceFreshness": {
@@ -62817,5 +62949,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 243
+  "pendingCount": 348
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T09:45:00+08:00",
+  "generatedAt": "2026-12-29T10:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -62008,11 +62008,11 @@
       "sourceKind": "host",
       "official": true,
       "source": "https://www.purple-koala.com/",
-      "description": "文化部文化資產園區室內展館活動期間每日開放，親子課程依場次。戶外市集12/29至12/31暫停，1/1上午10:00恢復，至1/3。展館每日時段、各項票價依主辦。",
+      "description": "文化部文化資產園區室內展館活動期間每日開放，親子課程依場次。戶外市集12/29至12/31暫停，1/1上午10:00恢復，至1/3。展館每日時段、各項票價依主辦。 1/2 光劍遊行於 B09 雅堂館集合，17:30 起報到、18:30 出發。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-29T09:45:00+08:00",
+      "verifiedAt": "2026-12-29T10:45:00+08:00",
       "sessions": [
         {
           "start": "2026-12-25",
@@ -62051,6 +62051,39 @@
           "start": "2027-01-01",
           "end": "2027-02-10",
           "time": "依各景點開放時間"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1010-02",
+      "title": "《潮脊之嶼》Isle of the Pelagic Ridge 地景藝術裝置（臺東美術館戶外展區，至2027/3/22）",
+      "city": "台東縣",
+      "venue": "臺東美術館戶外展區",
+      "address": "台東縣台東市浙江路350號",
+      "lat": 22.76371,
+      "lng": 121.14947,
+      "start": "2026-12-22",
+      "end": "2027-03-22",
+      "time": "戶外園區全天開放",
+      "categories": [
+        "展覽",
+        "藝術"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://tour.taitung.gov.tw/zh-tw/news/details/6560",
+      "description": "臺東縣政府文化處主辦。戶外草坪展出巨型鬼蝠魟造型地景裝置，戶外園區全天開放，夜間可觀賞點燈。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T10:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2027-03-22",
+          "time": "戶外園區全天開放"
         }
       ]
     }

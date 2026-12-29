@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T05:45:00+08:00",
+  "generatedAt": "2026-12-29T07:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -42392,15 +42392,15 @@
         "煙火"
       ],
       "price": "未確認（來源未載入場費，不自行寫免費；攤位消費自付）",
-      "sourceKind": "media",
-      "official": false,
-      "source": "https://news.tvbs.com.tw/life/4065996",
-      "description": "TVBS（圖／基隆市文化觀光局）與ETtoday星光雲、經理人多來源一致：12/31 17:00–1/1 00:30基隆國門廣場港邊美食/文創市集與闖關，1/1 00:00虎仔山6分鐘煙火、港區船舶同步鳴笛。座標沿用同場域國門廣場既有查證點位。",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.gov.tw/News_Content_37_932335",
+      "description": "政府行事曆列基隆市政府文化觀光局主辦，12/31 17:00至1/1 00:30於國門廣場舉辦。依既有媒體報導，現場有港邊美食市集、文創攤位及趣味闖關；虎仔山於元旦00:00施放約6分鐘煙火，港區船舶同步鳴笛。入場費未確認，攤位消費自付。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-19T17:40:00+08:00",
+      "verifiedAt": "2026-12-29T07:45:00+08:00",
       "sessions": [
         {
           "start": "2026-12-31",

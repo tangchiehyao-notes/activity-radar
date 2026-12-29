@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T07:45:00+08:00",
+  "generatedAt": "2026-12-29T08:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -61717,6 +61717,275 @@
       "poster": null,
       "priority": 0,
       "verifiedAt": "2026-12-28T22:45:00+08:00"
+    },
+    {
+      "id": "hunt-20261229-0810-01",
+      "title": "2027臺中東勢新丁粄節－客家特色產業展售會（東勢鯉魚伯公公園，2027/2/20–2/21）",
+      "city": "台中市",
+      "venue": "臺中東勢鯉魚伯公公園",
+      "address": "臺中市東勢區鯉魚伯公公園",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "time": "2/20 09:00-21:00；2/21 09:00-19:00",
+      "categories": [
+        "市集",
+        "地方節慶",
+        "文化"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.taichung.gov.tw/3438619/post",
+      "description": "臺中市政府客家事務委員會公告展售會於東勢鯉魚伯公公園舉行。兩天各有獨立時段，訪客入場費未確認。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "time": "09:00-21:00"
+        },
+        {
+          "start": "2027-02-21",
+          "end": "2027-02-21",
+          "time": "09:00-19:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0810-02",
+      "title": "BASSROOTS 2027臺灣貝斯音樂節（NOKE忠泰樂生活，2027/1/9–1/17五場）",
+      "city": "台北市",
+      "venue": "NOKE忠泰樂生活 3樓大階梯",
+      "address": "臺北市中山區樂群三路200號",
+      "lat": 25.08222,
+      "lng": 121.55722,
+      "start": "2027-01-09",
+      "end": "2027-01-17",
+      "time": "1/9 19:00；1/10 14:30；1/13 19:00；1/16 19:00；1/17 13:30",
+      "categories": [
+        "表演",
+        "文化"
+      ],
+      "categoryVerified": true,
+      "price": "單場 NT$500",
+      "sourceKind": "ticket",
+      "official": true,
+      "source": "https://www.opentix.life/event/2125148215066382337",
+      "description": "在忠泰樂生活 NOKE 3 樓大階梯舉辦五場。1/10 親子體驗限年滿6歲的孩童參與；各場購票以 OPENTIX 為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "19:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "14:30"
+        },
+        {
+          "start": "2027-01-13",
+          "end": "2027-01-13",
+          "time": "19:00"
+        },
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "19:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "13:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0810-03",
+      "title": "週末龐克派對《躁動 Vol.21》（台南訊號音樂展演空間，2027/1/9）",
+      "city": "台南市",
+      "venue": "訊號音樂展演空間 Signal Livehouse",
+      "address": "臺南市中西區康樂街122號B1",
+      "lat": 22.99409,
+      "lng": 120.194884,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "未確認",
+      "categories": [
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://linktr.ee/punkparty",
+      "description": "週末龐克派對公布預售登記。確切開演時間與票價依主辦；臺南市中西區康樂街122號B1訊號音樂展演空間。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "未確認"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0810-04",
+      "title": "週末龐克派對《偶像大作戰 FACE TO IDOL VOL.5》（台南訊號音樂展演空間，2027/1/10下午場）",
+      "city": "台南市",
+      "venue": "訊號音樂展演空間 Signal Livehouse",
+      "address": "臺南市中西區康樂街122號B1",
+      "lat": 22.99409,
+      "lng": 120.194884,
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "下午場（時刻未確認）",
+      "categories": [
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://linktr.ee/punkparty",
+      "description": "週末龐克派對公布預售登記。確切開演時間與票價依主辦；臺南市中西區康樂街122號B1訊號音樂展演空間。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "下午場（時刻未確認）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0810-05",
+      "title": "週末龐克派對《偶像大作戰 FACE TO IDOL VOL.6》（台南訊號音樂展演空間，2027/1/17下午場）",
+      "city": "台南市",
+      "venue": "訊號音樂展演空間 Signal Livehouse",
+      "address": "臺南市中西區康樂街122號B1",
+      "lat": 22.99409,
+      "lng": 120.194884,
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "time": "下午場（時刻未確認）",
+      "categories": [
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://linktr.ee/punkparty",
+      "description": "週末龐克派對公布預售登記。確切開演時間與票價依主辦；臺南市中西區康樂街122號B1訊號音樂展演空間。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "下午場（時刻未確認）"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0810-06",
+      "title": "週末龐克派對《躁動 Vol.22》（台南訊號音樂展演空間，2027/2/13）",
+      "city": "台南市",
+      "venue": "訊號音樂展演空間 Signal Livehouse",
+      "address": "臺南市中西區康樂街122號B1",
+      "lat": 22.99409,
+      "lng": 120.194884,
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "time": "未確認",
+      "categories": [
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://linktr.ee/punkparty",
+      "description": "週末龐克派對公布預售登記。確切開演時間與票價依主辦；臺南市中西區康樂街122號B1訊號音樂展演空間。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "time": "未確認"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0840-01",
+      "title": "飛爾市集・麗寶OUTLET MALL跨年市集（12/31–2027/1/3）",
+      "city": "台中市",
+      "venue": "麗寶OUTLET MALL 二期",
+      "address": "臺中市后里區福容路202號",
+      "lat": 24.324698,
+      "lng": 120.69932,
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "time": "12/31 18:00–翌日00:30；1/1–1/3 各13:30–19:30",
+      "categories": [
+        "市集",
+        "跨年",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://17847market.com.tw/【台中】-12-311-1-飛爾市集-麗寶outlet-mall-·-跨年迎新/",
+      "description": "飛爾市集主辦公告列跨年和元旦連假兩段檔期。入場費未確認。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "time": "18:00–00:30"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "13:30–19:30"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "13:30–19:30"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "13:30–19:30"
+        }
+      ]
     }
   ],
   "sourceFreshness": {

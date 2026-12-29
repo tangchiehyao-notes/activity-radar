@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T08:45:00+08:00",
+  "generatedAt": "2026-12-29T09:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -61984,6 +61984,73 @@
           "start": "2027-01-03",
           "end": "2027-01-03",
           "time": "13:30–19:30"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0910-01",
+      "title": "Purple Koala World 2026 紫卡大世界（文化部文化資產園區，12/25–2027/1/3）",
+      "city": "台中市",
+      "venue": "文化部文化資產園區",
+      "address": "台中市南區復興路三段362號",
+      "lat": 24.1329271,
+      "lng": 120.6808935,
+      "start": "2026-12-25",
+      "end": "2027-01-03",
+      "time": "室內每天開放；戶外市集12/29–31暫停，1/1 10:00重開至1/3",
+      "categories": [
+        "親子",
+        "市集",
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.purple-koala.com/",
+      "description": "文化部文化資產園區室內展館活動期間每日開放，親子課程依場次。戶外市集12/29至12/31暫停，1/1上午10:00恢復，至1/3。展館每日時段、各項票價依主辦。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-25",
+          "end": "2027-01-03",
+          "time": "未確認"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-0940-01",
+      "title": "慢遊嘉義「新年季」數位集章（嘉義縣多景點，2027/1/1–2/10）",
+      "city": "嘉義縣",
+      "venue": "嘉義縣指定景點（A區山區步道、B區阿里山林鐵車站、C區觀光工廠）",
+      "address": "嘉義縣（多點，依慢遊嘉義官方LINE活動頁）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-02-10",
+      "time": "依各景點開放時間",
+      "categories": [
+        "親子",
+        "節慶"
+      ],
+      "categoryVerified": true,
+      "price": "未確認（景點門票依各場館）",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.cna.com.tw/postwrite/chi/454171",
+      "description": "嘉義縣政府發布：1/1至2/10在慢遊嘉義官方LINE集章及登記。指定點分為山區景點、阿里山林鐵車站及觀光工廠三區。各景點開放及門票依場館。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-02-10",
+          "time": "依各景點開放時間"
         }
       ]
     }

@@ -238,13 +238,24 @@ async function initMap(){
   }
 }
 async function loadEvents(){
+  const sourceSyncInfo = $('sourceSyncInfo');
   dataState='loading';render();
   try{
     const response=await fetch('./events.json',{cache:'no-cache'});if(!response.ok)throw Error();
     const db=await response.json();if(!Array.isArray(db.events))throw Error();
     all=db.events;
-    const degraded=Object.entries(db.sourceFreshness??{}).filter(([,info])=>info.status!=='ok');
-    dataUpdated=localTime(db.generatedAt)+(degraded.length?'｜部分來源未更新：'+degraded.map(([name,info])=>({culture:'文化部',tourism:'觀光署'}[name]??name)+'（上次成功 '+(localTime(info.lastSuccessAt)||'未有紀錄')+'）').join('、'):'');
+    dataUpdated=localTime(db.generatedAt);
+    const delayedSources = Object.entries(db.sourceFreshness ?? {})
+      .filter(([, info]) => info && info.status !== 'ok')
+      .map(([name, info]) => {
+        const label = {culture: '文化部', tourism: '觀光署'}[name] ?? name;
+        return label + '（上次成功 ' + (localTime(info.lastSuccessAt) || '未有紀錄') + '）';
+      });
+    if (sourceSyncInfo) {
+      sourceSyncInfo.textContent = delayedSources.length
+        ? '自動來源同步待更新：' + delayedSources.join('、')
+        : '';
+    }
     dataState=response.headers.get('X-Activity-Radar-Cache')==='stale'?'cached':'ready';
     $('pendingInfo').textContent='待核對 '+(db.pendingCount ?? all.filter(row=>row.status==='unconfirmed').length)+' 項，保留於審查台帳。';
     $('syncInfo').textContent='資料包更新 '+new Date(db.generatedAt).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});
@@ -254,6 +265,7 @@ async function loadEvents(){
     dataState='error';
     $('pendingInfo').textContent='';
     $('syncInfo').textContent='活動資料目前無法載入。';
+    if (sourceSyncInfo) sourceSyncInfo.textContent = '';
     $('detail').replaceChildren();
   }
   render();

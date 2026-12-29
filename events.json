@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T12:45:00+08:00",
+  "generatedAt": "2026-12-29T13:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -62528,17 +62528,182 @@
       "price": "免費入場",
       "sourceKind": "government",
       "official": true,
-      "source": "https://pier2.khcc.gov.tw/activity/",
-      "description": "依駁二官方活動總表，1/9–1/10 於大勇區藝術廣場免票入場。另有同名的 1/16–1/17 場次，兩個週末各自公告。",
+      "source": "https://pier2.khcc.gov.tw/activity/info/2010/",
+      "description": "依駁二官方活動總表，1/9–1/10 於大勇區藝術廣場免票入場。另有同名的 1/16–1/17 場次，兩個週末各自公告。 駁二 1–3 月週末市集檔期另有兩週排程，個別時段以場次公告為準。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-29T12:45:00+08:00",
+      "verifiedAt": "2026-12-29T13:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-09",
           "end": "2027-01-10",
           "time": "時段依駁二場次公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1310-01",
+      "title": "綠舞莊園日式主題遊樂區元旦壽星免費入園（2026/12/31–2027/1/3，1/1出生者）",
+      "city": "宜蘭縣",
+      "venue": "綠舞莊園日式主題遊樂區",
+      "address": "宜蘭縣五結鄉五濱路二段459號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "time": "",
+      "categories": [
+        "節慶",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "限1月1日出生者本人免入園費",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.tad.gov.tw/m1.aspx?sNo=0044685",
+      "description": "12/31 至 1/3 適用，限 1 月 1 日出生者本人，證件與入園規定依園方公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T13:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-03",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1310-02",
+      "title": "柳營尖山埤渡假村「尖山埤賞鳥季」（至2027/1/31，自備望遠鏡30元入園）",
+      "city": "台南市",
+      "venue": "柳營尖山埤渡假村",
+      "address": "臺南市柳營區旭山里60號",
+      "lat": 23.264324,
+      "lng": 120.394042,
+      "start": "2026-12-01",
+      "end": "2027-01-31",
+      "time": "開園時段依台糖公告",
+      "categories": [
+        "戶外",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "自備賞鳥望遠鏡本人30元保險費入園；學生／臺南市民／外籍居留證100元",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.taisugar.com.tw/Resting/jianshanpi/cp2.aspx?n=12396",
+      "description": "賞鳥季至 1/31。持學生證、臺南市民證或外籍居留證票價 NT$100，自備賞鳥望遠鏡者本人繳 NT$30 保險費入園。12/31 至 1/2 晚間扯鈴另有場次，依園方公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T13:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-01",
+          "end": "2027-01-31",
+          "time": "開園時段依台糖公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1310-03",
+      "title": "劍湖山世界全日暢玩699元／1月壽星399元（2027/1/1–1/31）",
+      "city": "雲林縣",
+      "venue": "劍湖山世界",
+      "address": "雲林縣古坑鄉永光村大湖口67號",
+      "lat": 23.617947,
+      "lng": 120.57833,
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "time": "",
+      "categories": [
+        "節慶",
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "全日暢玩699元/人；當月壽星399元/人、當日壽星199元/人",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.tad.gov.tw/m1.aspx?sNo=0044685",
+      "description": "1 月全日暢玩票 NT$699，當月壽星 NT$399，當日壽星 NT$199。跨年煙火另有專場。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T13:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-31",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1340-01",
+      "title": "浮現祭 EMERGE FEST 2027：冒險同盟鎮（台中清水鰲峰山，2027/2/20–2/21）",
+      "city": "台中市",
+      "venue": "台中清水鰲峰山運動公園",
+      "address": "臺中市清水區鰲海路100號",
+      "lat": 24.27078,
+      "lng": 120.58211806,
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "time": "場次及入場時間依主辦公告",
+      "categories": [
+        "音樂",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "雙日預售3,333元、單日預售1,999元（KKTIX售票，全區站席）",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://emergelivehouse2.kktix.cc/events/73954364?locale=zh-TW",
+      "description": "清水鰲峰山雙日音樂祭。一般單日預售 NT$1,999，雙日預售 NT$3,333。票況以 KKTIX 為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T13:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-21",
+          "time": "場次及入場時間依主辦公告"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261229-1340-02",
+      "title": "2027 大港開唱 MEGAPORT Festival（高雄駁二藝術特區，2027/3/20–3/21）",
+      "city": "高雄市",
+      "venue": "駁二藝術特區",
+      "address": "高雄市鹽埕區大勇路1號",
+      "lat": 22.619903,
+      "lng": 120.281574,
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "time": "節目時段依主辦公告",
+      "categories": [
+        "音樂",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "一般預售雙日聯票4,800元、單日票3,200元（拓元售票、全面實名制）",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://tixcraft.com/activity/detail/27_megaport",
+      "description": "駁二藝術特區 3/20–21。一般預售單日 NT$3,200，雙日聯票 NT$4,800，採實名制，票況與入場時段以主辦和拓元為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-29T13:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-21",
+          "time": "節目時段依主辦公告"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T10:45:00+08:00",
+  "generatedAt": "2026-12-30T12:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -9752,7 +9752,7 @@
       "venue": "彰化縣立體育場",
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "time": "08:00–10:30",
+      "time": "07:00 入場；08:00–10:30 活動",
       "categories": [
         "地方節慶",
         "市集",
@@ -9768,11 +9768,14 @@
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "08:00–10:30"
+          "time": "07:00 入場；08:00–10:30 活動",
+          "endsAt": "2027-01-01T10:30:00+08:00"
         }
       ],
-      "source": "https://www.chcg.gov.tw/DTO/social/03bulletin/bulletin04_con.aspx?bull_id=443245",
-      "description": "07:00開放入場、08:00升旗、08:30起健行及市集。線上報名至12/28 23:59或額滿；現場報名07:00–08:00，名額依公告。"
+      "source": "https://www.chcg.gov.tw/DTO/social/03bulletin/bulletin02_con.aspx?bull_id=443583",
+      "description": "08:00 升旗，典禮後健行，並有公益園遊會。網報 3,000 名已滿，現場 07:00–08:00 開放 1,000 名，07:40 後釋出網報未報到名額。園遊會闖關卡滿 10 點可兌收納罐。全程健行並蓋章，限量兌換國旗方巾 1 條及摸彩券 1 張。",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sourceKind": "government"
     },
     {
       "id": "hunt-20261219-1110-02",
@@ -10911,15 +10914,18 @@
       "venue": "壁山觀景平台",
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "time": "06:30–07:25",
+      "time": "06:00 接駁；06:30 迎曙光；07:25 下山；08:00 塘岐升旗",
       "categories": [
-        "休閒"
+        "休閒",
+        "元旦",
+        "戶外",
+        "健行"
       ],
       "source": "https://admin.taiwan.net.tw/matsu-nsa/NewsMatsu/News?a=567&id=36998",
-      "description": "06:00起自北竿鄉公所對面接駁，06:30壁山活動，預計07:25下山健行；塘岐升旗另場。",
+      "description": "北竿鄉公所對面搭接駁上壁山，健走下山後接續在塘岐運動場升旗。年長及行動不便者可搭車下山。健走有機會領限量暖陽包。大聲公許願限 30 人，12/16 起線上報名，剩額或未到場名額開放現場；完成許願可領限量戶外氣氛營燈。",
       "price": "未確認",
-      "lat": null,
-      "lng": null,
+      "lat": 26.225091,
+      "lng": 119.99251,
       "official": true,
       "status": "scheduled",
       "priority": 0,
@@ -10927,10 +10933,12 @@
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "06:30–07:25",
-          "endsAt": "2027-01-01T07:25:00+08:00"
+          "time": "06:00 接駁；06:30 迎曙光；07:25 下山；08:00 塘岐升旗"
         }
-      ]
+      ],
+      "address": "連江縣北竿鄉壁山",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sourceKind": "government"
     },
     {
       "id": "newtaipei-checkin-2027",
@@ -42425,20 +42433,21 @@
         "戶外"
       ],
       "price": "未確認",
-      "sourceKind": "media",
-      "official": false,
-      "source": "https://www.ksnews.com.tw/e/169226",
-      "description": "更生新聞網報導（吉安鄉公所提供）：花蓮縣政府與吉安鄉公所2027/1/1 08:00–12:00知卡宣綠森林親水公園元旦升旗、健走與繽紛市集。票價／報名方式未確認已標明。座標依知卡宣森林公園點位查證。",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.ji-an.gov.tw/news/60k1I4w4u0rL",
+      "description": "花蓮縣政府與吉安鄉公所於吉安知卡宣綠森林親水公園合辦元旦升旗、健走和繽紛市集。一般民眾的報名方式與參加費用未確認。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-19T09:10:00+08:00",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "08:00–12:00"
+          "time": "08:00–12:00",
+          "endsAt": "2027-01-01T12:00:00+08:00"
         }
       ]
     },
@@ -43109,40 +43118,6 @@
       "sessions": [
         {
           "start": "2026-12-31",
-          "end": "2027-01-01",
-          "time": "見time欄"
-        }
-      ]
-    },
-    {
-      "id": "hunt-20261219-1910-02",
-      "title": "2027迎晨曦（北竿壁山元旦迎曙光）",
-      "city": "連江縣",
-      "venue": "北竿壁山觀景平台",
-      "address": "連江縣北竿鄉壁山",
-      "lat": 26.225091,
-      "lng": 119.99251,
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "time": "1/1 06:00北竿鄉公所對面接駁、06:30活動開始、07:25健行下山、08:00塘岐運動場元旦升旗",
-      "categories": [
-        "元旦",
-        "戶外",
-        "健行"
-      ],
-      "price": "未確認（官方公告未載參加費用，不自行寫免費；大聲公迎晨曦限額30名線上報名）",
-      "sourceKind": "official",
-      "official": true,
-      "source": "https://www.matsu-news.gov.tw/news/article/246906",
-      "description": "觀光署馬祖國家風景區管理處攜手北竿鄉公所等單位（馬祖日報12/16、青年日報／僑新聞引馬管處新聞稿雙來源）：2027/1/1清晨北竿壁山觀景平台迎晨曦，06:00鄉公所對面接駁上山、06:30開始、07:25健行下山、08:00塘岐運動場升旗；大聲公許願限30名線上報名。座標以交通部觀光署壁山景點經緯度查證。",
-      "categoryVerified": true,
-      "poster": null,
-      "priority": 0,
-      "status": "scheduled",
-      "verifiedAt": "2026-12-19T19:10:00+08:00",
-      "sessions": [
-        {
-          "start": "2027-01-01",
           "end": "2027-01-01",
           "time": "見time欄"
         }
@@ -55242,13 +55217,13 @@
       "id": "hunt-20261224-1840-01",
       "title": "金湖鎮116年元旦升旗典禮暨健走活動",
       "city": "金門縣",
-      "venue": "金湖國小（自強路側門集合，終點新市籃球場）",
+      "venue": "金湖國小升旗台（林森路校門入場）",
       "address": "金門縣金湖鎮新市里林森路12號（金湖國小）",
       "lat": 24.44258,
       "lng": 118.41509,
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "time": "1/1清晨（集合時間依金湖鎮公所公告）",
+      "time": "06:00 開放入場；06:30–08:30 活動",
       "categories": [
         "節慶",
         "戶外"
@@ -55256,18 +55231,19 @@
       "price": "未確認",
       "sourceKind": "official",
       "official": true,
-      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592166/",
-      "description": "金門日報報導金湖鎮公所主辦（路線圖由金湖鎮公所提供，來源標準第1、2腿）：2027/1/1升旗後自金湖國小自強路側門出發健走，經鎮公所、忠義廟、太湖畔、金湖國中蓋章，終點新市籃球場兌換限量禮品；太湖榕園施工段改道。集合時間／票價未確認，不寫免費。座標依金湖國小名稱＋林森路12號地址雙吻合查證。",
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592934/",
+      "description": "由金湖國小林森路校門入場，到升旗台集合。升旗後由自強路側門出發健走，太湖榕園施工改道，於金湖國中家長接送區蓋章，至新市籃球場兌換限量禮品。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-24T18:40:00+08:00",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "依官方公告"
+          "time": "06:00 開放入場；06:30–08:30 活動",
+          "endsAt": "2027-01-01T08:30:00+08:00"
         }
       ]
     },
@@ -65059,6 +65035,271 @@
           "time": "06:00 曙光音樂會"
         }
       ]
+    },
+    {
+      "id": "hunt-20261230-1140-01",
+      "title": "羅東鎮元旦升旗典禮暨健走",
+      "city": "宜蘭縣",
+      "venue": "羅東鎮公所前廣場",
+      "address": "宜蘭縣羅東鎮中興路3號",
+      "lat": 24.676945,
+      "lng": 121.766975,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:30–07:30 報到；07:10 升旗；07:30 健走；09:00 摸彩",
+      "categories": [
+        "地方節慶",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.lotong.gov.tw/News_Content.aspx?n=17706&s=414971&sms=16258",
+      "description": "羅東鎮公所前集合，07:00 開場，07:10–07:15 升旗。健走約 3.2 公里至中山公園，全程走完集滿 3 章才具摸彩資格；沿線物資限量。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:30–07:30 報到；07:10 升旗；07:30 健走；09:00 摸彩"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1210-01",
+      "title": "金城鎮元旦升旗暨健走",
+      "city": "金門縣",
+      "venue": "金門縣立體育場田徑場",
+      "address": "金門縣金城鎮民族路261號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:00 入場；06:30 升旗",
+      "categories": [
+        "地方節慶",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592901/",
+      "description": "由金門縣立體育場田徑場出發，全程約 3.6 公里，途中浯江北堤路發放限量超商商品卡。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:00 入場；06:30 升旗"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1210-02",
+      "title": "金寧鄉元旦升旗暨全民健走",
+      "city": "金門縣",
+      "venue": "金寧鄉公所前方廣場",
+      "address": "金門縣金寧鄉公所前方廣場（官方未載門牌）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:00 報到；06:30 升旗；06:55 健走；約 08:00 結束",
+      "categories": [
+        "地方節慶",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592934/",
+      "description": "從金寧鄉公所前廣場出發。紀念品限量 1,300 份，07:15 前在公所領券並出發，於西堡路口蓋章，走完全程回公所憑券兌換一份。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:00 報到；06:30 升旗；06:55 健走；約 08:00 結束"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1210-03",
+      "title": "烈嶼鄉元旦升旗暨健走",
+      "city": "金門縣",
+      "venue": "東林複合式運動場",
+      "address": "金門縣烈嶼鄉東林複合式運動場（官方未載門牌）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:00–06:30 報到；06:30 升旗；07:00–08:10 健走；08:10–10:00 摸彩",
+      "categories": [
+        "地方節慶",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/592934/",
+      "description": "由東林複合式運動場出發，終點為烈嶼鄉體育館。全程走完可在終點換摸彩券與紀念品各一。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:00–06:30 報到；06:30 升旗；07:00–08:10 健走；08:10–10:00 摸彩",
+          "endsAt": "2027-01-01T10:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1210-04",
+      "title": "連江縣元旦升旗暨健行",
+      "city": "連江縣",
+      "venue": "南竿鄉福澳運動場",
+      "address": "連江縣南竿鄉福澳運動場（福澳港旁）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "08:00 開始",
+      "categories": [
+        "地方節慶",
+        "戶外"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.nankan.gov.tw/Chhtml/Detail/2221?mcid=115024",
+      "description": "福澳運動場出發並返回，完成全程可領紀念品、摸彩券與點心券，限量。雨天改至南竿樂活運動中心。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "08:00 開始"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1240-02",
+      "title": "平鎮區元旦升旗典禮",
+      "city": "桃園市",
+      "venue": "平鎮高中運動場",
+      "address": "桃園市平鎮區環南路三段100號旁",
+      "lat": 24.93951,
+      "lng": 121.21907,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "08:00–09:30",
+      "categories": [
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.pingzhen.tycg.gov.tw/News_Content.aspx?n=5613&s=2055252",
+      "description": "平鎮高中運動場。07:30 起現場報名者每人可領小國旗與宣導品一份，限 200 份。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "08:00–09:30",
+          "endsAt": "2027-01-01T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1240-03",
+      "title": "觀音區元旦升旗典禮",
+      "city": "桃園市",
+      "venue": "觀音區公所前廣場",
+      "address": "桃園市觀音區觀泉路56號",
+      "lat": 25.02845,
+      "lng": 121.08345,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "07:00–09:00",
+      "categories": [
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.guanyin.tycg.gov.tw/News_Content.aspx?n=5607&s=2074184",
+      "description": "觀音區公所前廣場。向本區各里辦公處報名，名額有限。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "07:00–09:00",
+          "endsAt": "2027-01-01T09:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1240-04",
+      "title": "桃園區元旦升旗典禮",
+      "city": "桃園市",
+      "venue": "三民運動公園籃球場",
+      "address": "桃園市桃園區三民路一段",
+      "lat": 25.00113,
+      "lng": 121.31888,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "07:00–09:30",
+      "categories": [
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.tao.tycg.gov.tw/News_Content.aspx?n=5611&s=2082596",
+      "description": "三民運動公園籃球場。網報錄取 300 名，07:00–07:50 憑證件與錄取簡訊報到；07:00 起發現場號碼牌 300 份。全程參與後憑券於 09:00–09:30 兌換好禮，未取得名額仍可觀禮。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "07:00–09:30",
+          "endsAt": "2027-01-01T09:30:00+08:00"
+        }
+      ]
     }
   ],
   "sourceFreshness": {
@@ -65071,5 +65312,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 365
+  "pendingCount": 367
 }

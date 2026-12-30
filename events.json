@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T14:45:00+08:00",
+  "generatedAt": "2026-12-30T17:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -2452,7 +2452,7 @@
       "start": "2026-12-19",
       "end": "2027-01-30",
       "time": "12/19–20 開館音樂會；12/26 起連續六週週六主題市集，時段依公告",
-      "description": "開館音樂會邀江美琪、羅文裕等演出，後續六週週六有主題市集。各場細節與費用依主辦公告。",
+      "description": "開館音樂會邀江美琪、羅文裕等演出，後續六週週六有主題市集。各場細節與費用依主辦公告。 1/2 場次為「社區很有市」，市集13:00–17:00，街頭演出13:00–14:00及15:00–16:00。",
       "price": "依官方公告",
       "official": true,
       "sourceKind": "official",
@@ -2475,7 +2475,9 @@
         {
           "start": "2027-01-02",
           "end": "2027-01-02",
-          "time": "主題市集，時間依公告"
+          "time": "13:00–17:00",
+          "startsAt": "2027-01-02T13:00:00+08:00",
+          "endsAt": "2027-01-02T17:00:00+08:00"
         },
         {
           "start": "2027-01-09",
@@ -2500,7 +2502,7 @@
       ],
       "status": "scheduled",
       "priority": 0,
-      "verifiedAt": "2026-12-12T17:40:00+08:00",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
       "categoryVerified": true,
       "lat": null,
       "lng": null,
@@ -65312,6 +65314,428 @@
           "endsAt": "2027-01-02T15:30:00+08:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261230-1510-01",
+      "title": "漫畫臺中・神秘路徑：與漫畫家一起閱讀城市",
+      "city": "台中市",
+      "venue": "怪獸AI實驗室｜1樓大廳集合",
+      "address": "台中市東區復興路四段219號1樓",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "12:30 開始，預計 16:30 結束",
+      "categories": [
+        "文化",
+        "走讀"
+      ],
+      "categoryVerified": true,
+      "price": "免費，限200人，需報名",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://docs.google.com/forms/d/e/1FAIpQLSe7sOlb-qjvyLajOjESbmbVE5GLMdRJDTJC8rpS3RM0DNPQ8w/viewform",
+      "description": "怪獸文化創意主辦。12:30 在1樓大廳集合後上6樓看展，再走讀車站、市場、舊酒廠和舊鐵道，預計16:30結束。不限繪畫經驗，贈A3畫板1份及A3素描紙5張。送出報名後請等主辦通知。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "12:30–16:30",
+          "startsAt": "2027-01-02T12:30:00+08:00",
+          "endsAt": "2027-01-02T16:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1540-01",
+      "title": "動漫啟航・次元巡航祭｜新光三越高雄左營",
+      "city": "高雄市",
+      "venue": "新光三越高雄左營店10樓活動會館",
+      "address": "高雄市左營區高鐵路123號10樓",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "time": "未確認",
+      "categories": [
+        "市集",
+        "動漫"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.doujin.com.tw/events/info/2586",
+      "description": "勝策活動整合行銷工作室與幻空間主辦。主辦頁列同人攤位、Cosplay、更衣室及舞台表演。社團報名已於12/27截止。一般訪客時間及費用請看主辦更新。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "time": "未確認"
+        }
+      ]
+    },
+    {
+      "id": "work-20261230-1645-weiwuying-berry",
+      "title": "莓好聲活節｜衛武營元旦市集",
+      "city": "高雄市",
+      "venue": "衛武營國家藝術文化中心榕樹廣場南側",
+      "address": "高雄市鳳山區三多一路1號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "time": "15:00–20:30",
+      "categories": [
+        "市集",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "自由參與",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.npac-weiwuying.org/programs/6b28c8ff3229ee2dae60098f?lang=zh",
+      "description": "兜文創主辦，衛武營協辦。草莓市集、街頭演出及野餐。自備野餐墊且當天消費滿NT$300可領風景卡，每人限一張。集滿三個章可另兌換紀念小物，贈品限量。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "15:00–20:30",
+          "startsAt": "2027-01-01T15:00:00+08:00",
+          "endsAt": "2027-01-01T20:30:00+08:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "15:00–20:30",
+          "startsAt": "2027-01-02T15:00:00+08:00",
+          "endsAt": "2027-01-02T20:30:00+08:00"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "15:00–20:30",
+          "startsAt": "2027-01-03T15:00:00+08:00",
+          "endsAt": "2027-01-03T20:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "work-20261230-1645-citypasar",
+      "title": "城市巴剎・年末好日子跨年市集",
+      "city": "高雄市",
+      "venue": "大港倉花園",
+      "address": "高雄市鼓山區蓬萊路6-6號（大港倉410）",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "time": "12/31 14:00–翌日01:00；1/1–1/3 每日14:00–21:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.kpld.com.tw/notice/94",
+      "description": "跨年夜自12/31 14:00營業至1/1 01:00。元旦下午起到1/3每日14:00–21:00，依港區營運方公告所附海報。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "time": "14:00–01:00",
+          "startsAt": "2026-12-31T14:00:00+08:00",
+          "endsAt": "2027-01-01T01:00:00+08:00"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "14:00–21:00",
+          "startsAt": "2027-01-01T14:00:00+08:00",
+          "endsAt": "2027-01-01T21:00:00+08:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "14:00–21:00",
+          "startsAt": "2027-01-02T14:00:00+08:00",
+          "endsAt": "2027-01-02T21:00:00+08:00"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "14:00–21:00",
+          "startsAt": "2027-01-03T14:00:00+08:00",
+          "endsAt": "2027-01-03T21:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1610-01",
+      "title": "卡米藝集（原好日藝集）｜臺中市大墩文化中心",
+      "city": "台中市",
+      "venue": "臺中市大墩文化中心大門口及戶外廣場",
+      "address": "台中市西區英才路600號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-03",
+      "time": "13:30–19:30",
+      "categories": [
+        "市集",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://docs.google.com/forms/d/e/1FAIpQLSeVvLAqJL-OIGMb5niwtzoox9mClnemOo07tVGC6USvduCP4w/viewform",
+      "description": "友圓企業執行。市集1/2–1/3每日13:30–19:30。1/2 14:00–16:00校園歌手謝EE、17:00–19:00吉他江江思樂本。1/3 14:00–16:00氣球魔術春天、17:00–19:00小提琴Andy。遊客費用未確認。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "13:30–19:30",
+          "startsAt": "2027-01-02T13:30:00+08:00",
+          "endsAt": "2027-01-02T19:30:00+08:00"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "13:30–19:30",
+          "startsAt": "2027-01-03T13:30:00+08:00",
+          "endsAt": "2027-01-03T19:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "work-20261230-1645-zofriends",
+      "title": "ZO&FRIENDS WINTER MAGIC IN TAIPEI｜台北第二場次",
+      "city": "台北市",
+      "venue": "艾比夏聚所",
+      "address": "台北市大同區南京西路44號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-22",
+      "end": "2027-01-03",
+      "time": "11:00–21:00",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費，KKTIX 實名預約",
+      "sourceKind": "ticket",
+      "official": true,
+      "source": "https://aipxa.kktix.cc/events/znfwintermagictpe2?locale=zh-TW",
+      "description": "每場50分鐘，請於預約場次前20分鐘至入口出示QR Code。現場依未報到釋出的名額開放排隊候補。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-22T11:00:00+08:00",
+          "endsAt": "2026-12-22T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-23T11:00:00+08:00",
+          "endsAt": "2026-12-23T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-24T11:00:00+08:00",
+          "endsAt": "2026-12-24T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-25",
+          "end": "2026-12-25",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-25T11:00:00+08:00",
+          "endsAt": "2026-12-25T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-26T11:00:00+08:00",
+          "endsAt": "2026-12-26T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-27T11:00:00+08:00",
+          "endsAt": "2026-12-27T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-28T11:00:00+08:00",
+          "endsAt": "2026-12-28T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-29T11:00:00+08:00",
+          "endsAt": "2026-12-29T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-30T11:00:00+08:00",
+          "endsAt": "2026-12-30T21:00:00+08:00"
+        },
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "11:00–21:00",
+          "startsAt": "2026-12-31T11:00:00+08:00",
+          "endsAt": "2026-12-31T21:00:00+08:00"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "11:00–21:00",
+          "startsAt": "2027-01-01T11:00:00+08:00",
+          "endsAt": "2027-01-01T21:00:00+08:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "11:00–21:00",
+          "startsAt": "2027-01-02T11:00:00+08:00",
+          "endsAt": "2027-01-02T21:00:00+08:00"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "11:00–21:00",
+          "startsAt": "2027-01-03T11:00:00+08:00",
+          "endsAt": "2027-01-03T21:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "work-20261230-1745-dadong-jazz",
+      "title": "爵士的一百年",
+      "city": "高雄市",
+      "venue": "大東文化藝術中心戶外舞台",
+      "address": "高雄市鳳山區光遠路161號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "17:00–18:00",
+      "categories": [
+        "表演",
+        "文化"
+      ],
+      "categoryVerified": true,
+      "price": "免票",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://dadongcenter.kcg.gov.tw/home02.aspx?AP=%243000_DATE-116%2F01%2F02%5E%243000_START-1700%5E%243000_END-1800&DATA=40582&EXEC=D&ID=%243000&IDK=2",
+      "description": "高雄市政府文化局主辦，Dominated! 演出。1/2 17:00–18:00於大東戶外舞台。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "17:00–18:00",
+          "startsAt": "2027-01-02T17:00:00+08:00",
+          "endsAt": "2027-01-02T18:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "work-20261230-1745-changhua-travel",
+      "title": "2027彰化國際觀光旅展",
+      "city": "彰化縣",
+      "venue": "彰化國際展覽中心",
+      "address": "彰化縣田中鎮三光里高鐵二路三段85號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "time": "10:00–18:00",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "需預約，憑證免費入場",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://zhanyuan01.com.tw/product/2027-1-8-1-11%E5%BD%B0%E5%8C%96%E5%9C%8B%E9%9A%9B%E8%A7%80%E5%85%89%E6%97%85%E5%B1%95/",
+      "description": "展源國際活動頁公告1/8–1/11每日10:00–18:00，最後入場17:30。現場無售票，請先預約，一人預約可供最多四人免費憑證入場。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T17:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "time": "10:00–18:00",
+          "startsAt": "2027-01-08T10:00:00+08:00",
+          "endsAt": "2027-01-08T18:00:00+08:00"
+        },
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "10:00–18:00",
+          "startsAt": "2027-01-09T10:00:00+08:00",
+          "endsAt": "2027-01-09T18:00:00+08:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "10:00–18:00",
+          "startsAt": "2027-01-10T10:00:00+08:00",
+          "endsAt": "2027-01-10T18:00:00+08:00"
+        },
+        {
+          "start": "2027-01-11",
+          "end": "2027-01-11",
+          "time": "10:00–18:00",
+          "startsAt": "2027-01-11T10:00:00+08:00",
+          "endsAt": "2027-01-11T18:00:00+08:00"
+        }
+      ]
     }
   ],
   "sourceFreshness": {
@@ -65324,5 +65748,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 371
+  "pendingCount": 377
 }

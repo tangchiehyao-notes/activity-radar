@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T20:45:00+08:00",
+  "generatedAt": "2026-12-30T21:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66058,7 +66058,7 @@
     {
       "id": "work-20261230-2045-exhibit-astrology",
       "title": "展覽漫步 × 遇見星盤相合的對象",
-      "venue": "台北市捷運可達展覽空間（地點依通知）",
+      "venue": "台北車站附近的展覽空間（依錄取通知）",
       "address": "",
       "city": "台北市",
       "categories": [
@@ -66067,7 +66067,7 @@
       "time": "個別場次依主辦通知",
       "price": "限額免費，需押金，準時出席全退",
       "source": "https://www.accupass.com/event/2602081351281988909000",
-      "description": "Maji戀愛解命所活動。限年滿18歲的單身人士，須先預約並經主辦審核。小組同行，每場約2小時，集合時間與地點依錄取通知。",
+      "description": "Maji戀愛解命所小組活動，限年滿18歲的單身人士，每場約2小時。先在ACCUPASS提交資料，審核通過後以Email通知，再到官方LINE填寫分組資料。每場須填回饋，額滿可依主辦安排後續場次。集合時間與地點依錄取通知。",
       "sessions": [
         {
           "start": "2027-01-02",
@@ -66085,7 +66085,7 @@
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-30T20:45:00+08:00"
+      "verifiedAt": "2026-12-30T21:45:00+08:00"
     }
   ],
   "sourceFreshness": {

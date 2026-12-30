@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T04:45:00+08:00",
+  "generatedAt": "2026-12-31T05:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66227,6 +66227,41 @@
       "categoryVerified": true,
       "verifiedAt": "2026-12-31T04:45:00+08:00",
       "sourceUid": "6ab2b7ae26b324165c32e509"
+    },
+    {
+      "id": "opentix-2117165466034515968",
+      "title": "喣春聞笛—楊智越長笛演奏會",
+      "city": "台北市",
+      "venue": "國家兩廳院演奏廳",
+      "address": "台北市中正區中山南路21-1號",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "19:30 開演",
+      "sessions": [
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "19:30 開演",
+          "startsAt": "2027-01-03T19:30:00+08:00"
+        }
+      ],
+      "categories": [
+        "表演",
+        "音樂"
+      ],
+      "sourceKind": "ticket",
+      "official": true,
+      "source": "https://www.opentix.life/event/2117165466034515968",
+      "price": "售票入場，票價區間待核，依售票頁為準",
+      "description": "楊智越長笛演出，游適伃擔任鋼琴，建議 7 歲以上。",
+      "organizer": "藝之美有限公司",
+      "lat": null,
+      "lng": null,
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-31T05:45:00+08:00",
+      "sourceUid": "6aff2d4826b3245efc753837"
     }
   ],
   "sourceFreshness": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T06:45:00+08:00",
+  "generatedAt": "2026-12-30T09:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -64800,6 +64800,167 @@
           "time": "14:00–19:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261230-0810-01",
+      "title": "劍湖山世界「0101新年金好康」身分證含0或1門票499元／兩碼皆有299元（2027/1/1–1/24）",
+      "city": "雲林縣",
+      "venue": "劍湖山世界",
+      "address": "雲林縣古坑鄉永光村大湖口67號",
+      "lat": 23.617947,
+      "lng": 120.57833,
+      "start": "2027-01-01",
+      "end": "2027-01-24",
+      "time": "",
+      "categories": [
+        "休閒"
+      ],
+      "categoryVerified": true,
+      "price": "身分證字號含 0 或 1 任一碼 NT$499，兩碼皆有 NT$299",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.janfusun.com.tw/html/news/show.php?nid=638&unid=2",
+      "description": "1/1 至 1/24 園區現場以現金全額支付，須出示本人有效身分證件正本。重複數字只算一碼。每人每證每日限一張，限本人當日入園；團體與遊覽車不適用，不可併用其他優惠。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-24",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-0810-02",
+      "title": "義大遊樂世界「新年開玩義起來」全民699元贈100元券／身分證含3、4、7、9任一碼588元（2027/1/1–1/3）",
+      "city": "高雄市",
+      "venue": "義大遊樂世界",
+      "address": "高雄市大樹區學城路一段10號",
+      "lat": 22.730787,
+      "lng": 120.40898,
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "time": "",
+      "categories": [
+        "休閒"
+      ],
+      "categoryVerified": true,
+      "price": "全民 NT$699 贈 NT$100 園內商品餐飲抵用券，符合身分證條件本人 NT$588",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.edathemepark.com.tw/News/1605",
+      "description": "1/1 至 1/3。身分證字號含 3、4、7、9 任一碼可憑證購 NT$588 票。票券與抵用券須當日使用，優惠不併用，最後購票 15:30。12 歲以下須由家長陪同。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-0840-02",
+      "title": "新北市立黃金博物館「金光耶誕・璀璨元旦」系列活動（元旦檔期2027/1/1–1/3，打卡換金磚磁鐵）",
+      "city": "新北市",
+      "venue": "新北市立黃金博物館",
+      "address": "新北市瑞芳區金光路8號",
+      "lat": 25.10613891,
+      "lng": 121.85963303,
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "time": "",
+      "categories": [
+        "節慶"
+      ],
+      "categoryVerified": true,
+      "price": "入館票費依館方規定，打卡禮數量有限",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.gep.ntpc.gov.tw/xceventsnews/cont?bdate=2026-12-13&disp=2&sid=0Q344353589304327001&xsmsid=0G266496700270752519",
+      "description": "元旦檔期 1/1 至 1/3，在遊客中心、大地館或黃金館的耶誕樹前拍照並標註館方臉書打卡並寫「#元旦到黃博！」，至大地館核對後可領金磚磁鐵一個，贈完為止。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "time": ""
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-0910-01",
+      "title": "台北當代藝術館「當代館，晚點見」歲末暫別巡禮暨12/31全館免票（閉館整修前最後一天）",
+      "city": "台北市",
+      "venue": "台北當代藝術館",
+      "address": "台北市大同區長安西路39號",
+      "lat": 25.050774,
+      "lng": 121.519012,
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time": "10:00–18:00 展覽；16:00–18:20 特別演出",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "12/31 全館與特別演出免費，達容留上限暫停入場",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.moca.taipei/tw/ExhibitionAndEvent/Info/%E7%95%B6%E4%BB%A3%E9%A4%A8%EF%BC%8C%E6%99%9A%E9%BB%9E%E8%A6%8B%EF%BC%9A2026%6012%6031%E5%85%A8%E6%97%A5%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95",
+      "description": "展覽 10:00–18:00，18:00 閉館，特別演出 16:00–18:20。小島甜點 10:00–13:00，限 200 份、口味隨機，每券一份。一般觀眾在指定 FB 或 IG 貼文留言「#最想對當代館說的一段話」並出示畫面，或出示有效 MoCArd 換券。拍貼提供數位檔，現場不列印。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "10:00–18:00 展覽；16:00–18:20 特別演出",
+          "endsAt": "2026-12-31T18:20:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-0940-01",
+      "title": "嘉義市116年元旦升旗典禮暨健行活動（市政府前廣場，2027/1/1）",
+      "city": "嘉義市",
+      "venue": "嘉義市政府前廣場",
+      "address": "嘉義市東區中山路199號",
+      "lat": 23.48128328,
+      "lng": 120.45367534,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "",
+      "categories": [
+        "元旦升旗"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.taiwan.net.tw/view.aspx?uid=31174#page=4",
+      "description": "觀光署活動表列嘉義市民政處於 1/1 在市府前廣場舉辦元旦升旗暨健走，時刻及健走路線以主辦公告為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": ""
+        }
+      ]
     }
   ],
   "sourceFreshness": {
@@ -64812,5 +64973,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 357
+  "pendingCount": 362
 }

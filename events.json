@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T09:45:00+08:00",
+  "generatedAt": "2026-12-30T10:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -42485,7 +42485,7 @@
       "lng": 121.5631,
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "time": "時間未確認（官方交管公告未載升旗時刻；仁愛路四段07:50–09:10管制）",
+      "time": "07:15 儀隊演出；07:30 升旗；08:00 路跑",
       "categories": [
         "地方節慶",
         "運動"
@@ -42493,18 +42493,18 @@
       "price": "未確認",
       "sourceKind": "official",
       "official": true,
-      "source": "https://sports.gov.taipei/News_Content.aspx?n=97158A60837C8307&s=2BDB3F040EA369F7&sms=7EDECA21ACB8DF66",
-      "description": "臺北市政府體育局官方公告：116年1月1日元旦升旗路跑起終點於市府市民廣場，3公里路線沿仁愛路四段至敦化南路圓環前折返。升旗時刻與報名／票價官方交管公告未載，標未確認不寫免費。座標依同場地市民廣場既有點位查證。",
+      "source": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=30803D2D4056B494&sms=72544237BBE4C5F6",
+      "description": "3 公里路跑於市民廣場起終點，沿仁愛路四段至敦化南路圓環前折返。3,000 個路跑名額已額滿；未報名可到場參與市集、闖關及舞台活動。仁愛路及基隆路部分路段 07:50–09:10 交通管制，請依市府公告。",
       "categoryVerified": true,
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-19T11:10:00+08:00",
+      "verifiedAt": "2026-12-30T10:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "時間未確認"
+          "time": "07:15 儀隊演出；07:30 升旗；08:00 路跑"
         }
       ]
     },
@@ -64961,6 +64961,104 @@
           "time": ""
         }
       ]
+    },
+    {
+      "id": "hunt-20261230-1010-01",
+      "title": "新竹市2027元旦升旗典禮「迎風喜躍・瑞羊迎曦」（市府前廣場，2027/1/1）",
+      "city": "新竹市",
+      "venue": "新竹市政府前廣場",
+      "address": "新竹市北區中正路120號",
+      "lat": 24.806764,
+      "lng": 120.96879,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:30 發號碼牌；07:30 暖場；活動至 10:00",
+      "categories": [
+        "元旦升旗"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.cna.com.tw/postwrite/chi/454305",
+      "description": "06:30 起，四個互動區任選一區完成互動可領紀念品號碼牌（850 份）；在拍照區合影並上傳個人社群，向工作人員出示畫面可領 NT$100 早餐券號碼牌（200 張）。升旗後憑號碼牌兌換，遺失不補。親子彩繪 08:30–10:00 共三梯、36 組，每組 2–4 人，須線上報名。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T10:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:30 發號碼牌；07:30 暖場；活動至 10:00",
+          "endsAt": "2027-01-01T10:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1040-02",
+      "title": "台中市116年元旦升旗典禮（市府前廣場，2027/1/1，限量柴語錄便當盒）",
+      "city": "台中市",
+      "venue": "臺中市政府前廣場",
+      "address": "台中市西屯區臺灣大道三段99號",
+      "lat": 24.162368,
+      "lng": 120.645985,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:00 發券；07:40 樂儀隊；08:00 升旗",
+      "categories": [
+        "元旦升旗"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.taichung.gov.tw/8868/8872/9962/3439877",
+      "description": "06:00 依排隊順序發放兌換券，06:30 開始兌換，07:30 前領取，送完為止。市府公告列 5,000 份造型便當盒及 3,000 條方巾。07:40 樂儀隊開場，08:00 正式升旗。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T10:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:00 發券；07:40 樂儀隊；08:00 升旗"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20261230-1040-03",
+      "title": "宜蘭「龜山朝日・迎向宜蘭」116年元旦曙光音樂會暨淨灘活動（壯圍沙丘海灘，2027/1/1）",
+      "city": "宜蘭縣",
+      "venue": "壯圍沙丘旅遊服務園區鄰近海灘",
+      "address": "宜蘭縣壯圍鄉壯濱路二段196巷18號",
+      "lat": 24.737245,
+      "lng": 121.8201,
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "06:00 曙光音樂會",
+      "categories": [
+        "節慶",
+        "迎曙光"
+      ],
+      "categoryVerified": true,
+      "price": "費用未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.e-land.gov.tw/News_Content.aspx?n=11419&s=415420&sms=17105",
+      "description": "1/1 壯圍沙丘旅遊服務園區鄰近海灘。06:00 活動開始，蘭陽交響樂團演出，日出後安排淨灘。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T10:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "06:00 曙光音樂會"
+        }
+      ]
     }
   ],
   "sourceFreshness": {
@@ -64973,5 +65071,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 362
+  "pendingCount": 365
 }

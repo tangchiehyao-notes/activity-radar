@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T03:45:00+08:00",
+  "generatedAt": "2026-12-31T04:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66192,6 +66192,41 @@
       "categoryVerified": true,
       "verifiedAt": "2026-12-31T03:45:00+08:00",
       "sourceUid": "6aee09f626b3245efc75379f"
+    },
+    {
+      "id": "opentix-2097888985266294785",
+      "title": "璞玉含光系列－林秉寬鋼琴獨奏會",
+      "city": "台北市",
+      "venue": "國家兩廳院演奏廳",
+      "address": "台北市中正區中山南路21-1號",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "19:30 開演",
+      "sessions": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "19:30 開演",
+          "startsAt": "2027-01-02T19:30:00+08:00"
+        }
+      ],
+      "categories": [
+        "表演",
+        "音樂"
+      ],
+      "sourceKind": "ticket",
+      "official": true,
+      "source": "https://www.opentix.life/event/2097888985266294785",
+      "price": "NT$100／300／500，票況依售票頁",
+      "description": "林秉寬鋼琴獨奏會。2026/12/3 節目異動公告將德布西《印象》第一冊改為第二冊，場地與開演時間照原訂。建議 7 歲以上。",
+      "organizer": "含光藝術工作室",
+      "lat": null,
+      "lng": null,
+      "status": "scheduled",
+      "priority": 0,
+      "categoryVerified": true,
+      "verifiedAt": "2026-12-31T04:45:00+08:00",
+      "sourceUid": "6ab2b7ae26b324165c32e509"
     }
   ],
   "sourceFreshness": {

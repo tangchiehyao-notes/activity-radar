@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T13:45:00+08:00",
+  "generatedAt": "2026-12-30T14:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -9849,7 +9849,7 @@
       ],
       "price": "未確認",
       "source": "https://typass.tycg.gov.tw/activity/view?index=true&uuid=7b3bd442-ac3c-4253-8860-b1bc4c858bfc",
-      "description": "網路報名限 400 名，已於 12/27 12:00 截止。錄取者 08:00–08:20 出示桃園市民卡 APP QR code 報到，逾時名額釋出給現場民眾。依主辦公告，完成網路報名並報到，或完成現場報名，且全程參加才可領元旦好禮，每人限一組。",
+      "description": "網路報名限 400 名，已於 12/27 12:00 截止。錄取者 08:00–08:20 出示桃園市民卡 APP QR code 報到，逾時名額釋出給現場民眾。依主辦公告，完成網路報名並報到，或完成現場報名，且全程參加才可領元旦好禮，每人限一組。每組為飛狼郵差包、復興航棧餐盒各一。",
       "lat": 24.992533,
       "lng": 121.337692,
       "official": true,
@@ -9866,7 +9866,7 @@
       "address": "桃園市龜山區中山街26號",
       "categoryVerified": true,
       "sourceKind": "official",
-      "verifiedAt": "2026-12-30T13:45:00+08:00"
+      "verifiedAt": "2026-12-30T14:45:00+08:00"
     },
     {
       "id": "hunt-20261219-1210-02",
@@ -10764,12 +10764,12 @@
       "venue": "高雄市文化中心圓形廣場",
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "time": "07:00",
+      "time": "06:00–10:00",
       "categories": [
         "地方節慶",
         "元旦升旗"
       ],
-      "price": "未確認",
+      "price": "免費入場",
       "source": "https://khcc.kcg.gov.tw/rwd_home02.aspx?DATA=40595&EXEC=D&ID=%24M501&IDK=2",
       "description": "06:00 起在卡啡那文化探索館旁發限量 5,000 張羊年一卡通號碼牌。07:00 表演、07:55 升旗、08:05 祈福。憑號碼牌分流兌換，0001–3000 號 08:15–09:00，3001–5000 號 09:00–10:00，逾時不補。",
       "lat": 22.62590595,
@@ -10781,12 +10781,13 @@
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "07:00"
+          "time": "06:00–10:00",
+          "endsAt": "2027-01-01T10:00:00+08:00"
         }
       ],
       "address": "高雄市苓雅區五福一路67號",
       "sourceKind": "government",
-      "verifiedAt": "2026-12-30T13:45:00+08:00"
+      "verifiedAt": "2026-12-30T14:45:00+08:00"
     },
     {
       "id": "hunt-20261219-1510-01",
@@ -57852,8 +57853,8 @@
       "city": "南投縣",
       "venue": "南投縣會展中心及貓羅溪畔",
       "address": "南投市祖祠東路26號（會展中心）",
-      "lat": null,
-      "lng": null,
+      "lat": 23.9265,
+      "lng": 120.6879,
       "start": "2027-01-30",
       "end": "2027-02-21",
       "time": "每日開放時間未公布；2/5除夕不開放",
@@ -57868,11 +57869,11 @@
       "sourceKind": "official",
       "official": true,
       "source": "https://www.nantou.gov.tw/big5/news_content.php?dptid=376480000&cid=75&id=169993",
-      "description": "南投縣會展中心及貓羅溪高灘地。1/30–2/21，2/5 除夕不開放。",
+      "description": "南投縣會展中心及貓羅溪高灘地。1/30–2/21，2/5 除夕不開放。地圖標記為會展中心（縣府開放資料），其餘燈區請依官方指引。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-27T10:10:00+08:00",
+      "verifiedAt": "2026-12-30T14:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-30",
@@ -65278,6 +65279,39 @@
           "endsAt": "2027-01-01T09:30:00+08:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20261230-1410-01",
+      "title": "金車文藝講堂｜一片瓷磚的當代轉生",
+      "city": "台北市",
+      "venue": "金車文藝中心 臺北南京館",
+      "address": "台北市中山區南京東路二段1號3樓",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "14:00–15:30",
+      "categories": [
+        "講座"
+      ],
+      "categoryVerified": true,
+      "price": "免費，需報名",
+      "sourceKind": "host",
+      "official": true,
+      "source": "https://www.kingcarart.org.tw/projects-detail/220",
+      "description": "爿爿花創辦人黎世堯分享傳統瓷磚的田野記錄與製磚。原訂 10/24 延至 1/2，原報名者優先保留席次。主辦 12/2 重新開放報名，釋出名額限 15 人，剩餘席次請查主辦頁。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-30T14:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "14:00–15:30",
+          "endsAt": "2027-01-02T15:30:00+08:00"
+        }
+      ]
     }
   ],
   "sourceFreshness": {
@@ -65290,5 +65324,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 370
+  "pendingCount": 371
 }

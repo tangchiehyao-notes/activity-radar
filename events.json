@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T12:45:00+08:00",
+  "generatedAt": "2026-12-30T13:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -9665,19 +9665,19 @@
       "id": "hunt-20261219-0840-03",
       "title": "2027雲林元旦升旗暨健行「晨光正好・雲林真好」",
       "city": "雲林縣",
-      "venue": "雲林縣立田徑場",
+      "venue": "雲林縣立田徑場（虎尾高鐵運動園區）",
       "lat": null,
       "lng": null,
       "start": "2027-01-01",
       "end": "2027-01-01",
-      "time": "07:00",
+      "time": "07:00–10:00",
       "categories": [
         "地方節慶",
         "休閒"
       ],
       "price": "未確認",
-      "source": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=617180&sms=9662",
-      "description": "雲林縣政府公告元旦上午7時舉辦升旗暨健行。結束時間、費用與報名方式待確認。",
+      "source": "https://civil.yunlin.gov.tw/News_Content.aspx?n=821&s=618382",
+      "description": "個人免報名，可於元旦當天直接到場。30 人以上團體預約已於 12/29 18:00 截止，原限額 1,200 人。活動含升旗與健行，參加費未確認。",
       "official": true,
       "priority": 0,
       "status": "scheduled",
@@ -9685,9 +9685,13 @@
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "07:00"
+          "time": "07:00–10:00",
+          "endsAt": "2027-01-01T10:00:00+08:00"
         }
-      ]
+      ],
+      "address": "雲林縣虎尾鎮永興路130號",
+      "sourceKind": "government",
+      "verifiedAt": "2026-12-30T13:45:00+08:00"
     },
     {
       "id": "hunt-20261219-0940-01",
@@ -9834,9 +9838,9 @@
     },
     {
       "id": "hunt-20261219-guishan-newyear",
-      "title": "2027龜山區元旦升旗典禮",
+      "title": "【羊光閃耀・龜山迎新】2027 龜山區元旦升旗典禮",
       "city": "桃園市",
-      "venue": "龜山區中山天幕廣場",
+      "venue": "龜山區中山天幕廣場（桃園市龜山區公所旁）",
       "start": "2027-01-01",
       "end": "2027-01-01",
       "time": "08:00–10:00",
@@ -9845,9 +9849,9 @@
       ],
       "price": "未確認",
       "source": "https://typass.tycg.gov.tw/activity/view?index=true&uuid=7b3bd442-ac3c-4253-8860-b1bc4c858bfc",
-      "description": "網路報名12/21 12:00至12/27 12:00，400名，額滿提前截止。",
-      "lat": null,
-      "lng": null,
+      "description": "網路報名限 400 名，已於 12/27 12:00 截止。錄取者 08:00–08:20 出示桃園市民卡 APP QR code 報到，逾時名額釋出給現場民眾。依主辦公告，完成網路報名並報到，或完成現場報名，且全程參加才可領元旦好禮，每人限一組。",
+      "lat": 24.992533,
+      "lng": 121.337692,
       "official": true,
       "priority": 0,
       "status": "scheduled",
@@ -9855,9 +9859,14 @@
         {
           "start": "2027-01-01",
           "end": "2027-01-01",
-          "time": "08:00–10:00"
+          "time": "08:00–10:00",
+          "endsAt": "2027-01-01T10:00:00+08:00"
         }
-      ]
+      ],
+      "address": "桃園市龜山區中山街26號",
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "verifiedAt": "2026-12-30T13:45:00+08:00"
     },
     {
       "id": "hunt-20261219-1210-02",
@@ -10761,8 +10770,8 @@
         "元旦升旗"
       ],
       "price": "未確認",
-      "source": "https://www.kcc.gov.tw/News_Content.aspx?n=46&s=17343&sms=8971",
-      "description": "06:00 起發放限量 5,000 張羊年一卡通的號碼牌，發完為止。07:00 表演、07:55 升旗、08:05 祈福；08:15–10:00 依號碼牌兌換。",
+      "source": "https://khcc.kcg.gov.tw/rwd_home02.aspx?DATA=40595&EXEC=D&ID=%24M501&IDK=2",
+      "description": "06:00 起在卡啡那文化探索館旁發限量 5,000 張羊年一卡通號碼牌。07:00 表演、07:55 升旗、08:05 祈福。憑號碼牌分流兌換，0001–3000 號 08:15–09:00，3001–5000 號 09:00–10:00，逾時不補。",
       "lat": 22.62590595,
       "lng": 120.31733606,
       "official": true,
@@ -10776,7 +10785,8 @@
         }
       ],
       "address": "高雄市苓雅區五福一路67號",
-      "sourceKind": "government"
+      "sourceKind": "government",
+      "verifiedAt": "2026-12-30T13:45:00+08:00"
     },
     {
       "id": "hunt-20261219-1510-01",
@@ -42518,38 +42528,6 @@
       ]
     },
     {
-      "id": "hunt-20261219-1140-01",
-      "title": "【羊光閃耀 龜山迎新】116年度元旦升旗典禮活動",
-      "city": "桃園市",
-      "venue": "龜山區中山天幕廣場（桃園市龜山區公所旁）",
-      "address": "桃園市龜山區中山街26號",
-      "lat": 24.992533,
-      "lng": 121.337692,
-      "start": "2027-01-01",
-      "end": "2027-01-01",
-      "time": "08:00–10:00",
-      "categories": [
-        "地方節慶"
-      ],
-      "price": "未確認",
-      "sourceKind": "official",
-      "official": true,
-      "source": "https://typass.tycg.gov.tw/activity/view?index=true&uuid=7b3bd442-ac3c-4253-8860-b1bc4c858bfc",
-      "description": "桃園市民卡官方活動頁（龜山區公所主辦）：116年1月1日08:00–10:00龜山區中山天幕廣場元旦升旗，12/21 12:00–12/27 12:00桃園市民卡APP網路報名限400名，08:00–08:20報到。票價未確認已標明，不寫免費。座標依中山天幕廣場點位查證。",
-      "categoryVerified": true,
-      "poster": null,
-      "priority": 0,
-      "status": "scheduled",
-      "verifiedAt": "2026-12-19T11:40:00+08:00",
-      "sessions": [
-        {
-          "start": "2027-01-01",
-          "end": "2027-01-01",
-          "time": "08:00–10:00"
-        }
-      ]
-    },
-    {
       "id": "hunt-20261219-1210-01",
       "title": "2027台灣燈會在苗栗「集章遊苗栗」八大商圈集章",
       "city": "苗栗縣",
@@ -62318,11 +62296,11 @@
       "sourceKind": "government",
       "official": true,
       "source": "https://www.taichung.gov.tw/3438619/post",
-      "description": "臺中市政府客家事務委員會公告展售會於東勢鯉魚伯公公園舉行。兩天各有獨立時段，訪客入場費未確認。",
+      "description": "臺中市政府客家事務委員會公告展售會於東勢鯉魚伯公公園舉行。兩天各有獨立時段。攤商須在 1/11 17:00 前報名，免費攤位須先繳 NT$1,000 清潔保證金。訪客入場費未確認。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-29T08:45:00+08:00",
+      "verifiedAt": "2026-12-30T13:45:00+08:00",
       "sessions": [
         {
           "start": "2027-02-20",
@@ -65221,11 +65199,11 @@
       "sourceKind": "government",
       "official": true,
       "source": "https://www.pingzhen.tycg.gov.tw/News_Content.aspx?n=5613&s=2055252",
-      "description": "平鎮高中運動場。07:30 起現場報名者每人可領小國旗與宣導品一份，限 200 份。",
+      "description": "平鎮高中運動場。07:30 起現場報名者每人可領小國旗與宣導品一份，限 200 份。08:00–08:30 表演、08:30–08:40 升旗，創意攤位 08:00–09:30。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "verifiedAt": "2026-12-30T13:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-01",
@@ -65273,7 +65251,7 @@
       "title": "桃園區元旦升旗典禮",
       "city": "桃園市",
       "venue": "三民運動公園籃球場",
-      "address": "桃園市桃園區三民路一段",
+      "address": "桃園市桃園區三民路一段131號",
       "lat": 25.00113,
       "lng": 121.31888,
       "start": "2027-01-01",
@@ -65287,11 +65265,11 @@
       "sourceKind": "government",
       "official": true,
       "source": "https://www.tao.tycg.gov.tw/News_Content.aspx?n=5611&s=2082596",
-      "description": "三民運動公園籃球場。網報錄取 300 名，07:00–07:50 憑證件與錄取簡訊報到；07:00 起發現場號碼牌 300 份。全程參與後憑券於 09:00–09:30 兌換好禮，未取得名額仍可觀禮。",
+      "description": "三民運動公園籃球場。網報錄取 300 名，07:00–07:50 憑證件與錄取簡訊報到；07:00 起發現場號碼牌 300 份。全程參與典禮後憑券於 09:00–09:30 兌換多功能斜背包，顏色隨機。未取得名額仍可觀禮。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-30T12:45:00+08:00",
+      "verifiedAt": "2026-12-30T13:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-01",
@@ -65312,5 +65290,5 @@
       "lastSuccessAt": "2026-12-10T12:48:46.448073+08:00"
     }
   },
-  "pendingCount": 367
+  "pendingCount": 370
 }

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T05:45:00+08:00",
+  "generatedAt": "2026-12-31T06:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66236,13 +66236,14 @@
       "address": "台北市中正區中山南路21-1號",
       "start": "2027-01-03",
       "end": "2027-01-03",
-      "time": "19:30 開演",
+      "time": "19:30 開演，預計約 21:10 結束",
       "sessions": [
         {
           "start": "2027-01-03",
           "end": "2027-01-03",
-          "time": "19:30 開演",
-          "startsAt": "2027-01-03T19:30:00+08:00"
+          "time": "19:30 開演，預計約 21:10 結束",
+          "startsAt": "2027-01-03T19:30:00+08:00",
+          "endsAt": "2027-01-03T21:10:00+08:00"
         }
       ],
       "categories": [
@@ -66253,14 +66254,14 @@
       "official": true,
       "source": "https://www.opentix.life/event/2117165466034515968",
       "price": "售票入場，票價區間待核，依售票頁為準",
-      "description": "楊智越長笛演出，游適伃擔任鋼琴，建議 7 歲以上。",
+      "description": "楊智越長笛演出，游適伃擔任鋼琴，建議 7 歲以上，一人一票憑票入場。17:00 大廳開放，18:45 現場取票，觀眾席開放依廣播。演出約 100 分鐘，含中場休息 20 分鐘。",
       "organizer": "藝之美有限公司",
       "lat": null,
       "lng": null,
       "status": "scheduled",
       "priority": 0,
       "categoryVerified": true,
-      "verifiedAt": "2026-12-31T05:45:00+08:00",
+      "verifiedAt": "2026-12-31T06:45:00+08:00",
       "sourceUid": "6aff2d4826b3245efc753837"
     }
   ],

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T17:45:00+08:00",
+  "generatedAt": "2026-12-31T18:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -67266,7 +67266,7 @@
       "categories": [
         "展覽"
       ],
-      "source": "https://taiwan.tradebook.im/pages/visit-us%EF%BD%9Cthe-hyundai-pop-up",
+      "source": "https://taiwan.tradebook.im/pages/about-the-pop-up%EF%BD%9Cthe-hyundai-pop-up",
       "description": "七個韓國品牌按各自檔期接力登場。品牌檔期依台灣官方合作夥伴公告。",
       "time": "未確認",
       "price": "未確認",
@@ -67278,7 +67278,110 @@
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-31T17:45:00+08:00"
+      "verifiedAt": "2026-12-31T18:45:00+08:00"
+    },
+    {
+      "id": "pompompurin-30th-popup-songshan-20261230",
+      "title": "布丁狗 30 週年快閃店",
+      "city": "台北市",
+      "venue": "松山文創園區南向製菸工廠西側",
+      "address": "台北市信義區光復南路133號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-30",
+      "end": "2027-03-01",
+      "time": "11:00–19:00（18:30 最後入場）",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
+      "description": "松山文創園區場館公告。南向製菸工廠西側，免費參觀。節日營業異動依主辦公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T18:45:00+08:00"
+    },
+    {
+      "id": "ojamajo-doremi-maho-popup-songshan-20261231",
+      "title": "《小魔女 DoReMi》MAHO 堂魔法雜貨店 POP-UP",
+      "city": "台北市",
+      "venue": "松山文創園區北向製菸工廠西側",
+      "address": "台北市信義區光復南路133號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-31",
+      "end": "2027-03-15",
+      "time": "10:00–18:00（17:30 最後入場，除夕休館）",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.songshanculturalpark.org/exhibition/activity/01b82a74-64bc-4587-b9c9-5674f2564105",
+      "description": "北向製菸工廠西側，免費參觀。活動正文與主辦新聞稿均載 3/15 結束。2/5 除夕休館，候位人多可能提早截止。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T18:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-02-04",
+          "time": "10:00–18:00"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-03-15",
+          "time": "10:00–18:00"
+        }
+      ]
+    },
+    {
+      "id": "fate-intelligence-fia-market-nangang-20270109",
+      "title": "《命運情報局 FIA》算命市集",
+      "city": "台北市",
+      "venue": "南港瓶蓋工廠台北製造所",
+      "address": "台北市南港區南港路二段13號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "13:00–21:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "單日 NT$500；一對一諮詢另付費",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.klook.com/zh-TW/activity/244385-fortune-intelligence-agency-fia-taiwan-s-largest-fortune-telling-market/",
+      "description": "正式售票頁確認兩日各 13:00–21:00。單日票含祈福組，命理師諮詢須另外預約及付費。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T18:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "13:00–21:00",
+          "startsAt": "2027-01-09T13:00:00+08:00",
+          "endsAt": "2027-01-09T21:00:00+08:00"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "13:00–21:00",
+          "startsAt": "2027-01-10T13:00:00+08:00",
+          "endsAt": "2027-01-10T21:00:00+08:00"
+        }
+      ]
     }
   ],
   "sourceFreshness": {

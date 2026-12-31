@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T08:45:00+08:00",
+  "generatedAt": "2026-12-31T09:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66293,6 +66293,38 @@
           "start": "2026-11-06",
           "end": "2027-01-03",
           "time": "24小時開放"
+        }
+      ]
+    },
+    {
+      "id": "zhenhuan-huifei-popup-2026",
+      "title": "《甄嬛傳》官方主題快閃店「熹妃回宮」（至2027/1/10）",
+      "city": "台北市",
+      "venue": "新光三越台北信義新天地A8館3樓",
+      "address": "台北市信義區松高路12號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-15",
+      "end": "2027-01-10",
+      "time": "平日 11:00–21:30，例假日前一天 11:00–22:00，其餘依主辦公告",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "依主辦入場公告，假日須領整理券",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://zhenhuan.hurui-intl.com/",
+      "description": "新光三越信義 A8 三樓的沉浸式主題快閃店。平日依現場人員控管，假日及國定假日發放整理券。贈品另有活動條件。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T09:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-15",
+          "end": "2027-01-10",
+          "time": "平日 11:00–21:30，例假日前一天 11:00–22:00，其餘依主辦公告"
         }
       ]
     }

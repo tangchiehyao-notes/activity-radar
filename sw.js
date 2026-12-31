@@ -1,6 +1,8 @@
 const PREFIX='activity-radar-';
-const CACHE=PREFIX+'shell-v6-9-map-notice';
-const SHELL=['./','./index.html','./style.css','./app.mjs','./model.mjs','./manifest.webmanifest','./icon-192.png','./icon-512.png','./vendor/leaflet.js','./vendor/leaflet.css','./data-land.json','./events.json','./release.json'];
+const CACHE=PREFIX+'shell-v6-10-canonical-entry';
+const ENTRY='./';
+const ENTRY_ALIAS='./index.html';
+const SHELL=[ENTRY,'./style.css','./app.mjs','./model.mjs','./manifest.webmanifest','./icon-192.png','./icon-512.png','./vendor/leaflet.js','./vendor/leaflet.css','./data-land.json','./events.json','./release.json'];
 async function valid(response, path) {
   if (!response.ok || response.redirected) return false;
   const type = (response.headers.get('content-type')||'').split(';')[0].trim();
@@ -22,6 +24,10 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
     if(!await valid(response,path))throw Error('Invalid shell: '+path);
     return [path,response];
   }));
+  // Hosts can redirect index.html to the directory. The validated canonical page
+  // also serves as the offline entry for explicit index.html navigation.
+  const entry=resources.find(([path])=>path===ENTRY)[1];
+  resources.push([ENTRY_ALIAS,entry.clone()]);
   const cache=await caches.open(CACHE);
   await Promise.all(resources.map(([path,response])=>cache.put(path,response)));
   await self.skipWaiting();

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T14:45:00+08:00",
+  "generatedAt": "2026-12-31T15:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66795,6 +66795,174 @@
           "endsAt": "2027-01-17T20:00:00+08:00"
         }
       ]
+    },
+    {
+      "id": "taipei-taoyuan-st-newyear-market-20270123",
+      "title": "2027 台北年貨新春封街市集（中正區桃源街，2027/1/23–2/4）",
+      "city": "台北市",
+      "venue": "台北市中正區桃源街（封街路段）",
+      "address": "台北市中正區桃源街5號一帶",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-23",
+      "end": "2027-02-04",
+      "time": "每日 11:00–20:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://forms.gle/dPKKhPpgsPKktxmF7",
+      "description": "好識集年貨市集，主辦招募表列桃源街5號一帶。確切封街範圍與訪客入場費待公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T15:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-23T11:00:00+08:00",
+          "endsAt": "2027-01-23T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-24T11:00:00+08:00",
+          "endsAt": "2027-01-24T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-25",
+          "end": "2027-01-25",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-25T11:00:00+08:00",
+          "endsAt": "2027-01-25T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-26",
+          "end": "2027-01-26",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-26T11:00:00+08:00",
+          "endsAt": "2027-01-26T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-27",
+          "end": "2027-01-27",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-27T11:00:00+08:00",
+          "endsAt": "2027-01-27T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-28",
+          "end": "2027-01-28",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-28T11:00:00+08:00",
+          "endsAt": "2027-01-28T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-29",
+          "end": "2027-01-29",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-29T11:00:00+08:00",
+          "endsAt": "2027-01-29T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-30T11:00:00+08:00",
+          "endsAt": "2027-01-30T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-31",
+          "end": "2027-01-31",
+          "time": "11:00–20:00",
+          "startsAt": "2027-01-31T11:00:00+08:00",
+          "endsAt": "2027-01-31T20:00:00+08:00"
+        },
+        {
+          "start": "2027-02-01",
+          "end": "2027-02-01",
+          "time": "11:00–20:00",
+          "startsAt": "2027-02-01T11:00:00+08:00",
+          "endsAt": "2027-02-01T20:00:00+08:00"
+        },
+        {
+          "start": "2027-02-02",
+          "end": "2027-02-02",
+          "time": "11:00–20:00",
+          "startsAt": "2027-02-02T11:00:00+08:00",
+          "endsAt": "2027-02-02T20:00:00+08:00"
+        },
+        {
+          "start": "2027-02-03",
+          "end": "2027-02-03",
+          "time": "11:00–20:00",
+          "startsAt": "2027-02-03T11:00:00+08:00",
+          "endsAt": "2027-02-03T20:00:00+08:00"
+        },
+        {
+          "start": "2027-02-04",
+          "end": "2027-02-04",
+          "time": "11:00–20:00",
+          "startsAt": "2027-02-04T11:00:00+08:00",
+          "endsAt": "2027-02-04T20:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "taipei-floral-picnic-20270320",
+      "title": "2027台北花伴野餐（大安森林公園，2027/3/20–3/21）",
+      "city": "台北市",
+      "venue": "大安森林公園",
+      "address": "台北市大安區大安森林公園",
+      "lat": null,
+      "lng": null,
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "time": "未確認",
+      "categories": [
+        "節慶"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.travel.taipei/zh-tw/event-calendar/details/68537",
+      "description": "臺北旅遊網公布在大安森林公園舉辦的春季主題野餐，規劃花卉布置及特色市集。每日開放時間與費用待公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T15:45:00+08:00"
+    },
+    {
+      "id": "taipei-azalea-festival-20270312",
+      "title": "2027台北杜鵑花季（大安森林公園，2027/3/12–4/6）",
+      "city": "台北市",
+      "venue": "大安森林公園",
+      "address": "台北市大安區大安森林公園",
+      "lat": null,
+      "lng": null,
+      "start": "2027-03-12",
+      "end": "2027-04-06",
+      "time": "未確認",
+      "categories": [
+        "節慶"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://www.travel.taipei/zh-tw/event-calendar/details/68534",
+      "description": "臺北旅遊網公布於大安森林公園舉辦杜鵑花季，規劃花卉布置與相關展演體驗。各場時間與費用待公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T15:45:00+08:00"
     }
   ],
   "sourceFreshness": {

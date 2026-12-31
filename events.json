@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T06:45:00+08:00",
+  "generatedAt": "2026-12-31T08:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66263,6 +66263,38 @@
       "categoryVerified": true,
       "verifiedAt": "2026-12-31T06:45:00+08:00",
       "sourceUid": "6aff2d4826b3245efc753837"
+    },
+    {
+      "id": "songshan-art-window-breathing-ocean-2026",
+      "title": "松山文創園區藝術窗框計畫《海潮如息：水、土地與我們》（至2027/1/3）",
+      "city": "台北市",
+      "venue": "松山文創園區文創大街北向製菸工廠窗框",
+      "address": "台北市信義區光復南路133號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-11-06",
+      "end": "2027-01-03",
+      "time": "24小時開放",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費參觀",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.songshanculturalpark.org/exhibition/activity/0a51550c-418c-462f-8f38-c795418625b5",
+      "description": "松山文創園區與奧克蘭攝影節合作，展出以水為主題的攝影作品。展覽免費，文創大街北向製菸工廠外側窗框全天開放。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T08:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-11-06",
+          "end": "2027-01-03",
+          "time": "24小時開放"
+        }
+      ]
     }
   ],
   "sourceFreshness": {

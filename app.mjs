@@ -98,9 +98,19 @@ function shareActions(row){
   return group;
 }
 const range=event=>event.start===event.end?event.start:event.start+' ～ '+event.end;
+function categoryMark(name, icon){
+  const shape = {'煙火':'fireworks', '燈光秀':'light-show'}[name];
+  const mark = node('span',shape?'':icon,'categoryMark');
+  if(shape) mark.dataset.shape=shape;
+  mark.setAttribute('aria-hidden','true');
+  return mark;
+}
 function badge(name){
-  const [icon,color]=categoryStyle(name); const e=node('span',icon+' '+name,'tag');
-  e.style.setProperty('--tag',color);return e;
+  const [icon,color]=categoryStyle(name);
+  const e=node('span','','tag');
+  e.style.setProperty('--tag',color);
+  e.append(categoryMark(name,icon),document.createTextNode(' '+name));
+  return e;
 }
 function info(row){
   openEventId=row.id;
@@ -142,9 +152,12 @@ function listCard(row){
   return card;
 }
 function markerIcon(rows){
-  const group=rows.length>1; const [icon,color]=group?['','#174d45']:categoryStyle(displayCategory(rows[0],type));
-  const label=group?String(rows.length):icon;
-  const content=node('span',label,'pin');content.style.setProperty('--pin',color);
+  const group=rows.length>1;
+  const category=group?'':displayCategory(rows[0],type);
+  const [icon,color]=group?['','#174d45']:categoryStyle(category);
+  const content=node('span',group?String(rows.length):'','pin');
+  if(!group) content.append(categoryMark(category,icon));
+  content.style.setProperty('--pin',color);
   content.style.width='100%';content.style.height='100%';
   return L.divIcon({className:'radar-marker',html:content,iconSize:group?[44,44]:[40,40]});
 }
@@ -274,7 +287,7 @@ async function start(){
   for(const city of Object.keys(CITIES)) $('city').add(new Option(city,city));
   for(const [name,[icon,color]] of [['',['','']],...Object.entries(CATEGORIES)]){
     const b=node('button'); b.type='button';b.dataset.category=name;
-    const swatch=node('span',icon,'chipSwatch');swatch.style.setProperty('--tag',color);
+    const swatch=categoryMark(name,icon);swatch.classList.add('chipSwatch');swatch.style.setProperty('--tag',color);
     b.append(swatch,document.createTextNode(name||'全部'));
     b.onclick=()=>{type=name;render();};$('chips').append(b);
   }

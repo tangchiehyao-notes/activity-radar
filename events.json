@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-31T13:45:00+08:00",
+  "generatedAt": "2026-12-31T14:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -66609,12 +66609,12 @@
       "price": "免費，採分時預約",
       "sourceKind": "official",
       "official": true,
-      "source": "https://www.songshanculturalpark.org/exhibition/activity/8d399b59-2bdd-45aa-adde-a5d485b1b095",
-      "description": "線上免費預約，每場 30 分鐘，限票面日期與時段。逾 15 分鐘未報到視同放棄。有名額釋出才按現場候補號碼遞補，預約不保留商品。",
+      "source": "https://sccp.tw/ss01buY32",
+      "description": "線上免費預約，每場 30 分鐘。每帳號限約一個時段，每票限本人入場，可加帶一名未滿 6 歲兒童，由成人全程陪同。持身心障礙證明且有陪同需求者可由一名必要陪同者同行，入場出示證明。請出示動態或原始 QR Code，截圖無效。逾 15 分鐘未報到視同放棄，有名額釋出才按候補號碼遞補。預約不保留商品。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-31T13:45:00+08:00",
+      "verifiedAt": "2026-12-31T14:45:00+08:00",
       "sessions": [
         {
           "start": "2027-01-08",
@@ -66637,7 +66637,8 @@
           "startsAt": "2027-01-10T10:00:00+08:00",
           "endsAt": "2027-01-10T20:00:00+08:00"
         }
-      ]
+      ],
+      "venueSource": "https://www.songshanculturalpark.org/exhibition/activity/8d399b59-2bdd-45aa-adde-a5d485b1b095"
     },
     {
       "id": "taoyuan-chunshiji-xinsui-20270101",
@@ -66684,6 +66685,114 @@
           "time": "13:00–20:00",
           "startsAt": "2027-01-03T13:00:00+08:00",
           "endsAt": "2027-01-03T20:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "douliu-maogugan-festival-20270116",
+      "title": "116年斗六茂谷柑節暨年貨市集",
+      "city": "雲林縣",
+      "venue": "斗六膨鼠森林公園",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "未確認",
+      "categories": [
+        "市集",
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://dsh.yunlin.gov.tw/News_Content.aspx?n=7200&s=618456",
+      "description": "斗六市公所舉辦，展售茂谷柑與在地農產品，並規劃年貨市集。確切開放時段與訪客入場費待公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T14:45:00+08:00"
+    },
+    {
+      "id": "edgeman-market-pier2-20270116",
+      "title": "邊緣人市集 EDGEMAN MARKET｜你丟我撿（1/16–1/17）",
+      "city": "高雄市",
+      "venue": "駁二藝術特區大勇區藝術廣場",
+      "address": "高雄市鹽埕區大勇路1號（園區地址）",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "每日 14:00–20:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://pier2.khcc.gov.tw/activity/info/2069/",
+      "description": "二手主題市集，1/16–1/17 每日 14:00–20:00。街頭表演時間另依場館公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T14:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "14:00–20:00",
+          "startsAt": "2027-01-16T14:00:00+08:00",
+          "endsAt": "2027-01-16T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "14:00–20:00",
+          "startsAt": "2027-01-17T14:00:00+08:00",
+          "endsAt": "2027-01-17T20:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "pier2-yoi-hi-spice-market-20270116",
+      "title": "良い日（Yoi-hi）｜香料東西軍",
+      "city": "高雄市",
+      "venue": "駁二藝術特區大義區紅磚廊道",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "每日 14:00–20:00",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "government",
+      "official": true,
+      "source": "https://pier2.khcc.gov.tw/activity/info/2073/",
+      "description": "香料主題市集，1/16–1/17 每日 14:00–20:00。場館列有辛香料理及特色飲品等攤位，訪客入場費未確認。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2026-12-31T14:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "time": "14:00–20:00",
+          "startsAt": "2027-01-16T14:00:00+08:00",
+          "endsAt": "2027-01-16T20:00:00+08:00"
+        },
+        {
+          "start": "2027-01-17",
+          "end": "2027-01-17",
+          "time": "14:00–20:00",
+          "startsAt": "2027-01-17T14:00:00+08:00",
+          "endsAt": "2027-01-17T20:00:00+08:00"
         }
       ]
     }

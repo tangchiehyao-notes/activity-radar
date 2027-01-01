@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T22:45:00+08:00",
+  "generatedAt": "2027-01-01T23:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -70122,6 +70122,59 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2027-01-01T22:45:00+08:00"
+    },
+    {
+      "id": "bakuaicuo-akai-20270102",
+      "title": "八塊厝｜經典好聲－阿凱",
+      "city": "桃園市",
+      "venue": "八塊厝民俗藝術村民俗大街・中央廣場",
+      "address": "桃園市八德區重慶街36-1號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "13:30–16:30",
+      "categories": [
+        "歌手演出",
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "費用未公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://pehtetshu.tycg.gov.tw/node/60",
+      "organizer": "八塊厝民俗藝術村",
+      "description": "阿凱現場演唱華語及粵語歌曲。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T23:45:00+08:00"
+    },
+    {
+      "id": "bakuaicuo-angel-20270103",
+      "title": "八塊厝｜特技表演－天使",
+      "city": "桃園市",
+      "venue": "八塊厝民俗藝術村民俗大街・中央廣場",
+      "address": "桃園市八德區重慶街36-1號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "13:30–16:30",
+      "categories": [
+        "表演"
+      ],
+      "categoryVerified": true,
+      "price": "費用未公告",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://pehtetshu.tycg.gov.tw/node/61",
+      "organizer": "八塊厝民俗藝術村",
+      "description": "街頭演出結合小丑互動與立方體特技。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T23:45:00+08:00"
     }
   ],
   "sourceFreshness": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T10:45:00+08:00",
+  "generatedAt": "2027-01-01T12:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -69267,20 +69267,32 @@
       "lng": null,
       "start": "2026-12-31",
       "end": "2027-03-16",
-      "time": "平日11:00–19:00，例假日11:00–20:00；節日異動依主辦公告",
+      "time": "平日11:00–19:00、例假日11:00–20:00；2/5除夕休場",
       "categories": [
         "快閃店"
       ],
       "categoryVerified": true,
-      "price": "未確認",
+      "price": "免費",
       "sourceKind": "official",
       "official": true,
-      "source": "https://www.ani-mall.tw/pages/ani-one-pop",
-      "description": "羚邦活動公告確認於松菸北向製菸工廠舉行。",
+      "source": "https://www.songshanculturalpark.org/exhibition/activity/d08cbead-30d3-4759-8279-342cc2e07a2f",
+      "description": "松菸北向製菸工廠展售活動，免費入場。平日11:00–19:00、例假日11:00–20:00，2/5除夕休場。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2027-01-01T10:45:00+08:00"
+      "verifiedAt": "2027-01-01T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-02-04",
+          "time": "平日11:00–19:00、例假日11:00–20:00"
+        },
+        {
+          "start": "2027-02-06",
+          "end": "2027-03-16",
+          "time": "平日11:00–19:00、例假日11:00–20:00"
+        }
+      ]
     },
     {
       "id": "hunterxhunter-popup-hanshin-20261215",
@@ -69381,6 +69393,440 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2027-01-01T10:45:00+08:00"
+    },
+    {
+      "id": "invisible-measure-huashan-20261030",
+      "title": "看不見的刻度 The Invisible Measure",
+      "city": "台北市",
+      "venue": "華山1914文化創意產業園區 芳釀所",
+      "address": "台北市中正區八德路一段1號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-10-30",
+      "end": "2027-01-12",
+      "time": "11:00 起，閉館時間依華山原公告確認",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.huashan1914.com/exhibition/%E7%9C%8B%E4%B8%8D%E8%A6%8B%E7%9A%84%E5%88%BB%E5%BA%A6%E5%B1%95",
+      "description": "華山芳釀所工藝展。官網頁首和正文結束時間不同，晚間到訪前請查場館最新公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T11:45:00+08:00"
+    },
+    {
+      "id": "art-future-2027-grand-hyatt",
+      "title": "ART FUTURE 2027 藝術未來",
+      "city": "台北市",
+      "venue": "台北君悅酒店 Grand Hyatt Taipei",
+      "address": "台北市信義區松壽路2號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "time": "公眾開放時段以主辦公告為準",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.art-formosa.com/?action=application&id=44&info=EN",
+      "description": "台北君悅酒店的公眾展期為1/9–1/10。1/8僅為收藏家與貴賓預展。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T11:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "time": "公眾開放時段依主辦公告"
+        },
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "time": "公眾開放時段依主辦公告"
+        }
+      ]
+    },
+    {
+      "id": "persona30-popup-att-20270113",
+      "title": "《女神異聞錄》系列30週年台北快閃店",
+      "city": "台北市",
+      "venue": "ATT 4 FUN 1F 戶外玻璃屋",
+      "address": "台北市信義區松壽路12號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-13",
+      "end": "2027-01-31",
+      "time": "平日11:00–22:00；假日前一天11:00–23:00（首日1/13 12:00起）",
+      "categories": [
+        "快閃店"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://prtimes.com/main/html/rd/p/000000402.000048489.html",
+      "description": "Anique 公告於 ATT 4 FUN 1F 玻璃屋舉辦。首日12:00開始，其他日以主辦場次為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T12:45:00+08:00"
+    },
+    {
+      "id": "battle-cats-ningxia-20261231",
+      "title": "貓咪大戰爭 × 寧夏夜市",
+      "city": "台北市",
+      "venue": "寧夏夜市",
+      "address": "台北市大同區寧夏路（寧夏夜市）",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-31",
+      "end": "2027-01-13",
+      "time": "夜市營業時間；限日闖關另見說明",
+      "categories": [
+        "遊戲活動"
+      ],
+      "categoryVerified": true,
+      "price": "參觀費用未明示，闖關部分任務需消費",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://battlecats.club/tw/news/event/13-5th-taipei-event/",
+      "description": "每晚主題布置。闖關僅1/1–1/3及1/9–1/10 17:00–21:00，部分任務需消費，贈品有限。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T11:45:00+08:00"
+    },
+    {
+      "id": "battle-cats-unistyle-20270104",
+      "title": "貓咪大戰爭｜巨型貓咪砲展示",
+      "city": "台北市",
+      "venue": "統一時代百貨台北店 2F 夢廣場大步梯",
+      "address": "台北市信義區忠孝東路五段8號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-04",
+      "end": "2027-01-10",
+      "time": "依場館公告",
+      "categories": [
+        "遊戲活動",
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://battlecats.club/tw/news/event/13-5th-taipei-event/",
+      "description": "統一時代百貨台北店2樓夢廣場大步梯與水池，免費參觀。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T11:45:00+08:00"
+    },
+    {
+      "id": "hunt-20270101-1200-03",
+      "title": "匠心之夢｜全國文創工藝競賽得獎作品展",
+      "city": "新竹縣",
+      "venue": "新竹縣政府文化局美術館 103–104展廳",
+      "address": "新竹縣竹北市縣政九路146號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-09",
+      "end": "2027-01-03",
+      "time": "09:00–17:00（週一及國定假日休館）",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.hchcc.gov.tw/Tw/ArtMuseum/ActDetail?filter=024007CA-038E-4EF9-8934-094D3EC64FA9&id=b2ef3cd2-8155-43b4-b763-4234bd4f4364",
+      "description": "新竹縣政府文化局美術館展出第四屆得獎作品。週一與國定假日休館，元旦不開放。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-09",
+          "end": "2026-12-09",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-10",
+          "end": "2026-12-10",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-11",
+          "end": "2026-12-11",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-13",
+          "end": "2026-12-13",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-15",
+          "end": "2026-12-15",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-16",
+          "end": "2026-12-16",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-17",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-20",
+          "end": "2026-12-20",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-22",
+          "end": "2026-12-22",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-24",
+          "end": "2026-12-24",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-27",
+          "end": "2026-12-27",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-29",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-30",
+          "end": "2026-12-30",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2026-12-31",
+          "end": "2026-12-31",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "09:00–17:00"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "09:00–17:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20270101-1200-04",
+      "title": "2027 澎湖魔術方塊公開賽",
+      "city": "澎湖縣",
+      "venue": "Pier3澎坊購物休閒廣場1樓大廳",
+      "address": "澎湖縣馬公市同和路158號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "未確認",
+      "categories": [
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "參賽基本報名費 NT$500，觀眾費用未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://cubing-tw.net/event/2027PenghuCubeOpen",
+      "description": "全國魔術方塊教育協會賽事。參賽須先報名，基本費與項目費以賽事頁為準。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T12:45:00+08:00"
+    },
+    {
+      "id": "hunt-20270101-1200-06",
+      "title": "飛行魔法學院｜北竿無人機足球營",
+      "city": "連江縣",
+      "venue": "北竿塘岐國小",
+      "address": "連江縣北竿鄉塘岐村56號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "time": "1/23親子體驗營09:00–12:00、13:30–16:30兩場（國小1–4年級，家長陪同，每場限20名）；1/24高年級培訓營09:00–16:00（國小5–6年級，限20名）",
+      "categories": [
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.matsu-news.gov.tw/news/article/246783",
+      "description": "1/23國小一至四年級親子體驗，家長須陪同；1/24國小五至六年級培訓。各場限20名，報名及費用洽主辦。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "09:00–12:00"
+        },
+        {
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "time": "13:30–16:30"
+        },
+        {
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "time": "09:00–16:00"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20270101-1230-03",
+      "title": "空軍三重一村「一村86巷」歲末同樂會",
+      "city": "新北市",
+      "venue": "空軍三重一村",
+      "address": "新北市三重區正義南路86巷",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-08",
+      "end": "2027-01-29",
+      "time": "1/8 19:00–21:00《2026一村時光》開展PARTY；1/15 18:00–20:00眷村好味道料理教室（報名制）；1/22 19:00露天電影院《醉好的時光》；1/29 20:00–21:00一村音樂夜康庭瑋",
+      "categories": [
+        "市集"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.cna.com.tw/postwrite/chi/454498",
+      "description": "時藝多媒體原發布。四個週五分別是開展派對、料理教室、露天電影、音樂夜。1/15料理教室須報名。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T12:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "time": "19:00–21:00"
+        },
+        {
+          "start": "2027-01-15",
+          "end": "2027-01-15",
+          "time": "18:00–20:00"
+        },
+        {
+          "start": "2027-01-22",
+          "end": "2027-01-22",
+          "time": "19:00 起"
+        },
+        {
+          "start": "2027-01-29",
+          "end": "2027-01-29",
+          "time": "20:00 起"
+        }
+      ]
+    },
+    {
+      "id": "hunt-20270101-1230-04",
+      "title": "臺北跨年×威利在哪裡？香堤大道主題裝置",
+      "city": "台北市",
+      "venue": "信義區香堤大道、香堤廣場",
+      "address": "台北市信義區香堤大道廣場",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-17",
+      "end": "2027-01-17",
+      "time": "未確認",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "未確認",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.tpedoit.gov.taipei/News_Content.aspx?n=603755835E928BED&s=8CFE4AB7324B83F2",
+      "description": "香堤大道主題裝置展至1/17。店舖營業時間與截止日另依公告；本卡只列官方確認期限的主題展區。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T12:45:00+08:00"
+    },
+    {
+      "id": "hunt-20270101-1230-05",
+      "title": "2027 Yourator 職涯博覽會",
+      "city": "台北市",
+      "venue": "台北花博公園爭艷館",
+      "address": "台北市中山區玉門街1號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "10:00–17:00",
+      "categories": [
+        "展覽"
+      ],
+      "categoryVerified": true,
+      "price": "免費，依主辦流程報名",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.yourator.co/events/2027-Yourator-careerfair",
+      "description": "主辦原頁確認1/9 10:00–17:00，臺北花博公園爭艷館。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T12:45:00+08:00"
     }
   ],
   "sourceFreshness": {

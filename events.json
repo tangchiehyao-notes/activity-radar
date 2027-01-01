@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-02T03:45:00+08:00",
+  "generatedAt": "2027-01-02T04:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -70441,6 +70441,32 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2027-01-02T03:45:00+08:00"
+    },
+    {
+      "id": "typl-jingyun-film-20270102",
+      "title": "景雲分館｜週六電影欣賞（1/2）",
+      "city": "桃園市",
+      "venue": "桃園市立圖書館景雲分館一樓研習室",
+      "address": "桃園市八德區廣福路218號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "14:00 開始，結束時間未公告",
+      "categories": [
+        "休閒"
+      ],
+      "categoryVerified": true,
+      "price": "免費",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.typl.gov.tw/zh-tw/Activity/Content/10462",
+      "organizer": "桃園市立圖書館景雲分館",
+      "description": "以分館公告的片單與現場安排為準，觀賞請遵循電影分級。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-02T04:45:00+08:00"
     }
   ],
   "sourceFreshness": {

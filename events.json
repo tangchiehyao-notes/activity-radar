@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-02T05:45:00+08:00",
+  "generatedAt": "2027-01-02T06:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -70623,6 +70623,32 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2027-01-02T05:45:00+08:00"
+    },
+    {
+      "id": "typl-jingyun-zentangle-20270123",
+      "title": "景雲分館｜Fun鬆禪繞真有趣",
+      "city": "桃園市",
+      "venue": "桃園市立圖書館景雲分館一樓研習室",
+      "address": "桃園市八德區廣福路218號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "14:00–16:00",
+      "categories": [
+        "休閒"
+      ],
+      "categoryVerified": true,
+      "price": "NT$350／人，含材料",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.typl.gov.tw/Senior/Activity/Content/10403",
+      "organizer": "桃園市立圖書館景雲分館",
+      "description": "禪繞畫創作課，須報名，截止為1/15 16:00，名額依館方報名頁。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-02T06:45:00+08:00"
     }
   ],
   "sourceFreshness": {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-02T02:45:00+08:00",
+  "generatedAt": "2027-01-02T03:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -70415,6 +70415,32 @@
         }
       ],
       "description": "志工帶領桌遊，每場16人，須本人現場排隊。建議年齡依遊戲。"
+    },
+    {
+      "id": "tcpl-beitun-picture-book-20270102",
+      "title": "臺中圖書館北屯分館｜繪本說故事",
+      "city": "台中市",
+      "venue": "臺中市立圖書館北屯分館一樓親子共讀區",
+      "address": "台中市北屯區大連路三段122號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "14:00–15:00",
+      "categories": [
+        "親子"
+      ],
+      "categoryVerified": true,
+      "price": "免購票",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=161094",
+      "organizer": "臺中市立圖書館北屯分館",
+      "description": "親子共讀區的兒童繪本說故事活動。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-02T03:45:00+08:00"
     }
   ],
   "sourceFreshness": {

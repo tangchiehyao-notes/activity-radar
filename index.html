@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-build="0611">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#146956"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="活動雷達">
 <title>活動雷達</title>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png">
-<link rel="stylesheet" href="./vendor/leaflet.css"><link rel="stylesheet" href="./style.css">
-<script defer src="./vendor/leaflet.js"></script><script defer type="module" src="./app.mjs"></script>
+<link rel="stylesheet" href="./vendor/leaflet.css"><link rel="stylesheet" href="./style.css?v=0611">
+<script defer src="./vendor/leaflet.js"></script><script defer type="module" src="./app.mjs?v=0611"></script>
 </head>
 <body>
 <div id="app">
@@ -21,7 +21,9 @@
 <div class="filters" id="custom" hidden><label><span>開始</span><input id="from" type="date"></label><label><span>結束</span><input id="to" type="date"></label></div>
 <nav id="chips" aria-label="類型篩選，可左右滑動"></nav>
 <div class="filter-hint"><small>左右滑動查看分類</small><button id="reset" type="button">清除篩選</button></div>
-</header>
+<div class="data-refresh"><button id="dataRefreshButton" type="button">資料更新</button><small id="dataRefreshStatus" role="status"></small></div></header>
+<aside id="pwaUpdate" hidden><span role="status">有新版可用。</span> <button id="pwaUpdateButton" type="button">點此更新</button></aside>
+
 <section id="intro" aria-label="網站介紹">
 <h2>這週要去哪？</h2>
 <p>全台市集、特賣會、歌手演出、煙火、燈光秀、地方節慶、展覽、美食、親子、休閒，用地圖或清單查，照縣市、日期、類型篩選，點活動看官方公告。</p>

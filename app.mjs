@@ -1,7 +1,8 @@
+import { startPwaUpdates } from './pwa-update.mjs?v=0611';
 import {CATEGORIES,CITIES,taipeiDay,bounds,filter,clusters,displayCategory,categoryStyle} from './model.mjs';
 const $=id=>document.getElementById(id);
 let all=[], shown=[], type='', listMode=false, map, pins;
-let dataState='loading', dataUpdated='';
+let dataState='loading', dataUpdated='', dataTimestamp='';
 let openEventId=null;
 const eventLink=row=>location.origin+location.pathname+'#/event/'+encodeURIComponent(row.id);
 const eventIdFromHash=()=>{
@@ -179,7 +180,7 @@ function drawMarkers(){
     });
   }
 }
-function render({recenter=false,fit=false}={}){
+function render({recenter=false,fit=false,keepDrawer=false}={}){
   const now=taipeiDay(), date=bounds($('period').value,now,$('from').value,$('to').value), city=$('city').value;
   $('custom').hidden=$('period').value!=='custom';
   $('dates').textContent=date[0]===date[1]?date[0]:date.join(' ～ ');
@@ -194,7 +195,7 @@ function render({recenter=false,fit=false}={}){
   if(!shown.length) $('list').append(node('p',$('summary').textContent));
   $('retry').hidden=dataState!=='error';
   for(const c of $('chips').children) c.setAttribute('aria-pressed',String(c.dataset.category===type));
-  if(!$('drawer').hidden) closeDrawer(true);
+  if(!keepDrawer&&!$('drawer').hidden) closeDrawer(true);
   if(recenter && map) {
     if(city) map.setView(CITIES[city].slice(0,2),CITIES[city][2]);
     else map.setView([24,120.35],7);
@@ -250,12 +251,17 @@ async function initMap(){
     // The street layer and markers are usable independently of the outline file.
   }
 }
-async function loadEvents(){
+async function loadEvents({ background=false, manual=false } = {}){
   const sourceSyncInfo = $('sourceSyncInfo');
-  dataState='loading';render();
+  if (!background) { dataState='loading';render(); }
   try{
-    const response=await fetch('./events.json',{cache:'no-cache'});if(!response.ok)throw Error();
-    const db=await response.json();if(!Array.isArray(db.events))throw Error();
+    const response=await fetch('./events.json',{cache:manual?'reload':'no-cache'});if(!response.ok)throw Error();
+    const db=await response.json();
+    if(!Array.isArray(db.events)||!db.events.length||!Number.isFinite(Date.parse(db.generatedAt)))throw Error();
+    if(manual&&response.headers.get('X-PWA-Cache')==='stale')throw Error();
+    if(background&&dataState==='ready'&&response.headers.get('X-Activity-Radar-Cache')==='stale')return;
+    if(background&&dataState==='ready'&&dataTimestamp===db.generatedAt){ render({keepDrawer:true});return {changed:false,timestamp:dataTimestamp}; }
+    dataTimestamp=db.generatedAt;
     all=db.events;
     dataUpdated=localTime(db.generatedAt);
     const delayedSources = Object.entries(db.sourceFreshness ?? {})
@@ -271,8 +277,12 @@ async function loadEvents(){
     }
     dataState=response.headers.get('X-Activity-Radar-Cache')==='stale'?'cached':'ready';
     $('pendingInfo').textContent='待核對 '+(db.pendingCount ?? all.filter(row=>row.status==='unconfirmed').length)+' 項，保留於審查台帳。';
-    $('syncInfo').textContent='資料包更新 '+new Date(db.generatedAt).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});
+    $('syncInfo').textContent='資料包更新 '+localTime(db.generatedAt);
+    render({keepDrawer:background});
+    return {changed:true,timestamp:dataTimestamp};
   } catch {
+    if(manual)throw new Error('Unable to refresh live events');
+    if(background&&all.length)return;
     all=[];
     dataUpdated='';
     dataState='error';
@@ -281,7 +291,7 @@ async function loadEvents(){
     if (sourceSyncInfo) sourceSyncInfo.textContent = '';
     $('detail').replaceChildren();
   }
-  render();
+  render({keepDrawer:background});
 }
 async function start(){
   for(const city of Object.keys(CITIES)) $('city').add(new Option(city,city));
@@ -322,6 +332,6 @@ async function start(){
   render();
   const deepId=eventIdFromHash();
   if(deepId){ const row=all.find(r=>r.id===deepId); if(row) showEvent(row,false); }
-  if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+  startPwaUpdates({refreshData:({manual=false}={})=>loadEvents({background:true,manual})});
 }
 start();

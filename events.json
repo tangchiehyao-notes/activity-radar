@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T17:45:00+08:00",
+  "generatedAt": "2027-01-01T18:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -69932,6 +69932,58 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2027-01-01T17:45:00+08:00"
+    },
+    {
+      "lat": null,
+      "lng": null,
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T18:45:00+08:00",
+      "categories": [
+        "表演"
+      ],
+      "id": "opentix-2118632825987301377-pingtung-20270102",
+      "title": "《鋒劍．吞六國》",
+      "city": "屏東縣",
+      "venue": "屏東演藝廳實驗劇場",
+      "address": "屏東縣屏東市民生路4-17號",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "19:30 開演",
+      "price": "售票，票價待確認",
+      "source": "https://www.opentix.life/event/2118632825987301377",
+      "organizer": "明華園黃字戲劇團",
+      "description": "歌仔戲演出，演出前半小時開放入場。"
+    },
+    {
+      "lat": null,
+      "lng": null,
+      "categoryVerified": true,
+      "sourceKind": "official",
+      "official": true,
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T18:45:00+08:00",
+      "categories": [
+        "表演"
+      ],
+      "id": "opentix-2117448495120871425-chiayi-20270110",
+      "title": "《重生》布袋戲音樂劇",
+      "city": "嘉義縣",
+      "venue": "嘉義縣表演藝術中心實驗劇場",
+      "address": "嘉義縣民雄鄉建國路二段265號",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "14:00 開演",
+      "price": "一般票 NT$250／350",
+      "source": "https://www.opentix.life/event/2117448495120871425",
+      "organizer": "三昧堂創意木偶團隊",
+      "description": "布袋戲結合音樂，13:30 開放入場。"
     }
   ],
   "sourceFreshness": {

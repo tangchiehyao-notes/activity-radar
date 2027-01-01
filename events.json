@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T23:45:00+08:00",
+  "generatedAt": "2027-01-02T00:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -56581,14 +56581,38 @@
       ],
       "categoryVerified": true,
       "price": "未確認",
-      "sourceKind": "editorial",
-      "official": false,
-      "source": "https://khh.tainanoutlook.com/events/8d6a83976ee7",
-      "description": "高雄活動大集合（資料來源：駁二活動）列邊緣人市集DANCE又何奈12/31–2027/1/3於駁二大義區紅磚廊道暨大義公園，12/31 17:00–00:30、1/1–1/3 14:00–21:00；集時通2027年1月懶人包亦列1/1–1/3同場，雙獨立來源確認（來源標準第3腿）。票價未載明標未確認；座標依駁二大義區既有精確匹配。異動以主辦公告為準。",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://pier2.khcc.gov.tw/en/activity/info/2041/",
+      "description": "駁二官方公告確認地點及四日檔期。1/1 至 1/3 每日 14:00–21:00，12/31 場為 17:00 至隔日 00:30。費用以現場為準。",
       "poster": null,
       "priority": 0,
       "status": "scheduled",
-      "verifiedAt": "2026-12-26T11:10:00+08:00"
+      "verifiedAt": "2027-01-02T00:45:00+08:00",
+      "sessions": [
+        {
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "startsAt": "2026-12-31T17:00:00+08:00",
+          "endsAt": "2027-01-01T00:30:00+08:00",
+          "time": "17:00–00:30"
+        },
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "time": "14:00–21:00"
+        },
+        {
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "time": "14:00–21:00"
+        },
+        {
+          "start": "2027-01-03",
+          "end": "2027-01-03",
+          "time": "14:00–21:00"
+        }
+      ]
     },
     {
       "id": "hunt-20261226-1140-01",

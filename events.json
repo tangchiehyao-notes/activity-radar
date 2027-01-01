@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T19:45:00+08:00",
+  "generatedAt": "2027-01-01T20:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -23188,7 +23188,7 @@
     },
     {
       "id": "hunt-20261212-1700-03",
-      "title": "苗栗在地好食光市集（2026苗栗耶誕城主題市集）",
+      "title": "苗栗歡聚城｜在地好食光市集",
       "city": "苗栗縣",
       "venue": "苗北藝文中心、竹南運動公園",
       "address": "竹南鎮",
@@ -23197,24 +23197,24 @@
         "美食",
         "地方節慶"
       ],
-      "source": "https://www.businessweekly.com.tw/style/blog/3023622",
+      "source": "https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s=414013&sms=12921",
       "start": "2027-01-16",
       "end": "2027-01-17",
-      "time": "依官方公告",
-      "description": "苗栗耶誕城假日主題市集，以苗栗在地美食與農特產品為特色。",
-      "price": "依官方公告",
-      "official": false,
-      "sourceKind": "media",
+      "time": "15:00–21:00",
+      "description": "苗栗歡聚城的在地餐飲與農特產品市集，另有免費親子DIY。各攤消費及DIY名額依現場。",
+      "price": "免費入場，攤位消費另計",
+      "official": true,
+      "sourceKind": "official",
       "sessions": [
         {
           "start": "2027-01-16",
           "end": "2027-01-17",
-          "time": "依官方公告"
+          "time": "15:00–21:00"
         }
       ],
       "status": "scheduled",
       "priority": 0,
-      "verifiedAt": "2026-12-12T17:10:00+08:00",
+      "verifiedAt": "2027-01-01T20:45:00+08:00",
       "categoryVerified": true,
       "lat": 24.6908,
       "lng": 120.8864,
@@ -69989,6 +69989,33 @@
       "source": "https://www.opentix.life/event/2117448495120871425",
       "organizer": "三昧堂創意木偶團隊",
       "description": "布袋戲結合音樂，13:30 開放入場。"
+    },
+    {
+      "id": "miaoli-chill-lantern-market-20270213",
+      "title": "苗栗歡聚城｜甜蜜慶元宵市集",
+      "city": "苗栗縣",
+      "venue": "苗栗歡聚城展區（苗北藝文中心、竹南運動公園；攤位位置依公告）",
+      "address": "苗栗縣竹南鎮",
+      "lat": null,
+      "lng": null,
+      "start": "2027-02-13",
+      "end": "2027-02-14",
+      "time": "15:00–21:00",
+      "categories": [
+        "市集",
+        "地方節慶"
+      ],
+      "categoryVerified": true,
+      "price": "免費入場，攤位消費另計",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.ilccb.gov.tw/News_Content.aspx?n=10203&s=414013&sms=12921",
+      "organizer": "苗栗縣政府",
+      "description": "苗栗歡聚城主題市集，另有免費親子DIY。市集15:00開放；整體燈區17:00亮燈，兩者時段不同。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T20:45:00+08:00"
     }
   ],
   "sourceFreshness": {

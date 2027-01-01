@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T16:45:00+08:00",
+  "generatedAt": "2027-01-01T17:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -69868,7 +69868,7 @@
       "id": "taipei-expo-angel-winter-20261222",
       "title": "天使冬季嘉年華｜莫內花園",
       "venue": "花博公園新生園區天使生活館",
-      "address": null,
+      "address": "台北市中山區濱江街16號",
       "start": "2026-12-22",
       "end": "2027-01-24",
       "time": "09:00–18:00",
@@ -69906,6 +69906,32 @@
           "time": "09:00–18:00"
         }
       ]
+    },
+    {
+      "id": "hunt-20270101-1730-01",
+      "title": "慈湖國家重要濕地賞鳥",
+      "city": "金門縣",
+      "venue": "慈湖濕地（西浦頭李光前廟前集合）",
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "08:00 集合，結束時間未公布",
+      "categories": [
+        "休閒"
+      ],
+      "categoryVerified": true,
+      "price": "費用未公布",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=45C5D06B361DE516&sms=BF7D6D478B935644",
+      "organizer": "金門縣野鳥學會",
+      "description": "早上在西浦頭李光前廟前集合。請自備交通工具及賞鳥用品，並依天候準備保暖衣物。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-01T17:45:00+08:00"
     }
   ],
   "sourceFreshness": {

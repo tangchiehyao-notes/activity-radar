@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-01T18:45:00+08:00",
+  "generatedAt": "2027-01-01T19:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -21824,7 +21824,7 @@
     },
     {
       "id": "hunt-20261212-1530-13",
-      "title": "2026苗栗耶誕城－苗栗來尞CHILL耶誕（燈區）",
+      "title": "苗栗耶誕城／2027苗栗歡聚城－苗栗來尞CHILL新年（燈區）",
       "city": "苗栗縣",
       "venue": "苗北藝文中心、竹南運動公園",
       "address": "苗栗縣（竹南鎮苗北藝文中心與竹南運動公園，詳細地址依公告）",
@@ -21833,24 +21833,29 @@
         "地方節慶",
         "親子"
       ],
-      "source": "https://news.tvbs.com.tw/entertainment/music/4061968",
+      "source": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1014405",
       "start": "2026-11-20",
       "end": "2027-02-21",
       "sessions": [
         {
           "start": "2026-11-20",
+          "end": "2026-12-31",
+          "time": "每日17:00–23:00亮燈"
+        },
+        {
+          "start": "2027-01-01",
           "end": "2027-02-21",
-          "time": "每日17:00–23:00亮燈；主燈秀18:00、19:00、20:00、21:00、22:00"
+          "time": "每日17:00–23:00亮燈，苗栗歡聚城"
         }
       ],
       "status": "scheduled",
-      "official": false,
-      "sourceKind": "media",
+      "official": true,
+      "sourceKind": "official",
       "priority": 0,
-      "verifiedAt": "2026-12-12T15:40:00+08:00",
+      "verifiedAt": "2027-01-01T19:45:00+08:00",
       "categoryVerified": true,
       "time": "每日17:00–23:00亮燈",
-      "description": "入場費用依官方公告。拉拉熊與角落小夥伴21處主題燈景，2027/1/1起轉為苗栗歡聚城。池內已有文創親子市集與演唱會，本筆為整體燈區。來源為TVBS媒體報導。",
+      "description": "同一燈區自1/1換上新春造型，展至2/21。苗北藝文中心及竹南運動公園兩場域每日17:00至23:00亮燈。1/16–1/17與2/13–2/14另有主題市集，活動時段依各場公告。",
       "lat": 24.6908,
       "lng": 120.8864,
       "poster": null

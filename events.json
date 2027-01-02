@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-02T07:45:00+08:00",
+  "generatedAt": "2027-01-02T08:45:00+08:00",
   "events": [
     {
       "id": "fireworks-eda-newyear-20261231",
@@ -70649,6 +70649,110 @@
       "priority": 0,
       "status": "scheduled",
       "verifiedAt": "2027-01-02T07:45:00+08:00"
+    },
+    {
+      "id": "bindisi-dalin-clearance-20261228",
+      "title": "冰蒂絲名床廠拍｜嘉義大林館",
+      "city": "嘉義縣",
+      "venue": "冰蒂絲名床大林店",
+      "address": "嘉義縣大林鎮大埔美園區二十路21號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-28",
+      "end": "2027-01-18",
+      "time": "09:00–17:30",
+      "categories": [
+        "特賣會"
+      ],
+      "categoryVerified": true,
+      "price": "商品價格依現場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://bindisi.com/blog-page/factory-sale/",
+      "organizer": "冰蒂絲名床",
+      "description": "年末寢具及展示床出清。營業時間依品牌門市資訊。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-02T08:45:00+08:00"
+    },
+    {
+      "id": "bindisi-niaosong-clearance-20261228",
+      "title": "冰蒂絲名床廠拍｜高雄鳥松館",
+      "city": "高雄市",
+      "venue": "冰蒂絲名床鳥松店",
+      "address": "高雄市鳥松區中正路151-5號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-28",
+      "end": "2027-01-18",
+      "time": "11:00–20:00",
+      "categories": [
+        "特賣會"
+      ],
+      "categoryVerified": true,
+      "price": "商品價格依現場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://bindisi.com/blog-page/factory-sale/",
+      "organizer": "冰蒂絲名床",
+      "description": "年末寢具及展示床出清。營業時間依品牌門市資訊。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-02T08:45:00+08:00"
+    },
+    {
+      "id": "feds-banqiao-zhongshan-birthday-sale-20261213",
+      "title": "遠百板橋中山｜生日慶精彩特賣",
+      "city": "新北市",
+      "venue": "遠百板橋中山店",
+      "address": "新北市板橋區中山路一段152號",
+      "lat": null,
+      "lng": null,
+      "start": "2026-12-13",
+      "end": "2027-01-21",
+      "time": "依店方公告",
+      "categories": [
+        "特賣會"
+      ],
+      "categoryVerified": true,
+      "price": "商品價格依現場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://origin.feds.com.tw/tw/1/Event/Detail/33746?EntryPoint=activity_list_web&Source=Website",
+      "organizer": "遠東百貨",
+      "description": "板橋中山店生日慶特賣。各櫃檔期、現場展演及商品價格依館方。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-02T08:45:00+08:00"
+    },
+    {
+      "id": "feds-hualien-birthday-sale-20270101",
+      "title": "遠百花蓮｜生日慶",
+      "city": "花蓮縣",
+      "venue": "遠百花蓮",
+      "address": "花蓮縣花蓮市和平路581號",
+      "lat": null,
+      "lng": null,
+      "start": "2027-01-01",
+      "end": "2027-01-20",
+      "time": "依店方公告",
+      "categories": [
+        "特賣會"
+      ],
+      "categoryVerified": true,
+      "price": "商品價格依現場",
+      "sourceKind": "official",
+      "official": true,
+      "source": "https://origin.feds.com.tw/tw/52/Event/Detail/33777?EntryPoint=activity_list_web&Source=Website",
+      "organizer": "遠東百貨",
+      "description": "生日慶購物檔期。會員、消費與限量條件依分店公告。",
+      "poster": null,
+      "priority": 0,
+      "status": "scheduled",
+      "verifiedAt": "2027-01-02T08:45:00+08:00"
     }
   ],
   "sourceFreshness": {
